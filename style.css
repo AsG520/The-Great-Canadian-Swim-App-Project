@@ -1,400 +1,89 @@
 /* HTML Components */
 body {
-    font-family: 'Montserrat';
-    display: flex; 
-    text-align: center;
     justify-content: center;
-    height: 100%;
-    width: 100%;
-    color: white;
-    font-style: normal;
-    font-weight: 600;
+    align-items: center;
+    color: rgb(28, 60, 101);
+    display: flex;
     flex-direction: column;
-    background-color: rgb(13, 17, 23);
+    background-image: url("login-page-background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-style: normal;
+    animation-name: fadeIn;
+    animation-duration: 6s;
+    animation-delay: 0s;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-in-out;
+    overflow-x: hidden;
+    overflow-y: visible;
+}
+
+h1 {
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+    margin-top: -5px;
+    font-size: 20px;
+    font-weight: 600;
 }
 
 /* HTML Classes */ 
-.quote-box {
-    height: 25px;
-    width: 100%;
+.container {
+    width: 360px;
+    height: 695px;
+    background-color: white;
+    border-radius: 20px;
+    border: none;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: rgb(5, 5, 36);
-    border-top: none;
-    border-bottom: none;
-    border-right: none;
-    border-left: none;
-    border-radius: 50px;
-    border-color: none;
-    font-weight: 600;
-    animation-name: fadeIn;
-    animation-duration: 3s;
-    animation-delay: 0s;
-    animation-play-state: running;
-    animation-iteration-count: 1;
-    animation-timing-function: ease-in-out;
-}
-
-.challenges, .weekly-snapshot {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-    gap: 30px;
-    color: white;
-    animation-name: fadeIn;
-    animation-timing-function: ease-in-out;
-    animation-duration: 3s;
-    animation-iteration-count: 1;
-    animation-play-state: running;
-    animation-delay: 0s;
-}
-
-.carousel {
-    margin-top: -25px;
-    width: 50%;
-    height: 150px;
-    border-top: none;
-    border-bottom: none;
-    border-right: none;
-    border-left: none;
-    display: flex;
-    overflow-x: auto;
-    align-items: center;
-}
-
-.carousel::-webkit-scrollbar {
-    display: none;
-}
-
-.carousel:hover .group {
-    animation-play-state: paused;
-}
-
-.group {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    height: 50px;
-    animation-name: spin;
-    animation-duration: 20s;
-    animation-direction: reverse;
-    animation-iteration-count: infinite;
-    animation-timing-function: linear;
-    padding-right: 15px;
-}
-
-.card {
-    display: flex;
-    flex: 0 0 2px;
-    height: 90px;
-    width: 180px;
-    padding: 5px;
-    background: cornflowerblue;
-    font-size: 16px;
-    border-radius: 10px;
-    text-align: center;
-    align-items: center;
-}
-
-.card:hover {
-   transform: scale(1.1);
-}
-
-.carousel-weekly-snapshot {
- margin-top: -25px;
- margin: auto;
-    width: 45%;
-    height: 190px;
-    border-top: none;
-    border-bottom: none;
-    border-right: none;
-    border-left: none;
-    display: flex;
-    overflow-x: auto;
-    align-items: center;
-    overflow: hidden;
-    mask-image: linear-gradiesnt(to right, rgba(0, 0, 0, 1) 90%, rgba(0, 0, 0, 0) 100%);
-}
-
-.carousel-weekly-snapshot::-webkit-scrollbar {
-    display: none;
-}
-
-.carousel-weekly-snapshot:hover .group-weekly-snapshot {
-    animation-play-state: paused;
-}
-
-.group-weekly-snapshot {
-  display: flex;
-    align-items: center;
-    gap: 16px;
-    height: 50px;
-    animation-name: spin2;
-    animation-duration: 20s;
-    animation-iteration-count: infinite;
-    animation-timing-function: linear;
-    padding-right: 15px;
-}
-
-.card-weekly-snapshot {
- display: flex;
-    flex: 0 0 2px;
-    height: 160px;
-    width: 200px;
-    padding: 5px;
-    background: cornflowerblue;
-    font-size: 16px;
-    border-radius: 10px;
-    text-align: center;
-    align-items: center;
-}
-
-.card-weekly-snapshot:hover {
-   transform: scale(1.1);
-}
-
-.bottom-bar {
-    text-align: center;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100%;
-    width: 100%;
-    animation-name: fadeIn;
-    animation-timing-function: ease-in-out;
-    animation-duration: 3s;
-    animation-iteration-count: 1;
-    animation-play-state: running;
-    animation-delay: 0s;
-}
-
-.online-map {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    animation-name: fadeIn;
-    animation-timing-function: ease-in-out;
-    animation-duration: 3s;
-    animation-delay: 0s;
-    width: 100%;
-    height: 100%;
-    animation-iteration-count: 1;
-    animation-play-state: running;
-}
-
-.container-footer {
-    display: flex;
-    justify-content: center;
-    text-align: center;
     flex-direction: column;
-    width: 100%;
-    height: 100%;
+    animation-name: borderEffect;
+    animation-timing-function: ease-in-out;
+    animation-delay: 7s;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
 }
 
 /* HTML IDs */
-#word-contact-us, #word-follow-us, #word-challenges, #word-weekly-snapshot {
-    text-decoration-line: underline;
-    animation-name: fadeIn;
-    animation-timing-function: ease-in-out;
-    animation-duration: 3s;
-    animation-delay: 0s;
-    animation-play-state: running;
+#every-try-counts {
+    color: rgb(178, 58, 58);
 }
 
-#word-phone, #word-email, #word-address {
-    animation-name: fadeIn;
-    animation-duration: 3s;
-    animation-timing-function: ease-in-out; 
-    animation-delay: 0s;
-    animation-iteration-count: 1;
-    animation-play-state: running;
-    cursor: pointer;
-}
-
-#twitter-picture, #instagram-picture, #tiktok-picture {
-    height: 50px;
-    width: 50px;
-    border-radius: 50px;
-    animation-name: fadeIn;
-    animation-duration: 3s;
-    animation-delay: 0s;
-    animation-iteration-count: 1;
-    animation-play-state: running;
-    animation-timing-function: ease-in-out;
-}
-
-#day-number, #word-trips-canada, #word-my-total, #word-total-distance {
-    animation-name: fadeIn;
-    animation-timing-function: ease-in-out;
-    animation-duration: 3s;
-    animation-iteration-count: 1;
-    animation-delay: 0s;
-    animation-play-state: running;
-}
-
-#word-address:hover, #company-rights:hover, #word-email:hover, #word-phone:hover, #day-number:hover, #word-trips-canada:hover, #word-my-total:hover, #word-total-distance:hover {
-    text-decoration-line: underline;
-}
-
-#word-email:active, #word-phone:active, #word-address:active, #reset:active, #submit:active, #twitter-picture:active, #instagram-picture:active, #tiktok-picture:active {
-    transform: translateY(3px);
-}
-
-#my-total:active, #total-distance:active, #number-trips:active {
-    transform: translateY(2px);
-}
-
-#twitter-picture:hover, #instagram-picture:hover, #tiktok-picture:hover {
-    scale: 1.20;
-}
-
-#word-contact-us:hover, #word-follow-us:hover, #word-challenges:hover, #word-weekly-snapshot {
-    text-shadow: 2px 2px 40px black, -2px -2px 40px black;
-}
-
-#total-distance, #number-trips, #my-total {
-    height: 25px;
-    width: 150px;
-    text-align: center;
-    border-radius: 20px;
-    border-left: none;
-    border-right: none;
-    border-top: none;
-    border-bottom: none;
-    background-color: rgb(5, 5, 36);
+#get-started {
+    height: 56px;
+    width: 324px;
     color: white;
-    font-weight: 550;
-    animation-name: fadeIn;
-    animation-timing-function: ease-in-out;
-    animation-duration: 3s;
-    animation-play-state: running;
-    animation-iteration-count: 1;
-    animation-delay: 0s;
-    transform: translateY(5px);
-}
-
-#calendar {
-    border-radius: 10px;
-    border-top: none;
-    border-bottom: none;
-    border-left: none;
-    border-right: none;
-    background-color: rgb(5, 5, 36);
-    color: white;
-    text-align: center;
-    animation-name: fadeIn;
-    animation-timing-function: ease-in-out;
-    animation-duration: 3s;
-    animation-iteration-count: 1;
-    animation-play-state: running;
-    animation-delay: 0s;
-    cursor: pointer;
-}
-
-/* New line of code*/
-#alberta-trips, #british-columbia-trips, #manitoba-trips, #new-brunswick-trips, #newfoundland-and-labrador-trips, #nova-scotia-trips, #ontario-trips, #prince-edward-island-trips, #quebec-trips, #saskatchewan-trips, #alberta-trips2, #british-columbia-trips2, #manitoba-trips2, #new-brunswick-trips2, #newfoundland-and-labrador-trips2, #nova-scotia-trips2, #ontario-trips2, #prince-edward-island-trips2, #quebec-trips2, #saskatchewan-trips2, #session-number, #active-duration-percentage, #calorie-burnt,#session-number2 {
-    width: 50px;
-    height: 15px;
-    text-align: center;
-    font-weight: 700;
     font-style: normal;
-    border-top: none;
-    border-bottom: none;
-    border-right: none;
-    border-left: none;
-    border-radius: 10px;
-    background: linear-gradient(to right, #3498db, #2c3e50);
-    color: white;
-}
-
-#alberta, #british-columbia, #manitoba, #new-brunswick, #newfoundland-and-labrador, #nova-scotia, #ontario, #prince-edward-island, #quebec, #saskatchewan {
-    width: 150px;
-    height: 80px;
-    background-color: rgb(5, 5, 36);
-    border-radius: 20px;
-    border-top: none;
-    border-bottom: none;
-    border-left: none;
-    border-right: none;
-    padding-top: 10px;
-    padding-left: 5px;
-    padding-right: 5px;
-}
-
-#active-duration, #sessions, #calorie-burn {
-    width: 250px;
-    height: 150px;
-    background-color: rgb(5, 5, 36);
-    border-radius: 20px;
-    border-top: none;
-    border-bottom: none;
-    border-left: none;
-    border-right: none;
-    padding-top: 10px;
-    padding-left: 5px;
-    padding-right: 5px;
-}
-
-#reset, #submit {
-    height: 40px;
-    width: 100px;
-    border-radius: 50px;
-    color: white;
-    background: linear-gradient(to right, #3498db, #2c3e50);
-    border-top: none;
-    border-bottom: none;
-    border-right: none;
-    border-left: none;
+    font-size: 20px;
     font-weight: 600;
-    animation-name: fadeIn;
-    animation-duration: 3s;
-    animation-timing-function: ease-in-out;
-    animation-delay: 0s;
-    animation-play-state: running;
-    animation-iteration-count: 1;
-    cursor: pointer;
+    text-align: center;
+    background-color: rgb(15, 192, 252);
+    border-radius: 28px;
+    border: none;
 }
 
-#loader-title {
-    font-size: large;
-    font-weight: 700;
+#welcome-page-logo:hover, #map-of-canada-picture:hover {
+    transform: scale(1.1);
 }
 
-#loader-developers {
-    font-size: medium; 
+#the-great-canadian-swim-word:hover, #every-try-counts:hover, #every-ripple-matters:hover, #footer-details:hover {
     text-decoration-line: underline;
 }
 
-#loader-quote {
-    font-style: italic;
-    font-size: small;
+#get-started:hover {
+    background-color: rgba(5, 5, 36 , 0.7);
 }
 
-#loader-version {
-    font-size: smaller;
-}
-
-#submit:hover, #reset:hover {
-    background: linear-gradient(to right, #185a9d, #43cea2);
-    color: white;
-}
-
-#my-total:hover, #total-distance:hover, #number-trips:hover {
-    background-color: lightblue;
-}
-
-#calendar:hover {
-    background-color: #49a09d;
-}
-
-.quote-box:hover {
-    text-decoration-line: underline;
-    /* background-color: white; */
-}
-
-/* CSS @keyframes Animations */
+/* HTML @keyframes Animations */
 @keyframes fadeIn {
     0% {
         opacity: 0;
@@ -407,31 +96,20 @@ body {
     }
 }
 
-@keyframes vanish {
+@keyframes borderEffect {
     0% {
-        visibility: visible;
+        border: 5px solid rgb(28, 60, 101);
     }
+    25% {
+        border: 5px solid rgb(15, 192, 252);
+    }   
     50% {
-        visibility: visible;
+        border: 5px solid rgb(178, 58, 58);
+    }
+    75% {
+        border: 5px solid rgb(0, 0, 0);
     }
     100% {
-        visibility: hidden;
-    }
-}
-
-@keyframes spin {
-    0% {
-        transform: translateX(0%);
-    } 
-    100% {
-        transform: translateX(-100%); 
-    }
-}
-@keyframes spin2 {
-    0% {
-        transform: translateX(5%);
-    } 
-    100% {
-        transform: translateX(-95%); 
+        border: 5px solid #F5F7F9;
     }
 }
