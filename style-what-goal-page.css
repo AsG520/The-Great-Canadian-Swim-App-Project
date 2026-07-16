@@ -1,0 +1,143 @@
+body {
+    justify-content: center;
+    align-items: center;
+    display: flex; 
+    flex-direction: column;
+    background-image: url("login-page-background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-style: normal;
+    animation-name: fadeIn;
+    animation-duration: 6s;
+    color: rgb(28, 60, 101);
+    animation-delay: 0s;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-in-out;
+    overflow-x: hidden;
+    overflow-y: visible;
+}
+
+.container {
+    width: 360px;
+    height: 800px;
+    background-color: white;
+    border-radius: 20px;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: column;
+    animation-name: borderEffect;
+    animation-timing-function: ease-in-out;
+    animation-delay: 5s;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+}
+
+.goal-option{
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    margin: 13px 0;
+    border-radius: 7px;
+    border-color: rgb(28, 60, 101);
+    border: 2px solid
+}
+
+.goal-text{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    text-align: left;
+}
+
+.title{
+    font-size:17px;
+    font-weight:700;
+}
+
+.subtitle{
+    font-size:12px;
+    font-weight:500;
+}
+
+.goal-option input{
+    width:20px;
+    height:20px;
+}
+
+
+h1 {
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+}
+
+#description {
+    text-align: center;
+}
+
+
+#ok {
+     height: 56px;
+    width: 324px;
+    color: white;
+    font-style: normal;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    background-color: rgb(15, 192, 252);
+    border-radius: 28px;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+}
+
+h1:hover, h4:hover, #footer-details:hover, .goal-text:hover, #description:hover {
+    text-decoration-line: underline; 
+}
+
+/* HTML @keyframes Animations */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes borderEffect {
+    0% {
+        border: 5px solid rgb(28, 60, 101);
+    }
+    25% {
+        border: 5px solid rgb(15, 192, 252);
+    }   
+    50% {
+        border: 5px solid rgb(178, 58, 58);
+    }
+    75% {
+        border: 5px solid rgb(0, 0, 0);
+    }
+    100% {
+        border: 5px solid #F5F7F9;
+    }
+}

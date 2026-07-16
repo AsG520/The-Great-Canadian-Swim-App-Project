@@ -23,6 +23,16 @@ body {
     overflow-y: visible;
 }
 
+h1 {
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+}
+
 /* HTML Classes */ 
 .container {
     width: 360px;
@@ -45,12 +55,12 @@ body {
     animation-play-state: running;
 }
 
-h1 {
+/* HTML IDs */
+#profile-choose {
+    width: 324px;
     text-align: center;
-}
-
-h4 {
-    text-align: center;
+    margin-bottom: 6px;
+    font-weight: 700;
 }
 
 #continue {
@@ -67,4 +77,76 @@ h4 {
     border-bottom: none;
     border-left: none;
     border-right: none;
+}
+
+#continue:hover {
+    background-color: rgba(5, 5, 36, 0.7);
+}
+
+#reason-swimming-logo:hover {
+    transform: scale(1.1);
+}
+
+#reason {
+    width: 300px;
+    height: 250px;
+    font-size: 18px;
+    display: flex;
+    text-align: left;
+    justify-content: center;
+    align-items: center;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    background: #eff0f2;
+    color: rgb(28, 60, 101);
+    font-weight: 600;
+    border-radius: 16px;
+}
+
+#write-your-reason-word {
+    width: 324px;
+    text-align: center;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+#footer-details:hover, h1:hover, h4:hover, #profile-choose:hover, #write-your-reason-word:hover {
+    text-decoration-line: underline;
+}
+
+#continue:active {
+    transform: translateY(1px);
+}
+
+/* HTML @keyframes Animations */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes borderEffect {
+    0% {
+        border: 5px solid rgb(28, 60, 101);
+    }
+    25% {
+        border: 5px solid rgb(15, 192, 252);
+    }   
+    50% {
+        border: 5px solid rgb(178, 58, 58);
+    }
+    75% {
+        border: 5px solid rgb(0, 0, 0);
+    }
+    100% {
+        border: 5px solid #F5F7F9;
+    }
 }
