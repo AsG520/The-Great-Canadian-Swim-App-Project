@@ -66,27 +66,78 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - Run the program using your Live Reloading or Hot Reloading downloaded extension.
 
 ## References
-
-- GitHub Branches Tutorial (Beginner Friendly) - https://www.youtube.com/watch?v=0vzYWyHmcY8&t=623s
-- Simple Login & Register with Firebase Authentication & Firestore using JavaScript | HTML | CSS - https://youtu.be/_Xczf06n6x0?si=irFb-LWgykuAcHPE
+### Software Applications
 - Firebase - https://firebase.google.com/
 - Flaticon - https://www.flaticon.com/free-icons/favicon
 - uiGradients - https://uigradients.com/#Bluelagoo
 - Google Fonts - https://fonts.google.com/
-- GitHub Pages - https://www.youtube.com/watch?v=e5AwNU3Y2es
 - SilkTide - https://silktide.com/
 - Google Cloud Console - https://console.cloud.google.com/getting-started?authuser=1
-- Build Infinite Carousel Animations in 4 Minutes - https://www.youtube.com/watch?v=KD1Yo8a_Qis
 - Emojipedia - https://emojipedia.org/
-- How to Add a Smart AI Agent to Your Website in 2025 - https://youtu.be/ASjITM7lVC8?si=WF4e5n4vXzE4q1hr
-- How to Create and Display a Loading Spinner on Page Load (without JQuery): HTML, CSS & JavaScript - https://youtu.be/q76TexbMXJg?si=JitXE3aN7-c0wNuS
 - Prettier: Opinionated Code Formatter - https://prettier.io/
 - Code Formatter | Code Beautifier - https://formatter.org/
+- Chart.js - https://www.chartjs.org/docs/latest/charts/bar.html
+- OpenWeather - https://openweathermap.org/api
+- Socket.IO - https://socket.io/
+- Node.js - https://nodejs.org/en
+- Google Maps - https://www.google.ca/maps
+- Waze - https://www.waze.com/live-map/
+- Instagram - https://www.instagram.com/greatcanswim/
+- Twitter/X - https://x.com/improvingpots
+- WhatsApp - https://www.whatsapp.com/
+- Gmail - https://mail.google.com/mail/
+- BlueHost - https://www.bluehost.com/en-ca
+- EmailJS - https://www.emailjs.com/
+- Discord - https://discord.com/
+- Git Bash - https://git-scm.com/install/windows
+- Zoom - https://www.zoom.com/
+
+### YouTube Videos
+- Build Infinite Carousel Animations in 4 Minutes - https://www.youtube.com/watch?v=KD1Yo8a_Qis
+- How to Create and Display a Loading Spinner on Page Load (without JQuery): HTML, CSS & JavaScript - https://youtu.be/q76TexbMXJg?si=JitXE3aN7-c0wNuS
 - Custom Radio Buttons CSS | Pure CSS Tutorial - https://youtu.be/sSF0bXFUFGM?si=eG4m0C1piUI-BQny
 - How to Send Email from HTML Contact Form Easily (2026) | EmailJS - https://youtu.be/-O5Nlvh2c8s?si=mJr4qKJ-rV2P5kBn
 - Progressive Web Apps in 100 Seconds // Build a PWA from Scratch - https://www.youtube.com/watch?v=sFsRylCQblw
+- GitHub Branches Tutorial (Beginner Friendly) - https://youtu.be/0vzYWyHmcY8?si=uD_meqQNmZAT8FPO
+- Simple Login & Register with Firebase Authentication & Firestore using JavaScript | HTML | CSS - https://youtu.be/_Xczf06n6x0?si=irFb-LWgykuAcHPE
+- Firebase Crash Course (Auth & Firestore) #1 - Intro & Firebase Setup - https://youtu.be/sXLpkGHbKRY?si=ohRj6Rrn055e2UPU
+- Firebase Crash Course (Auth & Firestore) #8 - Adding Firestore Document - https://youtu.be/Ib2JNI1Feoo?si=MPBdeDFFwk9rUzh1
+- Firebase Crash Course (Auth & Firestore) #2 - Email & Password Authentication - https://youtu.be/laY6fvlwa4c?si=NunzsxmdwGUYoDkG
+- How to Reset Password with Firebase? | Firebase Web Auth Tutorial | Firebase Password Reset - https://youtu.be/XpMnUNWMyQI?si=lOoKRmQujVNA9wDA
+- Subcollections in Firebase/Firestore v9 (with React.js) - https://youtu.be/gm-bggVJb5k?si=cbb1uvT1LRwX_xSU
+- Firebase Firestore Tutorial #6 - Making Queries - https://youtu.be/mYyPbfpoZeM?si=sLCC-Icm5g2XlOg_
+- Infinite CSS Carousel Tutorial – Smooth Slider Without JavaScript (HTML & CSS) - https://www.youtube.com/watch?v=LBhpRbJEPM8
+- How to Choose and Add a License on GitHub [2026 Guide] - https://youtu.be/AgHWsfwmfNQ?si=-hQJgmMBmScq5xNG
+- How to Add a Gitignore in GitHub (Step by Step) - https://youtu.be/x8M1nXArHYE?si=iV2UeELFyVeaJvBV
+- Learn CSS Dropdown Menus in 6 Minutes! - https://youtu.be/VQWu4e6agPc?si=HjlmdDuDe6f9XGks
+- How to Create a CSS Navigation Bar in 6 Minutes! - https://youtu.be/f3uCSh6LIY0?si=XrpJYcOJxBEreg1e
+- Create a Weather App with JavaScript! - https://youtu.be/VaDUGPMjzOM?si=duwutkS3GGhggODY
+- Create Real-Time Chat App using HTML, CSS, JavaScript, NodeJS & Socket.io | Full Video - https://youtu.be/kOJEWNPYBUo?si=q2q2e_mcIvJ1rGB1
+- Build a Real Time Chat App with Node.js and Socket.io - https://youtu.be/rxzOqP9YwmM?si=cDucaxSk3Zk-8D2x
+- Contact Form with EmailJS | Send Emails using JavaScript through EmailJS | EmailJS Tutorial - https://youtu.be/5EZsRnJpUNU?si=2o_Su2wQegN_YloB
+- Visual Studio Code How to Install Extensions | VSCode Extensions Tutorial | Installing Extensions - https://youtu.be/PmdbndOoKq4?si=1NvPhIuak5l3bm9E
+- How to Upload Image on Website using JavaScript | Post Image on Website with JavaScript - https://youtu.be/xXrs4j-p3yE?si=2tTJFzFGAFSuDmt
+- How to Host a Website on GitHub Pages Free (Custom Domain Setup Included) - https://youtu.be/e5AwNU3Y2es?si=Tmy9Rp754ArbjZy3
+
+### Online Websites
+- Authenticate Using Google with JavaScript - https://firebase.google.com/docs/auth/web/google-signin?utm_source
+- Get Realtime Updates with Cloud Firestore - https://firebase.google.com/docs/firestore/query-data/listen#web_8
+- Firestore Query Documents Starts with a String - https://stackoverflow.com/questions/46573804/firestore-query-documents-startswith-a-string?utm_source,%20use20control%20f%20and%20type:%20I%20found%20this,%20which%20works%20perfectly%20for%20startsWith
+- Convert First Letter to Uppercase on Input Box - https://stackoverflow.com/questions/14688141/convert-first-letter-to-uppercase-on-input-box
+- <input type="date"> HTML Attribute Value - https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date
+- Date.prototype.toLocaleDateString() - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleDateString
+- How To - Toggle Hide and Show - https://www.w3schools.com/howto/howto_js_toggle_hide_show.asp
+- Is it Possible to Prevent Spaces/Blank Characters in Input Forms? [Complete Guide] - https://www.javascriptroom.com/blog/not-allow-a-blank-character-space-in-a-input-form/
+- CSS Box-Shadow Property - https://www.w3schools.com/cssref/css3_pr_box-shadow.php
+- CSS Transform Property - https://www.w3schools.com/cssref/css3_pr_transform.php
+- How to Make type="number" to Positive Numbers Only - https://stackoverflow.com/questions/19233415/how-to-make-type-number-to-positive-numbers-only
+- Linking to a HTML Page in a New Window from a Button Click - https://stackoverflow.com/questions/34188165/linking-to-a-html-page-in-a-new-window-from-a-button-click
+- HTML <input type="checkbox"> - https://www.w3schools.com/tags/att_input_type_checkbox.asp
+- HTML onclick Event Attribute - https://www.w3schools.com/tags/ev_onclick.asp
+- HTML <figure> Tag - https://www.w3schools.com/tags/tag_figure.asp
+- Window alert() - https://www.w3schools.com/jsref/met_win_alert.asp
+- Stephanie Manica - https://stephaniemanica.com/
 
 ## Team
-
 - <a href="https://github.com/AsG520" target="_blank">Amanjot.S</a>: Front-End Developer
 - <a href="https://github.com/JF032109" target="_blank">Jonathan.F</a>: Back-End Developer
