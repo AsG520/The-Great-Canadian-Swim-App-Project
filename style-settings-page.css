@@ -228,6 +228,18 @@ input[type="text"] {
     margin: auto;
 }
 
+#app-box {
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    position: sticky;
+    top: 50%;
+    right: 100%;
+    text-align: center;
+    border-radius: 16px;
+    z-index: 999;
+}
+
 #website-details {
     display: flex;
     justify-content: center;    
@@ -254,6 +266,10 @@ input[type="text"] {
     width: 230px;
     height: 100px;
     margin: auto;
+}
+
+#app-box:hover {
+    background-color: rgb(28, 60, 101);
 }
 
 #social-details {

@@ -543,3 +543,11 @@ followingLayout.addEventListener("click", () => {
     // Open the following page
     window.location.href = "index-following-list-page.html";
 });
+
+let appBox = document.getElementById("app-box");
+
+function callAppDownloadPage() {
+    window.location.href = "index-download-app-page.html";
+}
+
+appBox.addEventListener("click", callAppDownloadPage);
