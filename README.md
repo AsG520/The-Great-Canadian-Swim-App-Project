@@ -31,12 +31,27 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - Reasons for Swimming - Users can share their reason behind participating and choose to display their reason on their public profile.
 - Goal Selection - Users can select one or more goal, including consistence through showing up, improving their health, supporting their community or stating that they have other reasons.
 - Profile Summary - A setup summary page displaying the user's written reason and goals entered in previously.
-- Home Screen - Showcases welcome message, positive quote, your effort today, challenges, community progress, and weekly snapshot.
-- Homepage Navigation Footer: Displays options for users to view log swim, date tracker, contact us, badges, and profile pages.
+- Greetings pop-up Screen - Showcases welcome message, positive quote, Exp, level, Streak and the date
+- Homepage - Holds all user's total data and community progress totals (duration, distance and session swam), your effort today, challenges (trips across provinces/Canada) and weekly snapshot.
+  - Homepage Navigation Footer: Displays options for users to access home, view log swim, date tracker, badges, join server, search and weather pages.
+  - Homepage left side floating settings button: Gives users the ability to easily access the settings page from all pages
 - Swim Log - Allows users to document their swimming activity, such as their distance and hours.
-- Progress Tracker - Showcases users swim history (e.g., day, week, month and year).
+- Progress Tracker - Showcases users swim history in a dynamic bar chart for the day, week, month and year of all significant data (time, duration and sessions swam).
+- History Page - Accessed from the Tracker page, the history page allows users to input swim sessions up to two days in the past, giving users the ability to enter in there session later if needed.
 - Achievement Badges - Holds milestones that the users can obtain during their swimming journey, to boost user motivation.
-- Profile Page - Showcases users data that they want to share such as total distance, hours, username and reason for swimming if desired.
+- Join Server Page - Gives users the ability to talk with fellow swimmers all around the nation.
+- Search Page - Houses all user account profiles, allowing for the ability to search up fellow swimmer profiles, look at their public data and follow
+- Weather Page - User can enter in their location and find out the average temperature, humidity, wind speed, wind pressure and wind angle of the area
+- Settings Page - Combines three sections: Profile, Socials and Contact Us section
+    - Settings page left side floating PWA - Provides instructions on how to download the website as an app for easy accessibility 
+    - Profile section:
+        - Shows all public data of the user (username, followers, following, Level, Streak, total hours, duration, sessions and reason for swimming if they desire)
+        - At the bottom of the section is the "Control Panel" allowing users to logout or Delete their account
+    - Socials section:
+        - Provides all links to organization's social media accounts
+        - Holds data on owners phone number, email and the location of the organization
+    - Contact Us section:
+        - Allows users to send a direct message to the owners email regarding any concerns, bug fixes and improvements to the website 
 
 ## How it Works
 
@@ -63,6 +78,7 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - Copy all the CSS code into CSS files named with their corresponding file name.
 - Copy all the JS code into JS files named with their corresponding file name.
 - Make sure the files and images are in the same directory, or else program will fail to operate.
+- Make a Firebase project and copy the project config onto all JS files.
 - Run the program using your Live Reloading or Hot Reloading downloaded extension.
 
 ## References
