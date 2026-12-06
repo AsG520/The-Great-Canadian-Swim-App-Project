@@ -56,6 +56,81 @@ p:hover {
     flex-direction: column;
 }
 
+.navbar {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0 10px;
+    position: sticky;
+    bottom: 0;
+}
+
+.navbar-data-panel {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0 10px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    background-color: rgba(0, 0, 0);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+
+.navbar-operating-system-panel ul {
+    list-style-type: none;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(15px);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px 2px white;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar-operating-system-panel a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: #eff0f2;
+    color: black;
+}
+
+.navbar-operating-system-panel a:hover {
+    background-color: #eff0f2;
+    color: black;
+}
+
+.navbar li {
+    display: inline-block;
+}
+
+.navbar-operating-system-panep li {
+    display: inline-block;
+}
+
 /* HTML IDs */
 #back {
     height: 56px;
@@ -73,7 +148,16 @@ p:hover {
     border-right: none;
 }
 
-#download-app-logo {
+#step-1-android-download-app:hover,
+#step-2-android-download-app:hover,
+#step-3-android-download-app:hover,
+#step-4-android-download-app:hover,
+#step-5-android-download-app:hover,
+#step-6-android-download-app:hover {
+    transform: scale(1.025);
+}
+
+#android-download-app-logo {
     background-color: rgba(255, 255, 255, 0.5);
     border-radius: 16px;
     transform: translateX(-95px);
