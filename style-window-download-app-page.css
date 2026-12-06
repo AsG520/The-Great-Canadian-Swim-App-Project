@@ -1,0 +1,187 @@
+/* HTML Components */
+body {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(to right, #4a00e0, #8e2de2);
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: normal;
+    animation-name: fadeIn;
+    animation-duration: 1s;
+    color: white;
+    animation-delay: 0s;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-in-out;
+    overflow-x: hidden;
+    overflow-y: visible;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+h3,
+p,
+h1 {
+    text-align: left;
+    width: 100%;
+    max-width: 320px;
+}
+
+h1:hover,
+h3:hover,
+p:hover {
+    text-decoration-line: underline;
+}
+
+/* HTML Classes */
+.container {
+    width: min(327px, calc(100vw - 24px));
+    min-height: 100vh;
+    height: auto;
+    box-sizing: border-box;
+    padding: 24px 12px;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.navbar {
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0 10px;
+    position: sticky;
+    bottom: 0;
+}
+
+.navbar-data-panel {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0 10px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    background-color: rgba(0, 0, 0);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+
+.navbar-operating-system-panel ul {
+    list-style-type: none;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(15px);
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px 2px white;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar-operating-system-panel a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: #eff0f2;
+    color: black;
+}
+
+.navbar-operating-system-panel a:hover {
+    background-color: #eff0f2;
+    color: black;
+}
+
+.navbar li {
+    display: inline-block;
+}
+
+.navbar-operating-system-panep li {
+    display: inline-block;
+}
+
+/* HTML IDs */
+#back {
+    height: 56px;
+    width: min(324px, 100%);
+    color: white;
+    font-style: normal;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    background-color: rgba(15, 192, 252, 0.5);
+    border-radius: 28px;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+}
+
+#step-1-window-download-app:hover,
+#step-2-window-download-app:hover,
+#step-3-window-download-app:hover,
+#step-4-window-download-app:hover {
+    transform: scale(1.025);
+}
+
+#window-download-app-logo {
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    transform: translateX(-95px);
+    box-shadow: 0px 0px 20px 2px white;
+}
+
+#back:hover {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+#back:active {
+    transform: translateY(1px);
+}
+
+/* HTML @keyframes Animations */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}

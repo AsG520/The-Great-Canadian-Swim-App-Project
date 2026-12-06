@@ -546,8 +546,8 @@ followingLayout.addEventListener("click", () => {
 
 let appBox = document.getElementById("app-box");
 
-function callAppDownloadPage() {
-    window.location.href = "index-download-app-page.html";
+function calWindowlAppDownloadPage() {
+    window.location.href = "index-window-download-app-page.html";
 }
 
-appBox.addEventListener("click", callAppDownloadPage);
+appBox.addEventListener("click", calWindowlAppDownloadPage);
