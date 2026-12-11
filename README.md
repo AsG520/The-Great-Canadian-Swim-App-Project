@@ -25,39 +25,30 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 
 ## Features in App
 
-- Secure User Authentication - Users can create an account, sign in and access their data using Firebase Authentication.
-- Personal Profile - Users can enter in their own username, location, age, gender, height and weight.
+- Secure User Authentication - Users can create an account, sign in and access their data using Firebase authentication.
+- Personal Profile - Users can enter in their own username, location, age, gender, height, and weight.
 - Personalized User Categories - User can express themselves as a person living with a disability, supporter, parent/caregiver, swim club/coach or corporate/organization.
 - Reasons for Swimming - Users can share their reason behind participating and choose to display their reason on their public profile.
 - Goal Selection - Users can select one or more goal, including consistence through showing up, improving their health, supporting their community or stating that they have other reasons.
 - Profile Summary - A setup summary page displaying the user's written reason and goals entered in previously.
-- Greetings pop-up Screen - Showcases welcome message, positive quote, Exp, level, Streak and the date
-- Homepage - Holds all user's total data and community progress totals (duration, distance and session swam), your effort today, challenges (trips across provinces/Canada) and weekly snapshot.
-  - Homepage Navigation Footer: Displays options for users to access home, view log swim, date tracker, badges, join server, search and weather pages.
-  - Homepage left side floating settings button: Gives users the ability to easily access the settings page from all pages
-- Swim Log - Allows users to document their swimming activity, such as their distance and hours.
-- Progress Tracker - Showcases users swim history in a dynamic bar chart for the day, week, month and year of all significant data (time, duration and sessions swam).
-- History Page - Accessed from the Tracker page, the history page allows users to input swim sessions up to two days in the past, giving users the ability to enter in there session later if needed.
+- Greetings Pop-Up - Showcases welcome message, positive quote, exp, level, streak, and the date.
+- Homepage - Holds all user's total data and community progress totals (e.g., duration, distance, and session swam), your effort today, challenges (e.g., trips across provinces/Canada), and weekly snapshot.
+- Homepage Navigation Footer - Displays options for users to access home, view log swim, date tracker, badges, join server, search, and weather pages.
+- Settings Button - Gives users the ability to easily access the settings page from all pages. In which the user can seek their profile stats, control panel, organization social accounts, official website, and other important contact information.
+- Log Swim - Allows users to document their swimming activity, such as their distance and hours.
+- Progress Tracker - Showcases users swim history in a dynamic bar chart for the day, week, month, and year of all significant data (e.g., time, duration, and sessions swam).
+- History Page - Accessed from the tracker page. The history page allows users to input swim sessions up to two days in the past, giving users the ability to enter in a session later if needed.
 - Achievement Badges - Holds milestones that the users can obtain during their swimming journey, to boost user motivation.
-- Join Server Page - Gives users the ability to talk with fellow swimmers all around the nation.
-- Search Page - Houses all user account profiles, allowing for the ability to search up fellow swimmer profiles, look at their public data and follow
-- Weather Page - User can enter in their location and find out the average temperature, humidity, wind speed, wind pressure and wind angle of the area
-- Settings Page - Combines three sections: Profile, Socials and Contact Us section
-    - Settings page left side floating PWA - Provides instructions on how to download the website as an app for easy accessibility 
-    - Profile section:
-        - Shows all public data of the user (username, followers, following, Level, Streak, total hours, duration, sessions and reason for swimming if they desire)
-        - At the bottom of the section is the "Control Panel" allowing users to logout or Delete their account
-    - Socials section:
-        - Provides all links to organization's social media accounts
-        - Holds data on owners phone number, email and the location of the organization
-    - Contact Us section:
-        - Allows users to send a direct message to the owners email regarding any concerns, bug fixes and improvements to the website 
+- Server - Gives users the ability to talk with fellow swimmers all around the nation.
+- Search - Houses all user account profiles, allowing for the ability to search up other swimmer profiles, look at their public data and follow.
+- Weather - Users can enter in their location and find out the average temperature, humidity, wind speed, wind pressure, and wind angle of the area.
+- Settings - Combines three sections: profile, socials and contact us. Shows all public data of the user (e.g., username, followers, following, level, streak, total hours, duration, sessions, and reason for swimming. The control panel allows users to logout or delete their account. Furthermore, it provides all links to organization's social media accounts and holds data on founders phone number, email, and the location of the organization. Lastly, it allows users to send a direct message to the owners email regarding any concerns, bug fixes, and improvements to the application.
 
 ## How it Works
 
 - User must create an account and sign in, to be apart of the Great Canadian Swim community.
 - User credentials page must be completed for profile details (e.g., username, location, age, gender, height, and weight).
-- User must select an option under the tell us about you page (e.g., I live with a Disability, I am a Parent/Caregiver, I am a Supporter, Swim Club/Coach, School/Student, and Corporate/Organization).
+- User must select an option under the tell us about you page (e.g., I live with a disability, I am a parent/caregiver, I am a supporter, swim club/coach, school/student, and corporate/organization).
 - User must write a reason within the textbox and checkmark if they want to display this on their profile in the reason swimming page.
 - User must select a option for their goal (e.g., show up, improve my health, support my community, and other) in the goal page.
 - User will view the you're all set page, which provides a summary of your reason and goals.
