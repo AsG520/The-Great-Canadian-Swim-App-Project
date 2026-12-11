@@ -52,8 +52,8 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - User must write a reason within the textbox and checkmark if they want to display this on their profile in the reason swimming page.
 - User must select a option for their goal (e.g., show up, improve my health, support my community, and other) in the goal page.
 - User will view the you're all set page, which provides a summary of your reason and goals.
-- User will get directed to the home page, which displays challenges, weekly snapshot, today's effort, positive quote, and a footer that brings users to different pages.
-- The footer at the bottom of home page, will showcase options for user to view the contact, log swim, badge, tracker, and profile pages.
+- User will get directed to the home page, which displays challenges, weekly snapshot, grand community progress, today's community progress, today's effort, settings button, yes or no button for did you try today, and a footer that brings users to different pages.
+- The footer at the bottom of home page, will showcase options for user to view the home, log swim, tracker, badge, server, search, and weather pages.
 
 ## Requirements
 
