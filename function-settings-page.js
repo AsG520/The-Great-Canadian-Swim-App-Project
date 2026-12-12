@@ -159,7 +159,7 @@ onAuthStateChanged(auth, async user => {
             displayUsername = username.charAt(0).toUpperCase() + username.substring(1);
             usernameText.textContent = displayUsername;
             location = userData.location;
-            locationText.textContent = "🍁 " + location + ", Canada";
+            locationText.textContent = " " + location + ", Canada";
             yourReason = userData.myReason;
             yourReasonText.value = yourReason;
 

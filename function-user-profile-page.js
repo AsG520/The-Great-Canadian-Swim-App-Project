@@ -79,7 +79,7 @@ onAuthStateChanged(auth, async user => {
 
         // Location
         if (profileData.location) {
-            locationText.textContent = "🍁 " + profileData.location + ", Canada";
+            locationText.textContent = " " + profileData.location + ", Canada";
         } else {
             locationText.textContent = "N/A";
         }
