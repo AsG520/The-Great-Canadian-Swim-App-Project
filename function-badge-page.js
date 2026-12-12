@@ -205,7 +205,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge1SessionUnlocked");
                     badgefirstSplash.src = "first-splash-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 First Splash Badge Unlocked!", "first-splash-badge.png");
+                        await customBadgeAlert(" First Splash Badge Unlocked!", "first-splash-badge.png");
                         expIncrease += 250;
                     }
                 }
@@ -213,7 +213,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge15MinutesUnlocked");
                     badge15Minutes.src = "15-minutes-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 15 Minutes Badge Unlocked!", "15-minutes-badge.png");
+                        await customBadgeAlert(" 15 Minutes Badge Unlocked!", "15-minutes-badge.png");
                         expIncrease += 300;
                     }
                 }
@@ -221,7 +221,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge30MinutesUnlocked");
                     badge30Minutes.src = "30-minutes-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 30 Minutes Badge Unlocked!", "30-minutes-badge.png");
+                        await customBadgeAlert(" 30 Minutes Badge Unlocked!", "30-minutes-badge.png");
                         expIncrease += 600;
                     }
                 }
@@ -229,7 +229,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge1HourUnlocked");
                     badge1Hour.src = "1-hour-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 1 Hour Badge Unlocked!", "1-hour-badge.png");
+                        await customBadgeAlert(" 1 Hour Badge Unlocked!", "1-hour-badge.png");
                         expIncrease += 1200;
                     }
                 }
@@ -237,7 +237,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge2HoursUnlocked");
                     badge2Hours.src = "2-hours-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 2 Hours Badge Unlocked!", "2-hours-badge.png");
+                        await customBadgeAlert(" 2 Hours Badge Unlocked!", "2-hours-badge.png");
                         expIncrease += 2400;
                     }
                 }
@@ -245,7 +245,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge500MetersUnlocked");
                     badge500Meters.src = "500-meters-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 500 Meters Badge Unlocked!", "500-meters-badge.png");
+                        await customBadgeAlert(" 500 Meters Badge Unlocked!", "500-meters-badge.png");
                         expIncrease += 200;
                     }
                 }
@@ -253,7 +253,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge1KmUnlocked");
                     badge1Km.src = "1-kilometer-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 1 Kilometer Badge Unlocked!", "1-kilometer-badge.png");
+                        await customBadgeAlert(" 1 Kilometer Badge Unlocked!", "1-kilometer-badge.png");
                         expIncrease += 400;
                     }
                 }
@@ -261,7 +261,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge2KmUnlocked");
                     badge2Km.src = "2-kilometers-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 2 Kilometers Badge Unlocked!", "2-kilometers-badge.png");
+                        await customBadgeAlert(" 2 Kilometers Badge Unlocked!", "2-kilometers-badge.png");
                         expIncrease += 800;
                     }
                 }
@@ -269,7 +269,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge5KmUnlocked");
                     badge5Km.src = "5-kilometers-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 5 Kilometers Badge Unlocked!", "5-kilometers-badge.png");
+                        await customBadgeAlert(" 5 Kilometers Badge Unlocked!", "5-kilometers-badge.png");
                         expIncrease += 1600;
                     }
                 }
@@ -277,7 +277,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badge10KmUnlocked");
                     badge10Km.src = "10-kilometers-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 10 Kilometers Badge Unlocked!", "10-kilometers-badge.png");
+                        await customBadgeAlert(" 10 Kilometers Badge Unlocked!", "10-kilometers-badge.png");
                         expIncrease += 3200;
                     }
                 }
@@ -285,7 +285,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badgeAlbertaUnlocked");
                     badgeAlberta.src = "alberta-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Alberta Badge Unlocked!", "alberta-badge.png");
+                        await customBadgeAlert(" Alberta Badge Unlocked!", "alberta-badge.png");
                         expIncrease += 12000;
                     }
                 }
@@ -293,7 +293,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badgeBritishColumbiaUnlocked");
                     badgeBritishColumbia.src = "british-columbia-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 British Columbia Badge Unlocked!", "british-columbia-badge.png");
+                        await customBadgeAlert(" British Columbia Badge Unlocked!", "british-columbia-badge.png");
                         expIncrease += 13000;
                     }
                 }
@@ -301,7 +301,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badgeManitobaUnlocked");
                     badgeManitoba.src = "manitoba-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Manitoba Badge Unlocked!", "manitoba-badge.png");
+                        await customBadgeAlert(" Manitoba Badge Unlocked!", "manitoba-badge.png");
                         expIncrease += 10000;
                     }
                 }
@@ -309,7 +309,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badgeNewBrunswickUnlocked");
                     badgeNewBrunswick.src = "new-brunswick-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 New Brunswick Badge Unlocked!", "new-brunswick-badge.png");
+                        await customBadgeAlert(" New Brunswick Badge Unlocked!", "new-brunswick-badge.png");
                         expIncrease += 7000;
                     }
                 }
@@ -317,7 +317,7 @@ onAuthStateChanged(auth, user => {
                     const justUnlocked = unlockBadge("badgeNewfoundlandAndLabradorUnlocked");
                     badgeNewfoundlandAndLabrador.src = "newfoundland-and-labrador-badge.png";
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Newfoundland and Labrador Badge Unlocked!", "newfoundland-and-labrador-badge.png");
+                        await customBadgeAlert(" Newfoundland and Labrador Badge Unlocked!", "newfoundland-and-labrador-badge.png");
                         expIncrease += 8000;
                     }
                 }
@@ -325,7 +325,7 @@ onAuthStateChanged(auth, user => {
                     badgeQuebec.src = "quebec-badge.png";
                     const justUnlocked = unlockBadge("badgeQuebecUnlocked");
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Quebec Badge Unlocked!", "quebec-badge.png");
+                        await customBadgeAlert(" Quebec Badge Unlocked!", "quebec-badge.png");
                         expIncrease += 16000;
                     }
                 }
@@ -333,7 +333,7 @@ onAuthStateChanged(auth, user => {
                     badgeNovaScotia.src = "nova-scotia-badge.png";
                     const justUnlocked = unlockBadge("badgeNovaScotiaUnlocked");
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Nova Scotia Badge Unlocked!", "nova-scotia-badge.png");
+                        await customBadgeAlert(" Nova Scotia Badge Unlocked!", "nova-scotia-badge.png");
                         expIncrease += 6000;
                     }
                 }
@@ -341,7 +341,7 @@ onAuthStateChanged(auth, user => {
                     badgeOntario.src = "ontario-badge.png";
                     const justUnlocked = unlockBadge("badgeOntarioUnlocked");
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Ontario Badge Unlocked!", "ontario-badge.png");
+                        await customBadgeAlert(" Ontario Badge Unlocked!", "ontario-badge.png");
                         expIncrease += 14000;
                     }
                 }
@@ -349,7 +349,7 @@ onAuthStateChanged(auth, user => {
                     badgePrinceEdwardIsland.src = "prince-edward-island-badge.png";
                     const justUnlocked = unlockBadge("badgePrinceEdwardIslandUnlocked");
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Prince Edward Island Badge Unlocked!", "prince-edward-island-badge.png");
+                        await customBadgeAlert(" Prince Edward Island Badge Unlocked!", "prince-edward-island-badge.png");
                         expIncrease += 5000;
                     }
                 }
@@ -357,7 +357,7 @@ onAuthStateChanged(auth, user => {
                     badgeSaskatchewan.src = "saskatchewan-badge.png";
                     const justUnlocked = unlockBadge("badgeSaskatchewanUnlocked");
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Saskatchewan Badge Unlocked!", "saskatchewan-badge.png");
+                        await customBadgeAlert(" Saskatchewan Badge Unlocked!", "saskatchewan-badge.png");
                         expIncrease += 11000;
                     }
                 }
@@ -365,7 +365,7 @@ onAuthStateChanged(auth, user => {
                     badgeNorthwestTerritories.src = "northwest-territories-badge.png";
                     const justUnlocked = unlockBadge("badgeNorthwestTerritoriesUnlocked");
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Northwest Territories Badge Unlocked!", "northwest-territories-badge.png");
+                        await customBadgeAlert(" Northwest Territories Badge Unlocked!", "northwest-territories-badge.png");
                         expIncrease += 15000;
                     }
                 }
@@ -373,7 +373,7 @@ onAuthStateChanged(auth, user => {
                     badgeNunavut.src = "nunavut-badge.png";
                     const justUnlocked = unlockBadge("badgeNunavutUnlocked");
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Nunavut Badge Unlocked!", "nunavut-badge.png");
+                        await customBadgeAlert(" Nunavut Badge Unlocked!", "nunavut-badge.png");
                         expIncrease += 17000;
                     }
                 }
@@ -381,7 +381,7 @@ onAuthStateChanged(auth, user => {
                     badgeYukon.src = "yukon-badge.png";
                     const justUnlocked = unlockBadge("badgeYukonUnlocked");
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Yukon Badge Unlocked!", "yukon-badge.png");
+                        await customBadgeAlert(" Yukon Badge Unlocked!", "yukon-badge.png");
                         expIncrease += 9000;
                     }
                 }
@@ -389,7 +389,7 @@ onAuthStateChanged(auth, user => {
                     badgeCanada.src = "canada-badge.png";
                     const justUnlocked = unlockBadge("badgeCanadaUnlocked");
                     if (justUnlocked) {
-                        await customBadgeAlert("🏅 Canada Badge Unlocked!", "canada-badge.png");
+                        await customBadgeAlert(" Canada Badge Unlocked!", "canada-badge.png");
                         expIncrease += 20000;
                     }
                 }
