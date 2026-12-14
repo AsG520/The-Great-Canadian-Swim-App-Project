@@ -68,11 +68,11 @@ submissionButton.addEventListener("click", async () => {
     // Get the distance entered by the user
     let distanceEntered = Number(distance.value);
 
-    // Check whether the user entered a valid distance
-    if (distance.value === "" || isNaN(distanceEntered) || distanceEntered <= 0) {
-        alert("Please enter a valid distance.");
-        return;
-    }
+   // Check whether the user entered a valid distance
+  if (distance.value === "" || isNaN(distanceEntered) || distanceEntered <= 0) {
+    alert("Please enter a valid distance.");
+    return;
+  }
 
     // Convert the distance into kilometres
     if (distanceUnit.value === "Meters") {
@@ -84,14 +84,19 @@ submissionButton.addEventListener("click", async () => {
     // Get the time entered by the user
     let timeEntered = Number(time.value);
     // Check whether the user entered a valid time
-    if (time.value === "" || isNaN(timeEntered) || timeEntered <= 0) {
-        alert("Please enter a valid swimming duration.");
-        return;
-    }
+     if (time.value === "" || isNaN(timeEntered) || timeEntered <= 0) {
+    alert("Please enter a valid time.");
+    return;
+  }
     // Convert the selected time unit into hours
     if (timeUnit.value === "Minutes") {
         timeEntered = timeEntered / 60;
     }
+
+     // Round distance and time to 2 decimal places
+  distanceEntered = Number(distanceEntered.toFixed(2));
+  timeEntered = Number(timeEntered.toFixed(2));
+  
     // Convert the duration into minutes for calculating EXP
     const timeInMinutes = timeEntered * 60;
 

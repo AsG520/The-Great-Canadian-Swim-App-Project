@@ -88,7 +88,7 @@ h4:hover {
     font-size: 18px;
     display: flex;
     text-align: left;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     border-top: none;
     border-bottom: none;

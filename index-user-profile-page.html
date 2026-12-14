@@ -14,7 +14,7 @@
     <title>User Profile Page: The Great Canadian Swim App - 2026</title>
   </head>
   <body>
-    <div id="settings-box" title="Settings" aria-label="Settings.">
+    <div id="settings-box" title="Settings">
       <span aria-hidden="true" style="font-size: 35px">⚙️</span>
     </div>
     <div class="container">
@@ -22,7 +22,6 @@
       <div class="profile">
         <img
           src="profile-picture.png"
-          alt="Picture of profile."
           id="img-profile"
           height="125"
           width="125"
@@ -41,121 +40,56 @@
         </div>
       </div>
       <br />
-      <select
-        id="follow-and-unfollow-selection"
-        aria-label="Follow or unfollow user."
-      >
+      <select id="follow-and-unfollow-selection">
         <option id="follow-selection">Follow</option>
         <option id="unfollow-selection">Unfollow</option>
       </select>
       <br />
       <div id="user-stats-details">
         <div id="exp-details">
-          <label id="exp-word"> Exp</label>
-          <input
-            type="text"
-            id="exp"
-            value="0"
-            readonly
-            aria-label="Experience points."
-          />
+          <label id="exp-word"> Experience</label>
+          <input type="text" id="exp" value="0" readonly />
         </div>
         <div id="level-details">
-          <label id="level-word"
-            > Level</label
-          >
-          <input
-            type="text"
-            id="level"
-            value="0"
-            readonly
-            aria-label="Level."
-          />
+          <label id="level-word"> Level</label>
+          <input type="text" id="level" value="0" readonly />
         </div>
         <div id="streak-details">
-          <label id="streak-word"
-            > Streak</label
-          >
-          <input
-            type="text"
-            id="streak"
-            value="0"
-            readonly
-            aria-label="Streak."
-          />
+          <label id="streak-word"> Streak</label>
+          <input type="text" id="streak" value="0" readonly />
         </div>
       </div>
       <br />
       <br />
-      <label id="their-why-word"
-        > Their Why?</label
-      >
-      <input type="text" id="why-container" aria-label="Their why?" readonly />
+      <label id="their-why-word"> Their Why?</label>
+      <input type="text" id="why-container" readonly />
       <br />
       <div class="user-information">
-        <label id="days-swum-word"
-          > Days Swum (#)</label
-        >
+        <label for="days-swum" id="days-swum-word"> Days Swum (#)</label>
         <br />
-        <input
-          type="number"
-          id="days-swum"
-          readonly
-          aria-label="Days swum."
-          value="0"
-        />
+        <input type="number" id="days-swum" readonly value="0" />
         <br />
-        <label id="total-distance-word"
-          > Total Distance (km)</label
-        >
+        <label id="total-distance-word"> Total Distance (km)</label>
         <br />
-        <input
-          type="number"
-          id="total-distance"
-          readonly
-          aria-label="Total distance."
-          value="0"
-        />
+        <input type="number" id="total-distance" readonly value="0" />
         <br />
-        <label id="total-hours-word"
-          > Total Duration (h)</label
-        >
-        <input
-          type="number"
-          id="total-hours"
-          readonly
-          aria-label="Total minutes."
-          value="0"
-        />
+        <label id="total-hours-word"> Total Duration (h)</label>
+        <input type="number" id="total-hours" readonly value="0" />
         <br />
         <label id="goal-word"> Goal</label>
         <br />
-        <input
-          type="text"
-          id="goal"
-          readonly
-          aria-label="Goal."
-          placeholder="N/A"
-        />
+        <input type="text" id="goal" readonly placeholder="N/A" />
         <br />
-        <label id="age-word"><span aria-hidden="true">⏳</span> Age</label>
+        <label>Age</label>
         <br />
-        <input type="number" id="age" readonly aria-label="Age." value="0" />
+        <input type="number" id="age" readonly value="0" />
         <br />
-        <label id="gender-word"
-          > Gender</label
-        >
+        <label id="gender-word"> Gender</label>
         <br />
-        <input
-          type="text"
-          id="gender"
-          readonly
-          aria-label="Gender."
-          value="N/A"
-        />
+        <input type="text" id="gender" readonly value="N/A" />
       </div>
       <br />
-      <input type="button" id="back" value="⬅ Back" aria-label="Back." />
+      <input type="button" id="back" value="Back" />
     </div>
     <br />
     <script type="module" src="function-user-profile-page.js"></script>

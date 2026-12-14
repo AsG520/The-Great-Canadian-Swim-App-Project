@@ -18,18 +18,17 @@
     <title>Settings Page: The Great Canadian Swim App - 2026</title>
   </head>
   <body>
-    <div id="app-box" title="Download App" aria-label="Download app.">
-      
+    <div id="app-box" title="Download App">
+      <span aria-hidden="true" style="font-size: 35px">📲</span>
     </div>
     <br />
     <div class="container-profile">
       <br />
       <br />
-      <h1 id="profile-word"> Profile</h1>
+      <h1 id="profile-word">Profile</h1>
       <div class="profile">
         <img
           src="profile-picture.png"
-          alt="Picture of profile."
           id="img-profile"
           class="image-profile"
           height="125"
@@ -37,13 +36,7 @@
         />
         <br />
         <i class="bx bx-pencil" id="pencile-icon"></i>
-        <input
-          type="file"
-          name=""
-          id="select-file"
-          class="file"
-          aria-label="Select a profile picture."
-        />
+        <input type="file" name="" id="select-file" class="file"/>
       </div>
       <h3 id="username-details">Anonymous</h3>
       <h4 id="location-details">N/A</h4>
@@ -61,116 +54,54 @@
       <br />
       <div id="user-stats-details">
         <div id="exp-details">
-          <label id="exp-word"> Exp</label>
-          <input
-            type="text"
-            id="exp"
-            value="0"
-            readonly
-            aria-label="Experience points."
-          />
+          <label id="exp-word"> Experience</label>
+          <input type="text" id="exp" value="0" readonly/>
         </div>
         <div id="level-details">
-          <label id="level-word"
-            > Level</label
-          >
-          <input
-            type="text"
-            id="level"
-            value="0"
-            readonly
-            aria-label="Level."
-          />
+          <label id="level-word"> Level</label>
+          <input type="text" id="level" value="0" readonly/>
         </div>
         <div id="streak-details">
-          <label id="streak-word"
-            > Streak</label
-          >
-          <input
-            type="text"
-            id="streak"
-            value="0"
-            readonly
-            aria-label="Streak."
-          />
+          <label id="streak-word"> Streak</label>
+          <input type="text" id="streak" value="0" readonly/>
         </div>
       </div>
       <br />
       <br />
       <label id="my-why-word"> My Why?</label>
-      <input type="text" id="why-container" aria-label="My why?" readonly />
+      <input type="text" id="why-container" readonly/>
       <br />
       <div class="user-information">
-        <label id="days-swum-word"
-          > Days Swum (#)</label
-        >
+        <label for="days-swum" id="days-swum-word"> Days Swum (#)</label>
         <br />
-        <input
-          type="number"
-          id="days-swum"
-          readonly
-          aria-label="Days swum."
-          value="0"
-        />
+        <input type="number" id="days-swum" readonly value="0"/>
         <br />
-        <label id="total-distance-word"
-          > Total Distance (km)</label
-        >
+        <label id="total-distance-word"> Total Distance (km)</label>
         <br />
-        <input
-          type="number"
-          id="total-distance"
-          readonly
-          aria-label="Total distance."
-          value="0"
-        />
+        <input type="number" id="total-distance" readonly value="0"/>
         <br />
-        <label id="total-hours-word"
-          > Total Duration (h)</label
-        >
-        <input
-          type="number"
-          id="total-hours"
-          readonly
-          aria-label="Total minutes."
-          value="0"
-        />
+        <label id="total-hours-word"> Total Duration (h)</label>
+        <input type="number" id="total-hours" readonly value="0"/>
         <br />
         <label id="goal-word"> Goal</label>
         <br />
-        <input
-          type="text"
-          id="goal"
-          readonly
-          aria-label="Goal."
-          placeholder="N/A"
-        />
+        <input type="text" id="goal" readonly placeholder="N/A"/>
         <br />
-        <label id="age-word"><span aria-hidden="true">⏳</span> Age</label>
+        <label id="age-word">Age</label>
         <br />
-        <input type="number" id="age" readonly aria-label="Age." value="0" />
+        <input type="number" id="age" readonly value="0"/>
         <br />
-        <label id="gender-word"
-          > Gender</label
-        >
+        <label id="gender-word"> Gender</label>
         <br />
-        <input
-          type="text"
-          id="gender"
-          readonly
-          aria-label="Gender."
-          value="N/A"
-        />
+        <input type="text" id="gender" readonly value="N/A"/>
         <br />
         <br />
       </div>
     </div>
     <br />
     <div id="control-panel-layout">
-      <select id="control-panel" aria-label="Control panel.">
-        <option disabled selected>
-           Control Panel
-        </option>
+      <select id="control-panel">
+        <option disabled selected>Control Panel</option>
         <option>Logout</option>
         <option>Delete Account</option>
       </select>
@@ -179,42 +110,38 @@
     <br />
     <div id="information-details">
       <div id="social-details">
-        <div id="socials-word"> Socials</div>
-        <a title="TikTok" aria-label="TikTok.">
+        <div id="socials-word">Socials</div>
+        <a title="TikTok">
           <img
             src="tiktok-logo.png"
             width="45"
             height="45"
             id="tiktok-picture"
-            alt="Picture of TikTok logo."
           />
         </a>
-        <a href="https://www.instagram.com/improvingpots" title="Instagram" aria-label="Instagram.">
+        <a href="https://www.instagram.com/improvingpots" title="Instagram">
           <img
             src="instagram-logo.png"
             width="45"
             height="45"
             id="instagram-picture"
-            alt="Picture of Instagram logo."
           />
         </a>
-        <a href="https://www.twitter.com/improvingpots" title="Twitter" aria-label="Twitter.">
+        <a href="https://www.twitter.com/improvingpots" title="Twitter">
           <img
             src="twitter-logo.png"
             width="45"
             height="45"
             id="twitter-picture"
-            alt="Picture of Twitter logo."
           />
         </a>
       </div>
       <div id="location-details">
-        <div id="location-word">
-           Location
-        </div>
+        <div id="location-word">Location</div>
         <br />
         <a href="https://maps.app.goo.gl/kD3654eT9oaeuVN46" id="location"
-           aria-label="Open location in Google Maps.">3029 Clayhill Rd, Mississauga, ON L5B 4L2</a
+        >PO BOX 20036<br />Mississauga RPO Dundas<br />Clayhill Mississauga<br />ON
+          L5B4L7</a
         >
       </div>
       <iframe
@@ -226,80 +153,55 @@
         allowfullscreen
         loading="lazy"
         referrerpolicy="strict-origin-when-cross-origin"
-       aria-label="Map showing the location."></iframe>
+      ></iframe>
       <div id="website-details">
-        <div id="website-word"> Website</div>
+        <div id="website-word">Website</div>
         <br />
-        <a href="https://stephaniemanica.com/" id="website"
-           aria-label="Visit Stephaniemanica.com.">https://stephaniemanica<br />.com</a
+        <a href="https://greatcanadianswim.ca/" id="website"
+        >greatcanadianswim<br />.ca</a
         >
       </div>
       <div id="phone-details">
-        <div id="phone-word"><span aria-hidden="true">📞</span> Phone</div>
+        <div id="phone-word">Phone</div>
         <br />
-        <a href="wa.me/4165509762" id="phone-number" aria-label="Call +1 (416) 550 - 9762."> +1 (416) 550 - 9762 </a>
+        <a href="wa.me/4165509762" id="phone-number"> +1 (416) 550 - 9762 </a>
       </div>
       <div id="email-details">
-        <div id="email-word-box"> Email</div>
+        <div id="email-word-box">Email</div>
         <br />
-        <a href="mailto:steffmanica@gmail.com" id="email-address" aria-label="Email steffimanica@gmail.com.">
-          steffimanica@gmail.com
+        <a href="mailto:greatcanadianswimapp@gmail.com" id="email-address">
+          greatcanadianswimapp<br />@gmail.com
         </a>
       </div>
     </div>
     <br />
     <div class="container-contact-us">
-      <h1 id="contact-us-word">
-         Contact Us
-      </h1>
+      <h1 id="contact-us-word">Contact Us</h1>
       <img
         src="loader-logo.png"
         width="120"
         height="100"
         id="contact-us-page-logo"
-        alt="Picture of Great Canadian Swim logo."
       />
       <br />
       <form>
         <label id="name-word"> Name</label>
-        <input
-          type="text"
-          id="name"
-          placeholder="Enter your name"
-          aria-label="Enter your name."
-        />
+        <input type="text" id="name" placeholder="Enter your name"/>
         <br />
         <label id="email-word"> Email</label>
-        <input
-          type="text"
-          id="email"
-          placeholder="Enter your email address"
-          aria-label="Enter your email address."
-        />
+        <input type="text" id="email" placeholder="Enter your email address"/>
         <br />
-        <label id="subject-word"
-          > Subject</label
-        >
+        <label id="subject-word"> Subject</label>
         <input
           type="text"
           id="subject"
           placeholder="Enter a subject for your message"
-          aria-label="Enter a subject for your message."
         />
         <br />
-        <label id="message-word"
-          > Message</label
-        >
-        <input
-          type="text"
-          id="message"
-          placeholder="Enter your message"
-          aria-label="Enter your message."
-        />
+        <label id="message-word"> Message</label>
+        <input type="text" id="message" placeholder="Enter your message"/>
         <br />
-        <button id="send" aria-label="Send.">
-           Send
-        </button>
+        <button id="send">Send</button>
       </form>
     </div>
     <br />
@@ -307,48 +209,45 @@
       <ul>
         <li>
           <a href="index-main-page.html" title="Home"
-             aria-label="Home."><span aria-hidden="true">🏠</span></a
+          ><span aria-hidden="true">🏠</span></a
           >
         </li>
         <li>
           <a href="index-log-swim-page.html" title="Log Swim"
-             aria-label="Log Swim."><span aria-hidden="true">✏️</span></a
+          ><span aria-hidden="true">✏️</span></a
           >
         </li>
         <li>
           <a href="index-date-tracker-distance-daily.html" title="Date Trackers"
-             aria-label="Date Trackers."><span aria-hidden="true">⏳</span></a
+          ><span aria-hidden="true">⏳</span></a
           >
         </li>
         <li>
           <a href="index-badge-page.html" title="Badges"
-             aria-label="Badges."><span aria-hidden="true">🏆</span></a
+          ><span aria-hidden="true">🏆</span></a
           >
         </li>
         <li>
           <a href="index-join-server-page.html" title="Server"
-             aria-label="Server."><span aria-hidden="true">💬</span></a
+          ><span aria-hidden="true">💬</span></a
           >
         </li>
         <li>
           <a href="index-search-page.html" title="Search"
-             aria-label="Search."><span aria-hidden="true">🔍</span></a
+          ><span aria-hidden="true">🔍</span></a
           >
         </li>
         <li>
           <a href="index-weather-page.html" title="Weather"
-             aria-label="Weather."><span aria-hidden="true">☀️</span></a
+          ><span aria-hidden="true">☀️</span></a
           >
         </li>
         <li></li>
       </ul>
     </nav>
     <br />
-    <a href="index-terms-of-use-page.html" target="_blank" title="Terms of Use" aria-label="Terms of Use.">
-      <div id="footer-details">
-         Privacy Policy / Terms of Use /
-        Disclaimer 
-      </div>
+    <a href="index-terms-of-use-page.html" target="_blank" title="Terms of Use">
+      <div id="footer-details">Privacy Policy / Terms of Use / Disclaimer</div>
     </a>
     <script type="module" src="function-settings-page.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>

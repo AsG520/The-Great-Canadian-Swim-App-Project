@@ -12,7 +12,7 @@
         <link rel="stylesheet" href="style-main-page.css" />
     </head>
     <body>
-    <div id="settings-box" title="Settings" aria-label="Settings.">
+    <div id="settings-box" title="Settings">
         <span aria-hidden="true" style="font-size: 35px">⚙️</span>
     </div>
         <br>
@@ -21,8 +21,8 @@
             <div id="label-and-button-layout">
                 <label> Did you try today?</label>
             <div id="yes-no-button-layout">
-            <input type="button" id="yes-button" value=" Yes" aria-label="Yes." />
-            <input type="button" id="no-button" value=" No" aria-label="No." />
+            <input type="button" id="yes-button" value=" Yes"/>
+            <input type="button" id="no-button" value=" No"/>
             </div>
             </div>  
             <br>
@@ -30,17 +30,18 @@
             <div id="top-row-effort-today">
                 <div class="distance-details">
                 <label> Distance (m)</label>
-                <input type="text" id="total-distance" readonly value="0" aria-label="Total distance in meters.">
+                <!-- <input type="text" id="total-distance" readonly value="0"> -->
+                <output id="total-distance" > 0</output>
             </div>
             </div>
             <div id="bottom-row-effort-today">
                 <div class="time-details">
                 <label> Duration (min)</label>
-                <input type="text" id="total-time" readonly value="0" aria-label="Total duration in minutes.">
+                <input type="text" id="total-time" readonly value="0">
             </div>
             <div class="session-details">
                 <label> Sessions (#)</label>
-                <input type="text" id="total-sessions" readonly value="0" aria-label="Total sessions.">
+                <input type="text" id="total-sessions" readonly value="0">
             </div>
             </div>
         </div>
@@ -53,23 +54,25 @@
             <div id="today-community-distance-details">
                 <label> Distance (km)</label>
                 <input type="text" id="today-community-distance" readonly
-                    value="0" aria-label="Today's community distance in kilometers.">
+                    value="0"
+                >
             </div>
             <div id="today-community-sessions-details">
                 <label> Sessions (#)</label>
                 <input type="text" id="today-community-sessions" readonly
-                    value="0" aria-label="Today's community sessions.">
+                    value="0"
+                >
             </div>
             </div>
             <div id="bottom-row-community-progress">
             <div id="today-community-time-details">
                 <label> Duration (h)</label>
-                <input type="text" id="today-community-time" readonly value="0" aria-label="Today's community duration in hours.">
+                <input type="text" id="today-community-time" readonly value="0">
             </div>
             <br>
             <div id="today-trips-of-canada-details">
                 <label> Trips of Canada (#)</label>
-                <input type="text" id="today-trips-of-canada" readonly value="0" aria-label="Today's trips of Canada.">
+                <input type="text" id="today-trips-of-canada" readonly value="0">
             </div>
             </div>
         </div>
@@ -81,27 +84,29 @@
             <div id="total-community-distance-details">
                 <label> Distance (km)</label>
                 <input type="text" id="total-community-distance" readonly
-                    value="0" aria-label="Total community distance in kilometers.">
+                    value="0"
+                >
             </div>
             <div id="total-community-sessions-details">
                 <label> Sessions (#)</label>
                 <input type="text" id="total-community-sessions" readonly
-                    value="0" aria-label="Total community sessions.">
+                    value="0"
+                >
             </div>
             </div>
             <div id="bottom-row-grand-community-progress">
             <div id="total-community-hours-details">
                 <label> Duration (h)</label>
-                <input type="text" id="total-community-time" readonly value="0" aria-label="Total community duration in hours.">
+                <input type="text" id="total-community-time" readonly value="0">
             </div>
             <div id="total-trips-of-canada-details">
                 <label> Trips of Canada (#)</label>
-                <input type="text" id="total-trips-of-canada" readonly value="0" aria-label="Total trips of Canada.">
+                <input type="text" id="total-trips-of-canada" readonly value="0">
             </div>
         </div>
         </div>
         <br>
-        <h3 id="word-challenges"> Challenges</h3>
+        <h3 id="word-challenges"> My Challenges</h3>
         <br>
         <div class="challenges">
             <div class="carousel">
@@ -111,7 +116,8 @@
                             Alberta
                             <br />
                             <input type="text" class="alberta-trips" readonly
-                                value="0" aria-label="Alberta trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -119,7 +125,8 @@
                             British Columbia
                             <br />
                             <input type="text" class="british-columbia-trips"
-                                readonly value="0" aria-label="British Columbia trips percentage." /> %
+                                readonly value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -127,7 +134,8 @@
                             Manitoba
                             <br />
                             <input type="text" class="manitoba-trips" readonly
-                                value="0" aria-label="Manitoba trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -135,7 +143,8 @@
                             New Brunswick
                             <br />
                             <input type="text" class="new-brunswick-trips"
-                                readonly value="0" aria-label="New Brunswick trips percentage." /> %
+                                readonly value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -144,7 +153,8 @@
                             <br />
                             <input type="text"
                                 class="newfoundland-and-labrador-trips" readonly
-                                value="0" aria-label="Newfoundland and Labrador trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -152,7 +162,8 @@
                             Nova Scotia
                             <br />
                             <input type="text" class="nova-scotia-trips"
-                                readonly value="0" aria-label="Nova Scotia trips percentage." />
+                                readonly value="0"
+                            />
                             %
                         </div>
                     </div>
@@ -161,7 +172,8 @@
                             Ontario
                             <br />
                             <input type="text" class="ontario-trips" readonly
-                                value="0" aria-label="Ontario trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -170,7 +182,8 @@
                             <br />
                             <input type="text"
                                 class="prince-edward-island-trips" readonly
-                                value="0" aria-label="Prince Edward Island trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -178,7 +191,8 @@
                             Quebec
                             <br />
                             <input type="text" class="quebec-trips" readonly
-                                value="0" aria-label="Quebec trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -186,7 +200,8 @@
                             Saskatchewan
                             <br />
                             <input type="text" class="saskatchewan-trips"
-                                readonly value="0" aria-label="Saskatchewan trips percentage." /> %
+                                readonly value="0"
+                            /> %
                         </div>
                     </div>
                 </div>
@@ -196,7 +211,8 @@
                             Alberta
                             <br />
                             <input type="text" class="alberta-trips" readonly
-                                value="0" aria-label="Alberta trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -204,7 +220,8 @@
                             British Columbia
                             <br />
                             <input type="text" class="british-columbia-trips"
-                                readonly value="0" aria-label="British Columbia trips percentage." /> %
+                                readonly value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -212,7 +229,8 @@
                             Manitoba
                             <br />
                             <input type="text" class="manitoba-trips" readonly
-                                value="0" aria-label="Manitoba trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -220,7 +238,8 @@
                             New Brunswick
                             <br />
                             <input type="text" class="new-brunswick-trips"
-                                readonly value="0" aria-label="New Brunswick trips percentage." /> %
+                                readonly value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -229,7 +248,8 @@
                             <br />
                             <input type="text"
                                 class="newfoundland-and-labrador-trips" readonly
-                                value="0" aria-label="Newfoundland and Labrador trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -237,7 +257,8 @@
                             Nova Scotia
                             <br />
                             <input type="text" class="nova-scotia-trips"
-                                readonly value="0" aria-label="Nova Scotia trips percentage." />
+                                readonly value="0"
+                            />
                             %
                         </div>
                     </div>
@@ -246,7 +267,8 @@
                             Ontario
                             <br />
                             <input type="text" class="ontario-trips" readonly
-                                value="0" aria-label="Ontario trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -255,7 +277,8 @@
                             <br />
                             <input type="text"
                                 class="prince-edward-island-trips" readonly
-                                value="0" aria-label="Prince Edward Island trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -263,7 +286,8 @@
                             Quebec
                             <br />
                             <input type="text" class="quebec-trips" readonly
-                                value="0" aria-label="Quebec trips percentage." /> %
+                                value="0"
+                            /> %
                         </div>
                     </div>
                     <div class="card">
@@ -271,13 +295,14 @@
                             Saskatchewan
                             <br />
                             <input type="text" class="saskatchewan-trips"
-                                readonly value="0" aria-label="Saskatchewan trips percentage." /> %
+                                readonly value="0"
+                            /> %
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <h3 id="grand-snapshot-word"> Grand Snapshot</h3>
+        <h3 id="grand-snapshot-word"> My Grand Snapshot</h3>
         <div class="carousel-weekly-snapshot">
             <div class="group-weekly-snapshot">
                 <div class="card-weekly-snapshot">
@@ -286,7 +311,7 @@
                         <br />
                         <br />
                         Total: <input type="text" class="active-duration-number"
-                            readonly value="0" aria-label="Active duration in hours." />h
+                            readonly value="0"/>h
                         <br />
                         <br />
                         Total time spent in the water!
@@ -298,7 +323,7 @@
                         <br />
                         <br />
                         Total: <input type="text" class="session-number"
-                            readonly value="0" aria-label="Total sessions." /> #
+                            readonly value="0"/> #
                         <br />
                         <br />
                         Total number of sessions completed!
@@ -310,83 +335,7 @@
                         <br />
                         <br />
                         Total: <input type="text" class="distance-number"
-                            readonly value="0" aria-label="Total distance in kilometers." /> km
-                        <br />
-                        <br />
-                        Total distance completed!
-                    </div>
-                </div>
-            </div>
-            <div class="group-weekly-snapshot" aria-hidden="true">
-                <div class="card-weekly-snapshot">
-                    <div class="active-duration">
-                        ⏱ Active Duration
-                        <br />
-                        <br />
-                        Total: <input type="text" class="active-duration-number"
-                            readonly value="0" aria-label="Active duration in hours." />h
-                        <br />
-                        <br />
-                        Total time spent in the water!
-                    </div>
-                </div>
-                <div class="card-weekly-snapshot">
-                    <div class="sessions">
-                         Sessions
-                        <br />
-                        <br />
-                        Total: <input type="text" class="session-number"
-                            readonly value="0" aria-label="Total sessions." /> #
-                        <br />
-                        <br />
-                        Total number of sessions completed!
-                    </div>
-                </div>
-                <div class="card-weekly-snapshot">
-                    <div class="distance">
-                         Distance
-                        <br />
-                        <br />
-                        Total: <input type="text" class="distance-number"
-                            readonly value="0" aria-label="Total distance in kilometers." /> km
-                        <br />
-                        <br />
-                        Total distance completed!
-                    </div>
-                </div>
-            </div>
-              <div class="group-weekly-snapshot" aria-hidden="true">
-                <div class="card-weekly-snapshot">
-                    <div class="active-duration">
-                        ⏱ Active Duration
-                        <br />
-                        <br />
-                        Total: <input type="text" class="active-duration-number"
-                            readonly value="0" aria-label="Active duration in hours." />h
-                        <br />
-                        <br />
-                        Total time spent in the water!
-                    </div>
-                </div>
-                <div class="card-weekly-snapshot">
-                    <div class="sessions">
-                         Sessions
-                        <br />
-                        <br />
-                        Total: <input type="text" class="session-number"
-                            readonly value="0" aria-label="Total sessions." /> #
-                        <br />
-                        <br />
-                        Total number of sessions completed!
-                    </div>
-                </div>
-                <div class="card-weekly-snapshot">
-                    <div class="distance">
-                         Distance
-                        <br />
-                        <br />
-                        Total: <input type="text" class="distance-number"
-                            readonly value="0" aria-label="Total distance in kilometers." /> km
+                            readonly value="0"/> km
                         <br />
                         <br />
                         Total distance completed!
@@ -399,13 +348,13 @@
         <br>
         <nav class="navbar">
             <ul>
-                <li><a href="index-main-page.html" title="Home" aria-label="Home."><span aria-hidden="true">🏠</span></a></li>
-                <li><a href="index-log-swim-page.html" title="Log Swim" aria-label="Log Swim."><span aria-hidden="true">✏️</span></a></li>
-                <li><a href="index-date-tracker-distance-daily.html" title="Date Trackers" aria-label="Date Trackers."><span aria-hidden="true">⏳</span></a></li>
-                <li><a href="index-badge-page.html" title="Badges" aria-label="Badges."><span aria-hidden="true">🏆</span></a></li>
-                <li><a href="index-join-server-page.html" title="Server" aria-label="Server."><span aria-hidden="true">💬</span></a></li>
-                <li><a href="index-search-page.html" title="Search" aria-label="Search."><span aria-hidden="true">🔍</span></a></li>
-                <li><a href="index-weather-page.html" title="Weather" aria-label="Weather."><span aria-hidden="true">☀️</span></a></li>
+                <li><a href="index-main-page.html" title="Home"><span aria-hidden="true">🏠</span></a></li>
+                <li><a href="index-log-swim-page.html" title="Log Swim"><span aria-hidden="true">✏️</span></a></li>
+                <li><a href="index-date-tracker-distance-daily.html" title="Date Trackers"><span aria-hidden="true">⏳</span></a></li>
+                <li><a href="index-badge-page.html" title="Badges"><span aria-hidden="true">🏆</span></a></li>
+                <li><a href="index-join-server-page.html" title="Server"><span aria-hidden="true">💬</span></a></li>
+                <li><a href="index-search-page.html" title="Search"><span aria-hidden="true">🔍</span></a></li>
+                <li><a href="index-weather-page.html" title="Weather"><span aria-hidden="true">☀️</span></a></li>
             </ul>
         </nav>
         <script type="module" src="function-main-page.js"></script>

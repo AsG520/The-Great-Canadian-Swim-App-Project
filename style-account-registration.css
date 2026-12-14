@@ -43,7 +43,7 @@ input::placeholder {
 input[type="text"],
 input[type="password"] {
     color: rgb(28, 60, 101);
-    text-align: center;
+    text-align: left;
 }
 
 /* HTML Classes */

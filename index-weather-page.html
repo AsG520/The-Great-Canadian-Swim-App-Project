@@ -13,7 +13,7 @@
     <title>Weather Page: The Great Canadian Swim App - 2026</title>
   </head>
   <body>
-    <div id="settings-box" title="Settings" aria-label="Settings.">
+    <div id="settings-box" title="Settings">
       <span aria-hidden="true" style="font-size: 35px">⚙️</span>
     </div>
     <div class="container">
@@ -23,14 +23,12 @@
             type="search"
             id="search"
             placeholder=" Enter your location!"
-            aria-label="Enter your location."
           />
           <img
             src="search.png"
             height="25"
             width="25"
             id="search-picture"
-            alt="Picture of search icon."
           />
         </div>
         <div class="header-details">
@@ -39,20 +37,21 @@
             height="45"
             width="50"
             id="location-picture"
-            alt="Picture of location icon."
           />
           <h1 id="location-display">Location</h1>
         </div>
         <div id="temperature-and-description-details">
           <div id="celsius-input">
-            <label id="temperature-display">0 °C</label>
+            <label
+              aria-label="Label - Zero degrees celsius"
+              id="temperature-display"
+              >0 °C</label
+            >
           </div>
-          <label id="description"
-            > Description of weather!</label
-          >
+          <label id="description"> Description of weather!</label>
         </div>
         <br />
-        <label id="weather-emoji"></label>
+        <label id="weather-emoji"><span aria-hidden="true">🌏</span></label>
         <div class="bottom-layout">
           <div id="input-row-details">
             <div id="input-top-row">
@@ -64,7 +63,6 @@
                       height="50"
                       width="50"
                       id="humidity-picture"
-                      alt="Picture of humidity icon."
                     />
                   </figure>
                   <figcaption>Humidity (%)</figcaption>
@@ -73,7 +71,6 @@
                     id="humidity-percentage"
                     readonly
                     value="0"
-                    aria-label="Humidity percentage."
                   />
                 </div>
               </div>
@@ -85,7 +82,6 @@
                       height="50"
                       width="50"
                       id="wind-picture"
-                      alt="Picture of wind icon."
                     />
                   </figure>
                   <figcaption>Wind Speed (km/h)</figcaption>
@@ -94,7 +90,6 @@
                     id="wind-kilometers-per-hour"
                     readonly
                     value="0"
-                    aria-label="Wind speed in kilometers per hour."
                   />
                 </div>
               </div>
@@ -108,7 +103,6 @@
                       height="50"
                       width="50"
                       id="pressure-picture"
-                      alt="Picture of pressure icon."
                     />
                   </figure>
                   <figcaption>Pressure (kPa)</figcaption>
@@ -117,7 +111,6 @@
                     id="pressure-value"
                     readonly
                     value="0"
-                    aria-label="Pressure in kilopascals."
                   />
                 </div>
                 <div id="wind-angle-details">
@@ -128,7 +121,6 @@
                         height="50"
                         width="50"
                         id="wind-angle-picture"
-                        alt="Picture of wind angle icon."
                       />
                     </figure>
                     <figcaption>Wind Angle (θ)</figcaption>
@@ -137,7 +129,6 @@
                       id="wind-angle-value"
                       readonly
                       value="0"
-                      aria-label="Wind angle."
                     />
                   </div>
                 </div>
@@ -151,37 +142,49 @@
       <ul>
         <li>
           <a href="index-main-page.html" title="Home"
-             aria-label="Home."><span aria-hidden="true">🏠</span></a
+            ><span aria-hidden="true">🏠</span></a
           >
         </li>
         <li>
-          <a href="index-log-swim-page.html" title="Log Swim"
-             aria-label="Log Swim."><span aria-hidden="true">✏️</span></a
+          <a
+            href="index-log-swim-page.html"
+            title="Log Swim"
+            ><span aria-hidden="true">✏️</span></a
           >
         </li>
         <li>
-          <a href="index-date-tracker-distance-daily.html" title="Date Trackers"
-             aria-label="Date Trackers."><span aria-hidden="true">⏳</span></a
+          <a
+            href="index-date-tracker-distance-daily.html"
+            title="Date Trackers"
+            ><span aria-hidden="true">⏳</span></a
           >
         </li>
         <li>
-          <a href="index-badge-page.html" title="Badges"
-             aria-label="Badges."><span aria-hidden="true">🏆</span></a
+          <a
+            href="index-badge-page.html"
+            title="Badges"
+            ><span aria-hidden="true">🏆</span></a
           >
         </li>
         <li>
-          <a href="index-join-server-page.html" title="Server"
-             aria-label="Server."><span aria-hidden="true">💬</span></a
+          <a
+            href="index-join-server-page.html"
+            title="Server"
+            ><span aria-hidden="true">💬</span></a
           >
         </li>
         <li>
-          <a href="index-search-page.html" title="Search"
-             aria-label="Search."><span aria-hidden="true">🔍</span></a
+          <a
+            href="index-search-page.html"
+            title="Search"
+            ><span aria-hidden="true">🔍</span></a
           >
         </li>
         <li>
-          <a href="index-weather-page.html" title="Weather"
-             aria-label="Weather."><span aria-hidden="true">☀️</span></a
+          <a
+            href="index-weather-page.html"
+            title="Weather"
+            ><span aria-hidden="true">☀️</span></a
           >
         </li>
       </ul>
