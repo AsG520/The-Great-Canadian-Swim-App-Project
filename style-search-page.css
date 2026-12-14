@@ -33,7 +33,7 @@ input[type="search"]::-webkit-search-cancel-button {
 
 input[type="search"] {
     color: rgb(28, 60, 101);
-    text-align: center;
+    text-align: left;
 }
 
 /* HTML Classes */

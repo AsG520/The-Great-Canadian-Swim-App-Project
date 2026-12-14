@@ -47,7 +47,7 @@ input::placeholder {
 
 input[type="text"] {
     color: white;
-    text-align: center;
+    text-align: left;
 }
 
 /* HTML Classes */
@@ -198,7 +198,7 @@ input[type="text"] {
 
 #followers-layout,
 #following-layout {
-    display: flexl;
+    display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
@@ -216,7 +216,7 @@ input[type="text"] {
 #phone-details,
 #email-details {
     display: flex;
-    justify-content: center;    
+    justify-content: center;   
     align-items: center;
     flex-direction: column;
     text-align: center;
@@ -224,7 +224,7 @@ input[type="text"] {
     background: rgba(239, 240, 242, 0.5);
     border-radius: 20px;
     width: 230px;
-    height: 70px;
+    height: 95px;
     margin: auto;
 }
 
@@ -264,7 +264,7 @@ input[type="text"] {
     background: rgba(239, 240, 242, 0.5);
     border-radius: 20px;
     width: 230px;
-    height: 100px;
+    height: 145px;
     margin: auto;
 }
 
@@ -405,7 +405,12 @@ input[type="text"] {
     color: rgb(28, 60, 101);
     border-radius: 16px;
     border: none;
-    text-align: center;
+    text-align: left;
+}
+
+#my-why-word {
+    width: 324px;
+    text-align: left;
 }
 
 #username-details {

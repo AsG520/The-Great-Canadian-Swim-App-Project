@@ -100,7 +100,12 @@ input[type="number"] {
     background: rgba(239, 240, 242, 0.5);
     border-radius: 16px;
     border: none;
-    text-align: center;
+    text-align: left;
+}
+
+#their-why-word {
+    width: 324px;
+    text-align: left;
 }
 
 #username-details {
@@ -109,7 +114,7 @@ input[type="number"] {
 
 #location-details {
     margin-top: -10px;
-    text-align: center;
+    text-align: left;
 }
 
 #exp-details,

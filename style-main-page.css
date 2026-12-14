@@ -177,7 +177,7 @@ input[type="text"]:hover {
     height: 90px;
     width: 180px;
     padding: 5px;
-    background: cornflowerblue;
+    background-color: rgb(5, 5, 36);
     font-size: 16px;
     border-radius: 10px;
     text-align: center;
@@ -189,7 +189,6 @@ input[type="text"]:hover {
 }
 
 .carousel-weekly-snapshot {
-    margin-top: -25px;
     margin: auto;
     width: 90%;
     height: 190px;
@@ -197,41 +196,23 @@ input[type="text"]:hover {
     display: flex;
     overflow-x: auto;
     align-items: center;
-    overflow: hidden;
-    mask-image: linear-gradient(
-        to right,
-        rgba(0, 0, 0, 1) 90%,
-        rgba(0, 0, 0, 0) 100%
-    );
-}
-
-.carousel-weekly-snapshot::-webkit-scrollbar {
-    display: none;
-}
-
-.carousel-weekly-snapshot:hover .group-weekly-snapshot {
-    animation-play-state: paused;
+    justify-content: center;
 }
 
 .group-weekly-snapshot {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 16px;
     height: 50px;
-    animation-name: spin2;
-    animation-duration: 20s;
-    animation-iteration-count: infinite;
-    animation-timing-function: linear;
-    padding-right: 15px;
 }
 
 .card-weekly-snapshot {
     display: flex;
-    flex: 0 0 2px;
     height: 160px;
     width: 200px;
     padding: 5px;
-    background: cornflowerblue;
+    background-color: rgb(5, 5, 36);
     font-size: 16px;
     border-radius: 10px;
     text-align: center;
@@ -262,7 +243,7 @@ input[type="text"]:hover {
     font-style: normal;
     border: none;
     border-radius: 10px;
-    background: linear-gradient(to right, #3498db, #2c3e50);
+    background-color: rgb(5, 5, 36);
     color: white;
 }
 
@@ -278,7 +259,7 @@ input[type="text"]:hover {
 .saskatchewan {
     width: 150px;
     height: 80px;
-    background-color: rgb(5, 5, 36);
+    background-color: rgb(28, 60, 101);
     border-radius: 20px;
     border: none;
     padding-top: 10px;
@@ -291,7 +272,7 @@ input[type="text"]:hover {
 .distance {
     width: 250px;
     height: 150px;
-    background-color: rgb(5, 5, 36);
+    background-color: rgb(28, 60, 101);
     border-radius: 20px;
     border: none;
     padding-top: 10px;
@@ -381,7 +362,7 @@ input[type="text"]:hover {
     height: 40px;
     font-size: 18px;
     display: flex;
-    text-align: center;
+    text-align: left;
     justify-content: center;
     align-items: center;
     border-top: none;
@@ -504,15 +485,5 @@ input[type="text"]:hover {
 
     100% {
         transform: translateX(-100%);
-    }
-}
-
-@keyframes spin2 {
-    0% {
-        transform: translateX(5%);
-    }
-
-    100% {
-        transform: translateX(-95%);
     }
 }

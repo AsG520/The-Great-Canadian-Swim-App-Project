@@ -17,7 +17,7 @@
     </title>
   </head>
   <body>
-    <div id="settings-box" title="Settings" aria-label="Settings.">
+    <div id="settings-box" title="Settings">
       <span aria-hidden="true" style="font-size: 35px">⚙️</span>
     </div>
     <div class="container">
@@ -26,7 +26,6 @@
         id="dateButton"
         type="button"
         disabled
-        aria-label="Select a date."
       >
         <label id="current-date"></label>
         <svg
@@ -46,7 +45,7 @@
         </svg>
       </button>
       <br />
-      <select id="date-tracker-details" aria-label="Select your data.">
+      <select id="date-tracker-details">
         <option selected disabled>
            Select your data
         </option>
@@ -60,32 +59,28 @@
             <a
               title="Daily"
               href="index-date-tracker-duration-daily.html"
-              aria-label="Daily."
-              ><span aria-hidden="true">📅</span> D</a
+            ><span aria-hidden="true">📅</span> D</a
             >
           </li>
           <li>
             <a
               title="Weekly"
               href="index-date-tracker-duration-weekly.html"
-              aria-label="Weekly."
-              ><span aria-hidden="true">📅</span> W</a
+            ><span aria-hidden="true">📅</span> W</a
             >
           </li>
           <li>
             <a
               title="Monthly"
               href="index-date-tracker-duration-monthly.html"
-              aria-label="Monthly."
-              ><span aria-hidden="true">📅</span> M</a
+            ><span aria-hidden="true">📅</span> M</a
             >
           </li>
           <li>
             <a
               title="Yearly"
               href="index-date-tracker-duration-yearly.html"
-              aria-label="Yearly."
-              ><span aria-hidden="true">📅</span> Y</a
+            ><span aria-hidden="true">📅</span> Y</a
             >
           </li>
         </ul>
@@ -94,7 +89,7 @@
       <div id="yearly-duration-chart-container">
         <canvas
           id="yearly-duration-chart"
-          aria-label="Yearly duration chart."
+
         ></canvas>
       </div>
       <br />
@@ -104,22 +99,19 @@
           height="40"
           width="40"
           id="back-picture"
-          alt="Picture of back arrow."
         />
-        <a href="index-history-page.html" aria-label="View swim history."
-          ><img
+        <a href="index-history-page.html"
+        ><img
             src="plus.png"
             height="40"
             width="40"
             id="plus-picture"
-            alt="Picture of plus sign."
         /></a>
         <img
           src="forward.png"
           height="40"
           width="40"
           id="forward-picture"
-          alt="Picture of forward arrow."
         />
       </div>
       <br />
@@ -132,9 +124,8 @@
           id="total-duration"
           readonly
           value="10"
-          aria-label="Total duration."
         />
-        <select id="unit-details" aria-label="Select a duration unit.">
+        <select id="unit-details">
           <option value="Minutes" id="minutes-option">min</option>
           <option selected value="Hours" id="hours-option">hrs</option>
         </select>
@@ -149,11 +140,9 @@
           id="average-duration"
           readonly
           value="20"
-          aria-label="Average duration."
         />
         <select
           id="average-unit-details"
-          aria-label="Select an average duration unit."
         >
           <option value="Minutes" id="minutes-option">min</option>
           <option selected value="Hours" id="hours-option">hrs</option>
@@ -165,42 +154,39 @@
     <nav class="navbar">
       <ul>
         <li>
-          <a href="index-main-page.html" title="Home" aria-label="Home."
-            ><span aria-hidden="true">🏠</span></a
+          <a href="index-main-page.html" title="Home"
+          ><span aria-hidden="true">🏠</span></a
           >
         </li>
         <li>
           <a
             href="index-log-swim-page.html"
             title="Log Swim"
-            aria-label="Log Swim."
-            ><span aria-hidden="true">✏️</span></a
+          ><span aria-hidden="true">✏️</span></a
           >
         </li>
         <li>
           <a
             href="index-date-tracker-distance-daily.html"
             title="Date Trackers"
-            aria-label="Date Trackers."
-            ><span aria-hidden="true">⏳</span></a
+          ><span aria-hidden="true">⏳</span></a
           >
         </li>
         <li>
-          <a href="index-badge-page.html" title="Badges" aria-label="Badges."
-            ><span aria-hidden="true">🏆</span></a
+          <a href="index-badge-page.html" title="Badges"
+          ><span aria-hidden="true">🏆</span></a
           >
         </li>
         <li>
-          <a href="index-search-page.html" title="Search" aria-label="Search."
-            ><span aria-hidden="true">🔍</span></a
+          <a href="index-search-page.html" title="Search"
+          ><span aria-hidden="true">🔍</span></a
           >
         </li>
         <li>
           <a
             href="index-weather-page.html"
             title="Weather"
-            aria-label="Weather."
-            ><span aria-hidden="true">☀️</span></a
+          ><span aria-hidden="true">☀️</span></a
           >
         </li>
         <li></li>
