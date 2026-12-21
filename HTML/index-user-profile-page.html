@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../CSS/style-user-profile-page.css" />
+    <link rel="stylesheet" href="../CSS/style-responsive-layout.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Press+Start+2P&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="../visuals/logo.png" />
+    <title>User Profile Page: The Great Canadian Swim App - 2026</title>
+  </head>
+  <body>
+    <div id="settings-box" title="Settings" aria-label="Open settings">
+      <span aria-hidden="true" style="font-size: 35px">⚙️</span>
+    </div>
+    <div class="container">
+      <br />
+      <div class="profile">
+        <img
+          src="../visuals/profile-picture.png"
+          id="img-profile"
+          height="125"
+          width="125"
+         alt="User profile picture" />
+      </div>
+      <h3 id="username-details">Anonymous</h3>
+      <h4 id="location-details">N/A</h4>
+      <div id="follow-system">
+        <div id="followers-layout">
+          <div id="followers-count">0</div>
+          <label id="followers-label">Followers</label>
+        </div>
+        <div id="following-layout">
+          <div id="following-count">0</div>
+          <label id="following-label">Following</label>
+        </div>
+      </div>
+      <br />
+      <select id="follow-and-unfollow-selection" aria-label="Choose a profile action">
+        <option id="follow-selection">Follow</option>
+        <option id="unfollow-selection">Unfollow</option>
+      </select>
+      <br />
+      <div id="user-stats-details">
+        <div id="exp-details">
+          <label id="exp-word"> Experience</label>
+          <input type="text" id="exp" value="0" readonly  aria-label="Experience points" />
+        </div>
+        <div id="level-details">
+          <label id="level-word"> Level</label>
+          <input type="text" id="level" value="0" readonly  aria-label="Current level" />
+        </div>
+        <div id="streak-details">
+          <label id="streak-word"> Streak</label>
+          <input type="text" id="streak" value="0" readonly  aria-label="Current swim streak" />
+        </div>
+      </div>
+      <br />
+      <br />
+      <label id="their-why-word"> Their Why?</label>
+      <input type="text" id="why-container" readonly  aria-label="Reason for swimming" />
+      <br />
+      <div class="user-information">
+        <label for="days-swum" id="days-swum-word"> Days Swum (#)</label>
+        <br />
+        <input type="number" id="days-swum" readonly value="0" />
+        <br />
+        <label id="total-distance-word"> Total Distance (km)</label>
+        <br />
+        <input type="number" id="total-distance" readonly value="0"  aria-label="Total distance" />
+        <br />
+        <label id="total-hours-word"> Total Duration (h)</label>
+        <input type="number" id="total-hours" readonly value="0"  aria-label="Total swim duration in hours" />
+        <br />
+        <label id="goal-word"> Goal</label>
+        <br />
+        <input type="text" id="goal" readonly placeholder="N/A"  aria-label="Swimming goal" />
+        <br />
+        <label>Age</label>
+        <br />
+        <input type="number" id="age" readonly value="0"  aria-label="Age in years" />
+        <br />
+        <label id="gender-word"> Gender</label>
+        <br />
+        <input type="text" id="gender" readonly value="N/A"  aria-label="Gender" />
+      </div>
+      <br />
+      <input type="button" id="back" value="Back" />
+    </div>
+    <br />
+    <script type="module" src="../JS/function-user-profile-page.js"></script>
+  </body>
+</html>

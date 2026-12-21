@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../CSS/style.css" />
+    <link rel="stylesheet" href="../CSS/style-responsive-layout.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Press+Start+2P&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="../visuals/logo.png" />
+    <link rel="manifest" href="../project_management/manifest.json" />
+    <title>Home Page: The Great Canadian Swim App - 2026</title>
+  </head>
+  <body>
+    <div class="container">
+      <img
+        src="../visuals/loader-logo.png"
+        width="120"
+        height="100"
+        id="main-logo"
+       alt="The Great Canadian Swim logo" />
+      <h1 id="the-great-canadian-swim-word">
+        The
+        <br />
+        Great Canadian Swim
+      </h1>
+      <h4>
+        <span id="every-try-counts">Every Try Counts.</span>
+        <br />
+        <span id="every-ripple-matters">Every Ripple Matters.</span>
+      </h4>
+      <img
+        src="../visuals/map-of-canada.png"
+        width="300"
+        height="230"
+        id="map-of-canada-picture"
+       alt="Map of Canada" />
+      <br />
+      <button id="get-started">Get Started</button>
+    </div>
+    <div class="loader"></div>
+    <script src="../JS/function.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("../JS/service-worker.js");
+      }
+    </script>
+  </body>
+</html>

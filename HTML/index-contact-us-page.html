@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../CSS/style-contact-us-page.css" />
+    <link rel="stylesheet" href="../CSS/style-responsive-layout.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Press+Start+2P&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="../visuals/logo.png" />
+    <title>Contact Us Page: The Great Canadian Swim App - 2026</title>
+  </head>
+  <body>
+    <div id="information-details">
+      <div id="social-details">
+        <div id="socials-word">Socials</div>
+        <a href="https://www.tiktok.com/improvingpots" aria-label="Visit Improving Pots on TikTok">
+          <img
+            src="../visuals/tiktok-logo.png"
+            width="45"
+            height="45"
+            id="tiktok-picture"
+           alt="TikTok logo" />
+        </a>
+        <a href="https://www.instagram.com/improvingpots" aria-label="Visit Improving Pots on Instagram">
+          <img
+            src="../visuals/instagram-logo.png"
+            width="45"
+            height="45"
+            id="instagram-picture"
+           alt="Instagram logo" />
+        </a>
+        <a href="https://www.twitter.com/improvingpots" aria-label="Visit Improving Pots on X">
+          <img
+            src="../visuals/twitter-logo.png"
+            width="45"
+            height="45"
+            id="twitter-picture"
+           alt="X (formerly Twitter) logo" />
+        </a>
+      </div>
+      <div id="phone-details">
+        <div id="phone-word"><span aria-hidden="true">📞</span> Phone</div>
+        <br />
+        <a href="wa.me/4165509762" id="phone-number"> +1 (416) 550 - 9762 </a>
+      </div>
+      <div id="email-details">
+        <div id="email-word-box">Email</div>
+        <br />
+        <a href="mailto:steffmanica@gmail.com" id="email-address">
+          steffimanica@gmail.com
+        </a>
+      </div>
+    </div>
+    <div class="container">
+      <h1 id="contact-us-word">Contact Us</h1>
+      <img
+        src="../visuals/loader-logo.png"
+        width="120"
+        height="100"
+        id="contact-us-page-logo"
+       alt="The Great Canadian Swim logo" />
+      <br />
+      <form>
+        <label id="name-word"> Name</label>
+        <input type="text" id="name" placeholder="Enter your name"  aria-label="Name" />
+        <br />
+        <label id="email-word"> Email</label>
+        <input type="text" id="email" placeholder="Enter your email address"  aria-label="Email address" />
+        <br />
+        <label id="subject-word"> Subject</label>
+        <input
+          type="text"
+          id="subject"
+          placeholder="Enter a subject for your message"
+         aria-label="Email subject" />
+        <br />
+        <label id="message-word"> Message</label>
+        <input type="text" id="message" placeholder="Enter your message"  aria-label="Message" />
+        <br />
+        <button id="send">Send</button>
+      </form>
+    </div>
+    <br />
+    <nav class="navbar">
+      <ul>
+        <li>
+          <a href="index-main-page.html" title="Home"
+            ><span aria-hidden="true">🏠</span></a
+          >
+        </li>
+        <li>
+          <a href="index-log-swim-page.html" title="Log Swim"
+            ><span aria-hidden="true">✏️</span></a
+          >
+        </li>
+        <li>
+          <a href="index-date-tracker-distance-daily.html" title="Date Trackers"
+            ><span aria-hidden="true">⏳</span></a
+          >
+        </li>
+        <li>
+          <a href="index-badge-page.html" title="Badges"
+            ><span aria-hidden="true">🏆</span></a
+          >
+        </li>
+        <li>
+          <a href="index-join-server-page.html" title="Server"
+            ><span aria-hidden="true">💬</span></a
+          >
+        </li>
+        <li>
+          <a href="index-search-page.html" title="Search"
+            ><span aria-hidden="true">🔍</span></a
+          >
+        </li>
+        <li>
+          <a href="index-weather-page.html" title="Weather"
+            ><span aria-hidden="true">☀️</span></a
+          >
+        </li>
+        <li></li>
+      </ul>
+    </nav>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="../JS/mail.js"></script>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Cabin:ital,wght@0,400..700;1,400..700&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Press+Start+2P&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="../visuals/logo.png" />
+    <title>Login Page: The Great Canadian Swim App - 2026</title>
+    <link rel="stylesheet" href="../CSS/style-login-page.css" />
+    <link rel="stylesheet" href="../CSS/style-responsive-layout.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="login-word">Login</h1>
+      <img
+        src="../visuals/loader-logo.png"
+        width="120"
+        height="100"
+        id="login-page-logo"
+       alt="The Great Canadian Swim logo" />
+      <div id="username-details">
+        <div id="customAlert" class="alertBox">
+          <label id="alertText"></label>
+        </div>
+        <div class="username-header">
+          <label id="username-word"
+            > Email</label
+          >
+          <img
+            id="user-picture"
+            src="../visuals/user-picture.png"
+            height="25"
+            width="25"
+           alt="Username field icon" />
+        </div>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email"
+
+          required
+         aria-label="Email address" />
+      </div>
+      <br />
+      <div id="password-details">
+        <div class="password-header">
+          <label id="password-word"
+            > Password</label
+          >
+          <img
+            id="padlock-picture"
+            src="../visuals/padlock-picture.png"
+            height="25"
+            width="25"
+           alt="Password field icon" />
+        </div>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+         aria-label="Password" />
+      </div>
+      <h4 id="forgot-password-word">
+         Forgot Password?
+      </h4>
+      <input
+        type="button"
+        id="submitSignIn"
+        value=" Login"
+      />
+      <div id="registration-details">
+        <h4 id="sentence-register">
+          Don't have an account?
+          <br />
+          <span id="register-word"> Register</span>
+        </h4>
+      </div>
+      <br />
+      <img
+        src="../visuals/google-logo.png"
+        height="50"
+        width="50"
+        id="googleSignIn"
+        aria-label="Sign in with Google"
+       alt="Google logo" />
+    </div>
+    <script type="module" src="../JS/firebaseauth.js"></script>
+    <script src="../JS/function-login-page.js"></script>
+  </body>
+</html>

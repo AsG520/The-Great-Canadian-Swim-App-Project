@@ -1,0 +1,279 @@
+/* HTML Components */
+body {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-image: url("../visuals/login-and-registration-account-page-background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: "Montserrat";
+    font-weight: 700;
+    font-style: normal;
+    animation-name: fadeIn;
+    animation-duration: 1s;
+    color: white;
+    animation-delay: 0s;
+    animation-fill-mode: forwards;
+    animation-play-state: running;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-in-out;
+    overflow-x: hidden;
+    overflow-y: visible;
+    height: 100vh;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+input::placeholder {
+    color: rgb(28, 60, 101);
+    font-weight: 600;
+    font-size: 18px;
+    text-align: left;
+}
+
+input[type="email"],
+input[type="password"] {
+    color: rgb(28, 60, 101);
+    text-align: left;
+}
+
+/* HTML Classes */
+.container {
+    width: min(327px, calc(100vw - 32px));
+    height: 700px;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#username-details,
+#password-details,
+#email,
+#password,
+#submitSignIn,
+.username-header,
+.password-header,
+#username-word,
+#password-word {
+    width: 100%;
+    max-width: 100%;
+}
+
+.password-header,
+.username-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    width: 320px;
+}
+
+.alertBox {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 200%);
+    background: white;
+    color: rgb(28, 60, 101);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+/* HTML IDs */
+#login-page-logo:hover,
+#googleSignIn:hover,
+#forgot-password-word:active {
+    transform: scale(1.1);
+}
+
+#googleSignIn:hover {
+    animation-play-state: paused;
+}
+
+#submitSignIn:hover {
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+#submitSignIn:active,
+#googleSignIn:active {
+    transform: translateY(1px);
+}
+
+#login-page-logo {
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    box-shadow: 0px 0px 20px 2px white;
+    animation-name: heartBeat;
+    animation-timing-function: ease-in-out;
+    animation-duration: 3s;
+    animation-delay: 0s;
+    animation-play-state: running;
+    animation-iteration-count: infinite;
+}
+
+#googleSignIn {
+    cursor: pointer;
+    margin-top: -25px;
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 8px;
+    border-radius: 16px;
+    animation-name: rotateY;
+    animation-duration: 5s;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+    animation-timing-function: ease-in-out;
+}
+
+#user-picture,
+#padlock-picture {
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+    padding: 3px;
+}
+
+#forgot-password-word,
+#sentence-register {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+#email,
+#password {
+    width: 324px;
+    height: 56px;
+    font-size: 18px;
+    display: flex;
+    text-align: left;
+    justify-content: center;
+    align-items: center;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    background: rgba(239, 240, 242, 0.5);
+    font-weight: 600;
+    border-radius: 16px;
+}
+
+#submitSignIn {
+    height: 56px;
+    width: 324px;
+    color: white;
+    font-style: normal;
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+    background-color: rgba(15, 192, 252, 0.5);
+    border-radius: 28px;
+    border-top: none;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+}
+
+#password-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#username-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#username-word,
+#password-word {
+    width: 324px;
+    text-align: left;
+    margin-bottom: 6px;
+    font-weight: 700;
+}
+
+#username-word:hover,
+#password-word:hover,
+#login-word:hover,
+#forgot-password-word:hover {
+    text-decoration-line: underline;
+}
+
+#register-word {
+    text-decoration-line: underline;
+    color: rgb(178, 58, 58);
+}
+
+#register-word:hover {
+    font-weight: 800;
+}
+
+#registration-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* HTML @keyframes Animations */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes rotateY {
+    0% {
+        transform: rotateY(0deg);
+    }
+
+    50% {
+        transform: rotateY(180deg);
+    }
+
+    100% {
+        transform: rotateY(360deg);
+    }
+}
+
+@keyframes heartBeat {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
