@@ -28,78 +28,62 @@
       <label class="centered-subheading"> How was your swim?</label>
       <div class="face-pictures-top">
         <figure>
-          <input
-            type="radio"
-            name="face"
-            id="great"
-            value="Great"
-          />
+          <input type="radio" name="face" id="great" value="Great" />
           <label for="great" class="face-label">
             <img
               src="../visuals/great-face.png"
               height="50"
               width="50"
               id="great-picture"
-             alt="Great swim rating" />
+              alt="Great swim rating"
+            />
             <figcaption>Great</figcaption>
           </label>
         </figure>
         <figure>
-          <input
-            type="radio"
-            name="face"
-            id="good"
-            value="Good"
-          />
+          <input type="radio" name="face" id="good" value="Good" />
           <label for="good" class="face-label">
             <img
               src="../visuals/good-face.png"
               height="50"
               width="50"
               id="good-picture"
-             alt="Good swim rating" />
+              alt="Good swim rating"
+            />
             <figcaption>Good</figcaption>
           </label>
         </figure>
       </div>
       <div class="face-pictures-bottom">
         <figure>
-          <input
-            type="radio"
-            name="face"
-            id="okay"
-            value="Okay"
-          />
+          <input type="radio" name="face" id="okay" value="Okay" />
           <label for="okay" class="face-label">
             <img
               src="../visuals/okay-face.png"
               height="50"
               width="50"
               id="okay-picture"
-             alt="Okay swim rating" />
+              alt="Okay swim rating"
+            />
             <figcaption>Okay</figcaption>
           </label>
         </figure>
         <figure>
-          <input
-            type="radio"
-            name="face"
-            id="tough"
-            value="Tough"
-          />
+          <input type="radio" name="face" id="tough" value="Tough" />
           <label for="tough" class="face-label">
             <img
               src="../visuals/tough-face.png"
               height="50"
               width="50"
               id="tough-picture"
-             alt="Tough swim rating" />
+              alt="Tough swim rating"
+            />
             <figcaption>Tough</figcaption>
           </label>
         </figure>
       </div>
       <br />
-      <label for="distance"> Distance</label>
+      <h2 id="distance-label">Distance</h2>
       <div id="distance-details">
         <input
           type="number"
@@ -107,14 +91,24 @@
           oninput="this.value = this.value.slice(0, 4)"
           min="0"
           placeholder="Enter distance swam"
+          aria-labelledby="distance-label"
         />
         <select id="distance-unit" aria-label="Swim distance unit">
-          <option value="Meters" id="meters-option" aria-label="Meters">m</option>
-          <option selected value="Kilometers" id="kilometers-option" aria-label="Kilometers">km</option>
+          <option value="Meters" id="meters-option" aria-label="Meters">
+            m
+          </option>
+          <option
+            selected
+            value="Kilometers"
+            id="kilometers-option"
+            aria-label="Kilometers"
+          >
+            km
+          </option>
         </select>
       </div>
       <br />
-      <label for="time">Time</label>
+      <h2 id="time-label">Time</h2>
       <div id="time-details">
         <input
           type="number"
@@ -122,21 +116,27 @@
           oninput="this.value = this.value.slice(0, 3)"
           min="0"
           placeholder="Enter time swam"
+          aria-labelledby="time-label"
         />
         <select id="time-unit" aria-label="Swim duration unit">
-          <option value="Minutes" id="minutes-option" aria-label="Minutes">min</option>
-          <option selected value="Hours" id="hours-option" aria-label="Hours">hrs</option>
+          <option value="Minutes" id="minutes-option" aria-label="Minutes">
+            min
+          </option>
+          <option selected value="Hours" id="hours-option" aria-label="Hours">
+            hrs
+          </option>
         </select>
       </div>
       <br />
-      <label class="centered-subheading"> Where did you swim?</label>
-      <div class="button-layout">
-        <input
-          type="radio"
-          name="whereswam"
-          id="pool"
-          value="Pool"
-        />
+      <label class="centered-subheading" id="swim-location-label">
+        Where did you swim?
+      </label>
+      <div
+        class="button-layout"
+        role="radiogroup"
+        aria-labelledby="swim-location-label"
+      >
+        <input type="radio" name="whereswam" id="pool" value="Pool" />
         <label for="pool" class="whereswamlabel"> Pool</label>
         <input
           type="radio"
@@ -153,58 +153,71 @@
         id="notes"
         placeholder="Enter your notes"
         maxlength="30"
-       aria-label="Optional swim notes" />
+        aria-label="Optional swim notes"
+      />
       <br />
       <input
         type="button"
         value=" Save Swim"
         id="save-swim"
+        aria-label="Save swim"
+        alt="Save swim"
       />
     </div>
     <br />
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
       <ul>
         <li>
-          <a href="index-main-page.html" title="Home"
-          ><span aria-hidden="true">🏠</span></a
+          <a href="index-main-page.html" title="Home" aria-label="Home page"
+            ><span aria-hidden="true">🏠</span></a
           >
         </li>
         <li>
           <a
             href="index-log-swim-page.html"
             title="Log Swim"
-          ><span aria-hidden="true">✏️</span></a
+            aria-label="Log Swim page"
+            ><span aria-hidden="true">✏️</span></a
           >
         </li>
         <li>
           <a
             href="index-date-tracker-distance-daily.html"
             title="Date Trackers"
-          ><span aria-hidden="true">⏳</span></a
+            aria-label="Date Trackers page"
+            ><span aria-hidden="true">⏳</span></a
           >
         </li>
         <li>
-          <a href="index-badge-page.html" title="Badges"
-          ><span aria-hidden="true">🏆</span></a
+          <a
+            href="index-badge-page.html"
+            title="Badges"
+            aria-label="Badges page"
+            ><span aria-hidden="true">🏆</span></a
           >
         </li>
         <li>
           <a
             href="index-join-server-page.html"
             title="Server"
-          ><span aria-hidden="true">💬</span></a
+            aria-label="Server page"
+            ><span aria-hidden="true">💬</span></a
           >
         </li>
         <li>
-          <a href="index-search-page.html" title="Search"
-          ><span aria-hidden="true">🔍</span></a
+          <a
+            href="index-search-page.html"
+            title="Search"
+            aria-label="Search page"
+            ><span aria-hidden="true">🔍</span></a
           >
         </li>
         <li>
           <a
             href="index-weather-page.html"
             title="Weather"
-          ><span aria-hidden="true">☀️</span></a
+            aria-label="Weather page"
+            ><span aria-hidden="true">☀️</span></a
           >
         </li>
       </ul>

@@ -102,7 +102,7 @@
       </div>
       <br />
       <label for="total-duration" id="total-duration-word"
-        > Total Duration</label
+         role="heading" aria-level="2"> Total Duration</label
       >
       <div id="duration-details">
         <input
@@ -111,7 +111,7 @@
           aria-live="polite"
           readonly
           value="10"
-        />
+        / aria-labelledby="total-duration-word">
         <select id="unit-details" aria-label="Duration unit">
           <option value="Minutes" id="minutes-option" aria-label="Minutes">min</option>
           <option selected value="Hours" id="hours-option" aria-label="Hours">hrs</option>
@@ -119,7 +119,7 @@
       </div>
       <br />
       <label for="average-duration" id="average-duration-word"
-        > Average Duration</label
+         role="heading" aria-level="2"> Average Duration</label
       >
       <div id="average-duration-details">
         <input
@@ -128,7 +128,7 @@
           aria-live="polite"
           readonly
           value="20"
-        />
+        / aria-labelledby="average-duration-word">
         <select id="average-unit-details" aria-label="Average duration unit">
           <option value="Minutes" id="minutes-option" aria-label="Minutes">min</option>
           <option selected value="Hours" id="hours-option" aria-label="Hours">hrs</option>
@@ -137,41 +137,41 @@
       <br />
     </div>
     <br />
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
       <ul>
         <li>
           <a href="index-main-page.html" title="Home"
-          ><span aria-hidden="true">🏠</span></a
+           aria-label="Home page"><span aria-hidden="true">🏠</span></a
           >
         </li>
         <li>
           <a href="index-log-swim-page.html" title="Log Swim"
-          ><span aria-hidden="true">✏️</span></a
+           aria-label="Log Swim page"><span aria-hidden="true">✏️</span></a
           >
         </li>
         <li>
           <a href="index-date-tracker-distance-daily.html" title="Date Trackers"
-          ><span aria-hidden="true">⏳</span></a
+           aria-label="Date Trackers page"><span aria-hidden="true">⏳</span></a
           >
         </li>
         <li>
           <a href="index-badge-page.html" title="Badges"
-          ><span aria-hidden="true">🏆</span></a
+           aria-label="Badges page"><span aria-hidden="true">🏆</span></a
           >
         </li>
         <li>
           <a href="index-join-server-page.html" title="Server"
-          ><span aria-hidden="true">💬</span></a
+           aria-label="Server page"><span aria-hidden="true">💬</span></a
           >
         </li>
         <li>
           <a href="index-search-page.html" title="Search"
-          ><span aria-hidden="true">🔍</span></a
+           aria-label="Search page"><span aria-hidden="true">🔍</span></a
           >
         </li>
         <li>
           <a href="index-weather-page.html" title="Weather"
-          ><span aria-hidden="true">☀️</span></a
+           aria-label="Weather page"><span aria-hidden="true">☀️</span></a
           >
         </li>
         <li></li>

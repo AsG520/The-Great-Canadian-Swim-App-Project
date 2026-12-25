@@ -70,6 +70,9 @@ const communitySessionsText = document.getElementById("total-community-sessions"
 const communityTodayDistanceText = document.getElementById("today-community-distance");
 const communityTodayTimeText = document.getElementById("today-community-time");
 const communityTodaySessionsText = document.getElementById("today-community-sessions");
+
+let totalCanadaDistance = document.getElementById("number-trips");
+let totalCanadaPercentage = document.getElementById("canada-percentage");
 onAuthStateChanged(auth, user => {
     if (user) {
         // checks if user exist, otherwise no document is found in local storage
@@ -306,7 +309,8 @@ function getTodayDate() {
 }
 
 function updateAllProgress() {
-    //updateTrips();
+    updateTrips();
+    updateCanadaDistance();
 
     albertaConditional();
     britishColumbiaConditional();
@@ -321,7 +325,7 @@ function updateAllProgress() {
 }
 
 function updateTrips() {
-    totalTrips.value = (myTotal.value / C).toFixed(3);
+  totalTrips.value = (myDistance / C).toFixed(3);
 }
 
 function albertaConditional() {
@@ -382,4 +386,9 @@ function saskatchewanConditional() {
     saskatchewanTrips.forEach(input => {
         input.value = Math.min((myDistance / S) * 100, 100).toFixed(2);
     });
+}
+function updateCanadaDistance() {
+  totalCanadaDistance.value = myDistance.toFixed(2) + " / " + C + " km";
+  let percentage = (myDistance / C) * 100;
+  totalCanadaPercentage.value = percentage.toFixed(2) + "%";
 }

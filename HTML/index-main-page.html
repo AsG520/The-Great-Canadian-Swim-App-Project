@@ -21,27 +21,27 @@
             <div id="label-and-button-layout">
                 <label> Did you try today?</label>
             <div id="yes-no-button-layout">
-            <input type="button" id="yes-button" value=" Yes"/>
-            <input type="button" id="no-button" value=" No"/>
+            <input type="button" id="yes-button" value=" Yes" alt="Yes" aria-label="Yes"/>
+            <input type="button" id="no-button" value=" No" alt="No" aria-label="No"/>
             </div>
             </div>  
             <br>
         <div class="effort-today">
             <div id="top-row-effort-today">
                 <div class="distance-details">
-                <label> Distance (m)</label>
+                <label aria-label="Distance in meters" alt="Distance in meters"> Distance (m)</label>
                 <!-- <input type="text" id="total-distance" readonly value="0"> -->
-                <output id="total-distance"  aria-label="Total distance"> 0</output>
+                <output id="total-distance" aria-label="Total distance"> 0</output>
             </div>
             </div>
             <div id="bottom-row-effort-today">
                 <div class="time-details">
-                <label> Duration (min)</label>
-                <input type="text" id="total-time" readonly value="0" aria-label="Total swim duration">
+                <label alt="Duration in minutes" aria-label="Duration in minutes"> Duration (min)</label>
+                <output id="total-time" readonly value="0" aria-label="Total swim duration">
             </div>
             <div class="session-details">
-                <label> Sessions (#)</label>
-                <input type="text" id="total-sessions" readonly value="0" aria-label="Total swim sessions">
+                <label alt="Number of sessions" aria-label="Number of sessions"> Sessions (#)</label>
+                <input id="total-sessions" readonly value="0" aria-label="Total swim sessions">
             </div>
             </div>
         </div>
@@ -52,26 +52,26 @@
         <div class="community-progress">
             <div id="top-row-today-community-progress">
             <div id="today-community-distance-details">
-                <label> Distance (km)</label>
+                <label aria-label="Today's community distance in kilometers" alt="Today's community distance in kilometers"> Distance (km)</label>
                 <input type="text" id="today-community-distance" readonly
                     value="0"
-                 aria-label="Today&#x27;s community distance">
+                 aria-label="Today's community distance">
             </div>
             <div id="today-community-sessions-details">
-                <label> Sessions (#)</label>
+                <label aria-label="Today's community number of sessions" alt="Today's community number of sessions"> Sessions (#)</label>
                 <input type="text" id="today-community-sessions" readonly
                     value="0"
-                 aria-label="Today&#x27;s community sessions">
+                 aria-label="Today's community sessions">
             </div>
             </div>
             <div id="bottom-row-community-progress">
             <div id="today-community-time-details">
-                <label> Duration (h)</label>
-                <input type="text" id="today-community-time" readonly value="0" aria-label="Today&#x27;s community duration">
+                <label aria-label="Today's community duration in hours" alt="Today's community duration in hours"> Duration (h)</label>
+                <input type="text" id="today-community-time" readonly value="0" aria-label="Today's community duration">
             </div>
             <br>
             <div id="today-trips-of-canada-details">
-                <label> Trips of Canada (#)</label>
+                <label aria-label="Today's community number of trips across Canada" alt="Today's community number of trips across Canada"> Trips of Canada (#)</label>
                 <input type="text" id="today-trips-of-canada" readonly value="0" aria-label="Today&#x27;s community distance as trips across Canada">
             </div>
             </div>
@@ -82,13 +82,13 @@
         <div class="community-progress">
             <div id="top-row-grand-community-progress">
             <div id="total-community-distance-details">
-                <label> Distance (km)</label>
+                <label aria-label="Grand community distance in kilometers" alt="Grand community distance in kilometers"> Distance (km)</label>
                 <input type="text" id="total-community-distance" readonly
                     value="0"
                  aria-label="Total community distance">
             </div>
             <div id="total-community-sessions-details">
-                <label> Sessions (#)</label>
+                <label aria-label="Grand community number of sessions" alt="Grand community number of sessions"> Sessions (#)</label>
                 <input type="text" id="total-community-sessions" readonly
                     value="0"
                  aria-label="Total community sessions">
@@ -96,17 +96,27 @@
             </div>
             <div id="bottom-row-grand-community-progress">
             <div id="total-community-hours-details">
-                <label> Duration (h)</label>
+                <label aria-label="Grand community duration in hours" alt="Grand community duration in hours"> Duration (h)</label>
                 <input type="text" id="total-community-time" readonly value="0" aria-label="Total community duration">
             </div>
             <div id="total-trips-of-canada-details">
-                <label> Trips of Canada (#)</label>
+                <label aria-label="Grand community number of trips across Canada" alt="Grand community number of trips across Canada"> Trips of Canada (#)</label>
                 <input type="text" id="total-trips-of-canada" readonly value="0" aria-label="Total community distance as trips across Canada">
             </div>
         </div>
         </div>
         <br>
-        <h3 id="word-challenges"> My Challenges</h3>
+           <h3 id="trips-canada-snapshot-word"> My Distance Covered across Canada</h3>
+                    <div class="canada-trips-snapshot">
+                    <div class="canada-trips-card">
+                        Total Distance <input type="text" id="number-trips"
+                            readonly value="0" aria-label="Distance completed in kilometres."/> 
+                        <br />
+                        Completed Percentage <input type="text" id="canada-percentage"
+                        readonly value="0%" aria-label="Percentage of the swimming challenge completed."/>
+                    </div>
+                </div>
+        <h3 id="word-challenges" aria-label="Swimming challenges across Canada. A carousel displaying swimming progress for ten Canadian provinces. Each card shows the percentage of the province's distance completed."> My Challenges</h3>
         <br>
         <div class="challenges">
             <div class="carousel">
@@ -346,15 +356,15 @@
         </div>
         <br>
         <br>
-        <nav class="navbar">
+        <nav class="navbar" aria-label="Main navigation">
             <ul>
-                <li><a href="index-main-page.html" title="Home"><span aria-hidden="true">🏠</span></a></li>
-                <li><a href="index-log-swim-page.html" title="Log Swim"><span aria-hidden="true">✏️</span></a></li>
-                <li><a href="index-date-tracker-distance-daily.html" title="Date Trackers"><span aria-hidden="true">⏳</span></a></li>
-                <li><a href="index-badge-page.html" title="Badges"><span aria-hidden="true">🏆</span></a></li>
-                <li><a href="index-join-server-page.html" title="Server"><span aria-hidden="true">💬</span></a></li>
-                <li><a href="index-search-page.html" title="Search"><span aria-hidden="true">🔍</span></a></li>
-                <li><a href="index-weather-page.html" title="Weather"><span aria-hidden="true">☀️</span></a></li>
+                <li><a href="index-main-page.html" title="Home" aria-label="Home page"><span aria-hidden="true">🏠</span></a></li>
+                <li><a href="index-log-swim-page.html" title="Log Swim" aria-label="Log Swim page"><span aria-hidden="true">✏️</span></a></li>
+                <li><a href="index-date-tracker-distance-daily.html" title="Date Trackers" aria-label="Date Trackers page"><span aria-hidden="true">⏳</span></a></li>
+                <li><a href="index-badge-page.html" title="Badges" aria-label="Badges page"><span aria-hidden="true">🏆</span></a></li>
+                <li><a href="index-join-server-page.html" title="Server" aria-label="Server page"><span aria-hidden="true">💬</span></a></li>
+                <li><a href="index-search-page.html" title="Search" aria-label="Search page"><span aria-hidden="true">🔍</span></a></li>
+                <li><a href="index-weather-page.html" title="Weather" aria-label="Weather page"><span aria-hidden="true">☀️</span></a></li>
             </ul>
         </nav>
         <script type="module" src="../JS/function-main-page.js"></script>

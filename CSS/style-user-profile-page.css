@@ -167,7 +167,7 @@ input[type="number"] {
 
 #followers-layout,
 #following-layout {
-    display: flexl;
+    display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
@@ -229,6 +229,21 @@ h3:hover,
 #followers-count:hover,
 #following-count:hover {
     text-decoration-line: underline;
+}
+
+#days-swum-word,
+#total-distance-word,
+#exp-word,
+#level-word,
+#streak-word,
+#their-why-word,
+#total-hours-word,
+#goal-word,
+#age-word,
+#gender-word {
+    font-size: inherit;
+    font-weight: inherit;
+    margin: 0;
 }
 
 #settings-box {

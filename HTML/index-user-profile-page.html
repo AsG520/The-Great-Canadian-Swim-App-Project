@@ -25,71 +25,149 @@
           id="img-profile"
           height="125"
           width="125"
-         alt="User profile picture" />
+          alt="User profile picture"
+        />
       </div>
       <h3 id="username-details">Anonymous</h3>
       <h4 id="location-details">N/A</h4>
       <div id="follow-system">
         <div id="followers-layout">
-          <div id="followers-count">0</div>
+          <div
+            id="followers-count"
+            role="status"
+            aria-label="Followers count"
+            tabindex="0"
+          >
+            0
+          </div>
           <label id="followers-label">Followers</label>
         </div>
         <div id="following-layout">
-          <div id="following-count">0</div>
+          <div
+            id="following-count"
+            role="status"
+            aria-label="Following count"
+            tabindex="0"
+          >
+            0
+          </div>
           <label id="following-label">Following</label>
         </div>
       </div>
       <br />
-      <select id="follow-and-unfollow-selection" aria-label="Choose a profile action">
+      <select
+        id="follow-and-unfollow-selection"
+        aria-label="Choose a profile action"
+      >
         <option id="follow-selection">Follow</option>
         <option id="unfollow-selection">Unfollow</option>
       </select>
       <br />
       <div id="user-stats-details">
         <div id="exp-details">
-          <label id="exp-word"> Experience</label>
-          <input type="text" id="exp" value="0" readonly  aria-label="Experience points" />
+          <h2 id="exp-word">Experience</h2>
+          <input
+            type="text"
+            id="exp"
+            value="0"
+            readonly
+            aria-labelledby="exp-word"
+          />
         </div>
         <div id="level-details">
-          <label id="level-word"> Level</label>
-          <input type="text" id="level" value="0" readonly  aria-label="Current level" />
+          <h2 id="level-word">Level</h2>
+          <input
+            type="text"
+            id="level"
+            value="0"
+            readonly
+            aria-labelledby="level-word"
+          />
         </div>
         <div id="streak-details">
-          <label id="streak-word"> Streak</label>
-          <input type="text" id="streak" value="0" readonly  aria-label="Current swim streak" />
+          <h2 id="streak-word">Streak</h2>
+          <input
+            type="text"
+            id="streak"
+            value="0"
+            readonly
+            aria-labelledby="streak-word"
+          />
         </div>
       </div>
       <br />
       <br />
-      <label id="their-why-word"> Their Why?</label>
-      <input type="text" id="why-container" readonly  aria-label="Reason for swimming" />
+      <h2 id="their-why-word">Their Why?</h2>
+      <input
+        type="text"
+        id="why-container"
+        readonly
+        aria-labelledby="their-why-word"
+      />
       <br />
       <div class="user-information">
-        <label for="days-swum" id="days-swum-word"> Days Swum (#)</label>
+        <h2 id="days-swum-word">Number of Days Swum</h2>
+        <input
+          type="number"
+          id="days-swum"
+          readonly
+          value="0"
+          aria-labelledby="days-swum-word"
+        />
         <br />
-        <input type="number" id="days-swum" readonly value="0" />
+        <h2 id="total-distance-word">Total Distance Swum in Kilometers</h2>
+        <input
+          type="number"
+          id="total-distance"
+          readonly
+          value="0"
+          aria-labelledby="total-distance-word"
+        />
         <br />
-        <label id="total-distance-word"> Total Distance (km)</label>
+        <h2 id="total-hours-word">Total Duration in Hours</h2>
+        <input
+          type="number"
+          id="total-hours"
+          readonly
+          value="0"
+          aria-labelledby="total-hours-word"
+        />
         <br />
-        <input type="number" id="total-distance" readonly value="0"  aria-label="Total distance" />
+        <h2 id="goal-word">Goal</h2>
+        <input
+          type="text"
+          id="goal"
+          readonly
+          placeholder="N/A"
+          aria-labelledby="goal-word"
+        />
         <br />
-        <label id="total-hours-word"> Total Duration (h)</label>
-        <input type="number" id="total-hours" readonly value="0"  aria-label="Total swim duration in hours" />
+        <h2 id="age-word">Age</h2>
+        <input
+          type="number"
+          id="age"
+          readonly
+          value="0"
+          aria-labelledby="age-word"
+        />
         <br />
-        <label id="goal-word"> Goal</label>
-        <br />
-        <input type="text" id="goal" readonly placeholder="N/A"  aria-label="Swimming goal" />
-        <br />
-        <label>Age</label>
-        <br />
-        <input type="number" id="age" readonly value="0"  aria-label="Age in years" />
-        <br />
-        <label id="gender-word"> Gender</label>
-        <br />
-        <input type="text" id="gender" readonly value="N/A"  aria-label="Gender" />
+        <h2 id="gender-word">Gender</h2>
+        <input
+          type="text"
+          id="gender"
+          readonly
+          value="N/A"
+          aria-labelledby="gender-word"
+        />
       </div>
       <br />
-      <input type="button" id="back" value="Back" />
+      <input
+        type="button"
+        id="back"
+        value="Back"
+        alt="Back"
+        aria-label="Back"
+      />
     </div>
     <br />
     <script type="module" src="../JS/function-user-profile-page.js"></script>

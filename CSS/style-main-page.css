@@ -41,6 +41,30 @@ input[type="text"]:hover {
 }
 
 /* HTML Classes */
+.canada-trips-card {
+  width: 445px;
+  height: 150px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 16px;
+  border: none;
+  padding: 15px 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  text-align: center;
+}
+
+.canada-trips-snapshot {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
 .quote-box,
 #welcomeMessage {
     height: 35px;
@@ -285,9 +309,24 @@ input[type="text"]:hover {
 }
 
 /* HTML IDs */
+#number-trips,
+#canada-percentage {
+    text-align: center;
+    height: 35px;
+    width: 200px;
+    border: none;
+    border-radius: 16px;
+    background-color: #eff0f2;
+    color: rgb(5, 5, 36);
+    font-weight: 700;
+    font-size: 18px;
+    box-shadow: 0px 0px 20px 2px white;
+}
+
 #todays-community-progress-word,
 #word-challenges,
 #grand-snapshot-word,
+#trips-canada-snapshot-word,
 #grand-community-progress-word,
 #effort-today-word {
     height: 30px;
@@ -461,6 +500,10 @@ input[type="text"]:hover {
 
 #calendar:hover {
     background-color: #49a09d;
+}
+
+input[type="text"] {
+  text-align: center;
 }
 
 /* HTML @keyframes Animations */

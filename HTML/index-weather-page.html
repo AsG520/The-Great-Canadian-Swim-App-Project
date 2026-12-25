@@ -23,14 +23,16 @@
             type="search"
             id="search"
             placeholder=" Enter your location!"
-           aria-label="Search for a location" />
+            aria-label="Search for a location"
+          />
           <img
             src="../visuals/search.png"
             height="25"
             width="25"
             id="search-picture"
             aria-label="Search for current weather by location"
-           alt="Search icon" />
+            alt="Search icon"
+          />
         </div>
         <div class="header-details">
           <img
@@ -38,21 +40,23 @@
             height="45"
             width="50"
             id="location-picture"
-           alt="Location icon" />
+            alt="Location icon"
+          />
           <h1 id="location-display">Location</h1>
         </div>
         <div id="temperature-and-description-details">
           <div id="celsius-input">
-            <label
-              aria-live="polite"
-              id="temperature-display"
-              >0 °C</label
-            >
+            <label aria-live="polite" id="temperature-display">0 °C</label>
           </div>
           <label id="description"> Description of weather!</label>
         </div>
         <br />
-        <label id="weather-emoji"><span aria-hidden="true">🌏</span></label>
+        <label
+          id="weather-emoji"
+          role="img"
+          aria-label="Current weather condition icon"
+          ><span aria-hidden="true">🌏</span></label
+        >
         <div class="bottom-layout">
           <div id="input-row-details" aria-live="polite">
             <div id="input-top-row">
@@ -64,7 +68,8 @@
                       height="50"
                       width="50"
                       id="humidity-picture"
-                     alt="Humidity icon" />
+                      alt="Humidity icon"
+                    />
                   </figure>
                   <figcaption>Humidity (%)</figcaption>
                   <input
@@ -72,7 +77,8 @@
                     id="humidity-percentage"
                     readonly
                     value="0"
-                   aria-label="Current humidity percentage" />
+                    aria-label="Current humidity percentage"
+                  />
                 </div>
               </div>
               <div id="wind-details">
@@ -83,7 +89,8 @@
                       height="50"
                       width="50"
                       id="wind-picture"
-                     alt="Wind speed icon" />
+                      alt="Wind speed icon"
+                    />
                   </figure>
                   <figcaption>Wind Speed (km/h)</figcaption>
                   <input
@@ -91,7 +98,8 @@
                     id="wind-kilometers-per-hour"
                     readonly
                     value="0"
-                   aria-label="Current wind speed in kilometers per hour" />
+                    aria-label="Current wind speed in kilometers per hour"
+                  />
                 </div>
               </div>
             </div>
@@ -104,7 +112,8 @@
                       height="50"
                       width="50"
                       id="pressure-picture"
-                     alt="Atmospheric pressure icon" />
+                      alt="Atmospheric pressure icon"
+                    />
                   </figure>
                   <figcaption>Pressure (kPa)</figcaption>
                   <input
@@ -112,7 +121,8 @@
                     id="pressure-value"
                     readonly
                     value="0"
-                   aria-label="Current atmospheric pressure in kilopascals" />
+                    aria-label="Current atmospheric pressure in kilopascals"
+                  />
                 </div>
                 <div id="wind-angle-details">
                   <div id="wind-angle-picture-and-label">
@@ -122,7 +132,8 @@
                         height="50"
                         width="50"
                         id="wind-angle-picture"
-                       alt="Wind direction icon" />
+                        alt="Wind direction icon"
+                      />
                     </figure>
                     <figcaption>Wind Angle (θ)</figcaption>
                     <input
@@ -130,7 +141,8 @@
                       id="wind-angle-value"
                       readonly
                       value="0"
-                     aria-label="Current wind direction in degrees" />
+                      aria-label="Current wind direction in degrees"
+                    />
                   </div>
                 </div>
               </div>
@@ -139,10 +151,10 @@
         </div>
       </form>
     </div>
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
       <ul>
         <li>
-          <a href="index-main-page.html" title="Home"
+          <a href="index-main-page.html" title="Home" aria-label="Home page"
             ><span aria-hidden="true">🏠</span></a
           >
         </li>
@@ -150,6 +162,7 @@
           <a
             href="index-log-swim-page.html"
             title="Log Swim"
+            aria-label="Log Swim page"
             ><span aria-hidden="true">✏️</span></a
           >
         </li>
@@ -157,6 +170,7 @@
           <a
             href="index-date-tracker-distance-daily.html"
             title="Date Trackers"
+            aria-label="Date Trackers page"
             ><span aria-hidden="true">⏳</span></a
           >
         </li>
@@ -164,6 +178,7 @@
           <a
             href="index-badge-page.html"
             title="Badges"
+            aria-label="Badges page"
             ><span aria-hidden="true">🏆</span></a
           >
         </li>
@@ -171,6 +186,7 @@
           <a
             href="index-join-server-page.html"
             title="Server"
+            aria-label="Server page"
             ><span aria-hidden="true">💬</span></a
           >
         </li>
@@ -178,6 +194,7 @@
           <a
             href="index-search-page.html"
             title="Search"
+            aria-label="Search page"
             ><span aria-hidden="true">🔍</span></a
           >
         </li>
@@ -185,6 +202,7 @@
           <a
             href="index-weather-page.html"
             title="Weather"
+            aria-label="Weather page"
             ><span aria-hidden="true">☀️</span></a
           >
         </li>

@@ -24,6 +24,15 @@ h1 {
     text-align: center;
 }
 
+#distance-label,
+#time-label {
+    width: 324px;
+    margin: 0;
+    font-size: inherit;
+    font-weight: inherit;
+    text-align: left;
+}
+
 .container > label {
     width: 324px;
     text-align: left;
@@ -35,6 +44,8 @@ h1 {
 
 label:hover,
 h1:hover,
+#distance-label:hover,
+#time-label:hover,
 figcaption:hover,
 #footer-details:hover {
     text-decoration-line: underline;
@@ -194,6 +205,19 @@ input[type="radio"] {
     display: none;
 }
 
+.button-layout input[type="radio"] {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 .whereswamlabel {
     display: inline-block;
     padding: 10px 20px;
@@ -202,6 +226,11 @@ input[type="radio"] {
     background-color: rgba(15, 192, 252, 0.5);
     color: white;
     cursor: pointer;
+}
+
+.button-layout input[type="radio"]:focus + .whereswamlabel {
+    outline: 2px solid white;
+    outline-offset: 2px;
 }
 
 .whereswamlabel:hover {

@@ -33,67 +33,147 @@
           class="image-profile"
           height="125"
           width="125"
-         alt="User profile picture" />
+          alt="User profile picture"
+        />
         <br />
-        <i class="bx bx-pencil" id="pencile-icon"></i>
-        <input type="file" name="" id="select-file" class="file" aria-label="Choose a profile picture to upload" />
+        <button
+          type="button"
+          class="bx bx-pencil"
+          id="pencile-icon"
+          aria-label="Change profile picture"
+        ></button>
+        <input
+          type="file"
+          name=""
+          id="select-file"
+          class="file"
+          aria-label="Choose a profile picture to upload"
+        />
       </div>
       <h3 id="username-details">Anonymous</h3>
       <h4 id="location-details">N/A</h4>
       <br />
       <div id="follow-system">
         <div id="followers-layout">
-          <div id="followers-count">0</div>
+          <div
+            id="followers-count"
+            role="status"
+            aria-label="Followers count"
+            tabindex="0"
+          >
+            0
+          </div>
           <label id="followers-label">Followers</label>
         </div>
         <div id="following-layout">
-          <div id="following-count">0</div>
+          <div
+            id="following-count"
+            role="status"
+            aria-label="Following count"
+            tabindex="0"
+          >
+            0
+          </div>
           <label id="following-label">Following</label>
         </div>
       </div>
       <br />
       <div id="user-stats-details">
         <div id="exp-details">
-          <label id="exp-word"> Experience</label>
-          <input type="text" id="exp" value="0" readonly aria-label="Experience points" />
+          <h2 id="exp-word">Experience</h2>
+          <input
+            type="text"
+            id="exp"
+            value="0"
+            readonly
+            aria-labelledby="exp-word"
+          />
         </div>
         <div id="level-details">
-          <label id="level-word"> Level</label>
-          <input type="text" id="level" value="0" readonly aria-label="Current level" />
+          <h2 id="level-word">Level</h2>
+          <input
+            type="text"
+            id="level"
+            value="0"
+            readonly
+            aria-labelledby="level-word"
+          />
         </div>
         <div id="streak-details">
-          <label id="streak-word"> Streak</label>
-          <input type="text" id="streak" value="0" readonly aria-label="Current swim streak" />
+          <h2 id="streak-word">Streak</h2>
+          <input
+            type="text"
+            id="streak"
+            value="0"
+            readonly
+            aria-labelledby="streak-word"
+          />
         </div>
       </div>
       <br />
       <br />
-      <label id="my-why-word"> My Why?</label>
-      <input type="text" id="why-container" readonly aria-label="Reason for swimming" />
+      <h2 id="my-why-word">My Why?</h2>
+      <input
+        type="text"
+        id="why-container"
+        readonly
+        aria-labelledby="my-why-word"
+      />
       <br />
       <div class="user-information">
-        <label for="days-swum" id="days-swum-word"> Days Swum (#)</label>
+        <h2 id="days-swum-word">Number of Days Swum</h2>
+        <input
+          type="number"
+          id="days-swum"
+          readonly
+          value="0"
+          aria-labelledby="days-swum-word"
+        />
         <br />
-        <input type="number" id="days-swum" readonly value="0"/>
+        <h2 id="total-distance-word">Total Distance Swum in Kilometers</h2>
+        <input
+          type="number"
+          id="total-distance"
+          readonly
+          value="0"
+          aria-labelledby="total-distance-word"
+        />
         <br />
-        <label id="total-distance-word"> Total Distance (km)</label>
+        <h2 id="total-hours-word">Total Duration in Hours</h2>
+        <input
+          type="number"
+          id="total-hours"
+          readonly
+          value="0"
+          aria-labelledby="total-hours-word"
+        />
         <br />
-        <input type="number" id="total-distance" readonly value="0" aria-label="Total distance" />
+        <h2 id="goal-word">Goal</h2>
+        <input
+          type="text"
+          id="goal"
+          readonly
+          placeholder="N/A"
+          aria-labelledby="goal-word"
+        />
         <br />
-        <label id="total-hours-word"> Total Duration (h)</label>
-        <input type="number" id="total-hours" readonly value="0" aria-label="Total swim duration in hours" />
+        <h2 id="age-word">Age</h2>
+        <input
+          type="number"
+          id="age"
+          readonly
+          value="0"
+          aria-labelledby="age-word"
+        />
         <br />
-        <label id="goal-word"> Goal</label>
-        <br />
-        <input type="text" id="goal" readonly placeholder="N/A" aria-label="Swimming goal" />
-        <br />
-        <label id="age-word">Age</label>
-        <br />
-        <input type="number" id="age" readonly value="0" aria-label="Age in years" />
-        <br />
-        <label id="gender-word"> Gender</label>
-        <br />
-        <input type="text" id="gender" readonly value="N/A" aria-label="Gender" />
+        <h2 id="gender-word">Gender</h2>
+        <input
+          type="text"
+          id="gender"
+          readonly
+          value="N/A"
+          aria-labelledby="gender-word"
+        />
         <br />
         <br />
       </div>
@@ -111,13 +191,17 @@
     <div id="information-details">
       <div id="social-details">
         <div id="socials-word">Socials</div>
-        <a title="TikTok">
+        <a
+          href="https://www.tiktok.com/404?fromUrl=/improvingpots"
+          title="TikTok"
+        >
           <img
             src="../visuals/tiktok-logo.png"
             width="45"
             height="45"
             id="tiktok-picture"
-           alt="TikTok logo" />
+            alt="TikTok logo"
+          />
         </a>
         <a href="https://www.instagram.com/improvingpots" title="Instagram">
           <img
@@ -125,7 +209,8 @@
             width="45"
             height="45"
             id="instagram-picture"
-           alt="Instagram logo" />
+            alt="Instagram logo"
+          />
         </a>
         <a href="https://www.twitter.com/improvingpots" title="Twitter">
           <img
@@ -133,20 +218,22 @@
             width="45"
             height="45"
             id="twitter-picture"
-           alt="X (formerly Twitter) logo" />
+            alt="X (formerly Twitter) logo"
+          />
         </a>
       </div>
       <div id="location-details">
         <div id="location-word">Location</div>
         <br />
         <a href="https://maps.app.goo.gl/kD3654eT9oaeuVN46" id="location"
-        >PO BOX 20036<br />Mississauga RPO Dundas<br />Clayhill Mississauga<br />ON
+          >PO BOX 20036<br />Mississauga RPO Dundas<br />Clayhill Mississauga<br />ON
           L5B4L7</a
         >
       </div>
       <iframe
         id="waze-map"
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2890.6608026242816!2d-79.6296093241972!3d43.5719505711067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b46ea1d3630e7%3A0xb2898f3e2d46e203!2s3029%20Clayhill%20Rd%2C%20Mississauga%2C%20ON%20L5B%204L2!5e0!3m2!1sen!2sca!4v1793909790493!5m2!1sen!2sca"
+        title="Google Maps showing the Great Canadian Swim location in Mississauga, Ontario"
         width="310"
         height="300"
         style="border: 0"
@@ -158,7 +245,7 @@
         <div id="website-word">Website</div>
         <br />
         <a href="https://greatcanadianswim.ca/" id="website"
-        >greatcanadianswim<br />.ca</a
+          >greatcanadianswim<br />.ca</a
         >
       </div>
       <div id="phone-details">
@@ -182,64 +269,99 @@
         width="120"
         height="100"
         id="contact-us-page-logo"
-       alt="The Great Canadian Swim logo" />
+        alt="The Great Canadian Swim logo"
+      />
       <br />
       <form>
         <label id="name-word"> Name</label>
-        <input type="text" id="name" placeholder="Enter your name" aria-label="Name" />
+        <input
+          type="text"
+          id="name"
+          placeholder="Enter your name"
+          aria-label="Name"
+        />
         <br />
         <label id="email-word"> Email</label>
-        <input type="text" id="email" placeholder="Enter your email address" aria-label="Email address" />
+        <input
+          type="text"
+          id="email"
+          placeholder="Enter your email address"
+          aria-label="Email address"
+        />
         <br />
         <label id="subject-word"> Subject</label>
         <input
           type="text"
           id="subject"
           placeholder="Enter a subject for your message"
-         aria-label="Email subject" />
+          aria-label="Email subject"
+        />
         <br />
         <label id="message-word"> Message</label>
-        <input type="text" id="message" placeholder="Enter your message" aria-label="Message" />
+        <input
+          type="text"
+          id="message"
+          placeholder="Enter your message"
+          aria-label="Message"
+        />
         <br />
         <button id="send">Send</button>
       </form>
     </div>
     <br />
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
       <ul>
         <li>
-          <a href="index-main-page.html" title="Home"
-          ><span aria-hidden="true">🏠</span></a
+          <a href="index-main-page.html" title="Home" aria-label="Home page"
+            ><span aria-hidden="true">🏠</span></a
           >
         </li>
         <li>
-          <a href="index-log-swim-page.html" title="Log Swim"
-          ><span aria-hidden="true">✏️</span></a
+          <a
+            href="index-log-swim-page.html"
+            title="Log Swim"
+            aria-label="Log Swim page"
+            ><span aria-hidden="true">✏️</span></a
           >
         </li>
         <li>
-          <a href="index-date-tracker-distance-daily.html" title="Date Trackers"
-          ><span aria-hidden="true">⏳</span></a
+          <a
+            href="index-date-tracker-distance-daily.html"
+            title="Date Trackers"
+            aria-label="Date Trackers page"
+            ><span aria-hidden="true">⏳</span></a
           >
         </li>
         <li>
-          <a href="index-badge-page.html" title="Badges"
-          ><span aria-hidden="true">🏆</span></a
+          <a
+            href="index-badge-page.html"
+            title="Badges"
+            aria-label="Badges page"
+            ><span aria-hidden="true">🏆</span></a
           >
         </li>
         <li>
-          <a href="index-join-server-page.html" title="Server"
-          ><span aria-hidden="true">💬</span></a
+          <a
+            href="index-join-server-page.html"
+            title="Server"
+            aria-label="Server page"
+            ><span aria-hidden="true">💬</span></a
           >
         </li>
         <li>
-          <a href="index-search-page.html" title="Search"
-          ><span aria-hidden="true">🔍</span></a
+          <a
+            href="index-search-page.html"
+            title="Search"
+            aria-label="Search page"
+            ><span aria-hidden="true">🔍</span></a
           >
         </li>
         <li>
-          <a href="index-weather-page.html" title="Weather"
-          ><span aria-hidden="true">☀️</span></a
+          <a
+            href="index-weather-page.html"
+            title="Weather"
+            aria-label="Weather page"
+            ><span aria-hidden="true">☀️</span></a
           >
         </li>
         <li></li>

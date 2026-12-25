@@ -19,7 +19,13 @@
     </div>
     <div class="container">
       <h1>Log Your<br />Swim</h1>
-      <img src="../visuals/loader-logo.png" width="120" height="100" id="log-swim-logo"  alt="The Great Canadian Swim logo" />
+      <img
+        src="../visuals/loader-logo.png"
+        width="120"
+        height="100"
+        id="log-swim-logo"
+        alt="The Great Canadian Swim logo"
+      />
       <br />
       <label class="centered-subheading"> How was your swim?</label>
       <div class="face-pictures-top">
@@ -31,7 +37,8 @@
               height="50"
               width="50"
               id="great-picture"
-             alt="Great swim rating" />
+              alt="Great swim rating"
+            />
             <figcaption>Great</figcaption>
           </label>
         </figure>
@@ -43,7 +50,8 @@
               height="50"
               width="50"
               id="good-pict ure"
-             alt="Good swim rating" />
+              alt="Good swim rating"
+            />
             <figcaption>Good</figcaption>
           </label>
         </figure>
@@ -52,7 +60,13 @@
         <figure>
           <input type="radio" name="face" id="okay" value="Okay" />
           <label for="okay" class="face-label">
-            <img src="../visuals/okay-face.png" height="50" width="50" id="okay-picture"  alt="Okay swim rating" />
+            <img
+              src="../visuals/okay-face.png"
+              height="50"
+              width="50"
+              id="okay-picture"
+              alt="Okay swim rating"
+            />
             <figcaption>Okay</figcaption>
           </label>
         </figure>
@@ -64,13 +78,14 @@
               height="50"
               width="50"
               id="tough-picture"
-             alt="Tough swim rating" />
+              alt="Tough swim rating"
+            />
             <figcaption>Tough</figcaption>
           </label>
         </figure>
       </div>
       <br />
-      <label for="distance"> Distance</label>
+      <h2 id="distance-label">Distance</h2>
       <div id="distance-details">
         <input
           type="number"
@@ -79,14 +94,24 @@
           min="0"
           step="any"
           placeholder="Enter distance swam"
+          aria-labelledby="distance-label"
         />
         <select id="distance-unit" aria-label="Swim distance unit">
-          <option value="Meters" id="meters-option" aria-label="Meters">m</option>
-          <option selected value="Kilometers" id="kilometers-option" aria-label="Kilometers">km</option>
+          <option value="Meters" id="meters-option" aria-label="Meters">
+            m
+          </option>
+          <option
+            selected
+            value="Kilometers"
+            id="kilometers-option"
+            aria-label="Kilometers"
+          >
+            km
+          </option>
         </select>
       </div>
       <br />
-      <label for="time">Time</label>
+      <h2 id="time-label">Time</h2>
       <div id="time-details">
         <input
           type="number"
@@ -95,15 +120,26 @@
           min="0"
           step="any"
           placeholder="Enter time swam"
+          aria-labelledby="time-label"
         />
         <select id="time-unit" aria-label="Swim duration unit">
-          <option value="Minutes" id="minutes-option" aria-label="Minutes">min</option>
-          <option selected value="Hours" id="hours-option" aria-label="Hours">hrs</option>
+          <option value="Minutes" id="minutes-option" aria-label="Minutes">
+            min
+          </option>
+          <option selected value="Hours" id="hours-option" aria-label="Hours">
+            hrs
+          </option>
         </select>
       </div>
       <br />
-      <label class="centered-subheading"> Where did you swim?</label>
-      <div class="button-layout">
+      <label class="centered-subheading" id="swim-location-label">
+        Where did you swim?
+      </label>
+      <div
+        class="button-layout"
+        role="radiogroup"
+        aria-labelledby="swim-location-label"
+      >
         <input type="radio" name="whereswam" id="pool" value="Pool" />
         <label for="pool" class="whereswamlabel"> Pool</label>
         <input
@@ -121,45 +157,64 @@
         id="notes"
         placeholder="Enter your notes"
         maxlength="30"
-       aria-label="Optional swim notes" />
+        aria-label="Optional swim notes"
+      />
       <br />
       <button type="button" id="save-swim">Save Swim</button>
     </div>
     <br />
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
       <ul>
         <li>
-          <a href="index-main-page.html" title="Home"
+          <a href="index-main-page.html" title="Home" aria-label="Home page"
             ><span aria-hidden="true">🏠</span></a
           >
         </li>
         <li>
-          <a href="index-log-swim-page.html" title="Log Swim"
+          <a
+            href="index-log-swim-page.html"
+            title="Log Swim"
+            aria-label="Log Swim page"
             ><span aria-hidden="true">✏️</span></a
           >
         </li>
         <li>
-          <a href="index-date-tracker-distance-daily.html" title="Date Trackers"
+          <a
+            href="index-date-tracker-distance-daily.html"
+            title="Date Trackers"
+            aria-label="Date Trackers page"
             ><span aria-hidden="true">⏳</span></a
           >
         </li>
         <li>
-          <a href="index-badge-page.html" title="Badges"
+          <a
+            href="index-badge-page.html"
+            title="Badges"
+            aria-label="Badges page"
             ><span aria-hidden="true">🏆</span></a
           >
         </li>
         <li>
-          <a href="index-join-server-page.html" title="Server"
+          <a
+            href="index-join-server-page.html"
+            title="Server"
+            aria-label="Server page"
             ><span aria-hidden="true">💬</span></a
           >
         </li>
         <li>
-          <a href="index-search-page.html" title="Search"
+          <a
+            href="index-search-page.html"
+            title="Search"
+            aria-label="Search page"
             ><span aria-hidden="true">🔍</span></a
           >
         </li>
         <li>
-          <a href="index-weather-page.html" title="Weather"
+          <a
+            href="index-weather-page.html"
+            title="Weather"
+            aria-label="Weather page"
             ><span aria-hidden="true">☀️</span></a
           >
         </li>

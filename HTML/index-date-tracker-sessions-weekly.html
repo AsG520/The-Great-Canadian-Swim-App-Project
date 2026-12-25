@@ -113,7 +113,7 @@
       </div>
       <br />
       <label for="total-sessions" id="total-sessions-word"
-        > Total Sessions</label
+         role="heading" aria-level="2"> Total Sessions</label
       >
       <input
         type="number"
@@ -121,10 +121,10 @@
         aria-live="polite"
         readonly
         value="0"
-      />
+      / aria-labelledby="total-sessions-word">
       <br />
       <label for="average-sessions" id="average-sessions-word"
-        > Average Sessions</label
+         role="heading" aria-level="2"> Average Sessions</label
       >
       <div id="average-sessions-details">
         <input
@@ -133,54 +133,54 @@
           aria-live="polite"
           readonly
           value="0"
-        />
+        / aria-labelledby="average-sessions-word">
       </div>
       <br />
     </div>
     <br />
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
       <ul>
         <li>
           <a href="index-main-page.html" title="Home"
-          ><span aria-hidden="true">🏠</span></a
+           aria-label="Home page"><span aria-hidden="true">🏠</span></a
           >
         </li>
         <li>
           <a
             href="index-log-swim-page.html"
             title="Log Swim"
-          ><span aria-hidden="true">✏️</span></a
+           aria-label="Log Swim page"><span aria-hidden="true">✏️</span></a
           >
         </li>
         <li>
           <a
             href="index-date-tracker-distance-daily.html"
             title="Date Trackers"
-          ><span aria-hidden="true">⏳</span></a
+           aria-label="Date Trackers page"><span aria-hidden="true">⏳</span></a
           >
         </li>
         <li>
           <a href="index-badge-page.html" title="Badges"
-          ><span aria-hidden="true">🏆</span></a
+           aria-label="Badges page"><span aria-hidden="true">🏆</span></a
           >
         </li>
         <li>
           <a
             href="index-join-server-page.html"
             title="Server"
-          ><span aria-hidden="true">💬</span></a
+           aria-label="Server page"><span aria-hidden="true">💬</span></a
           >
         </li>
         <li>
           <a href="index-search-page.html" title="Search"
-          ><span aria-hidden="true">🔍</span></a
+           aria-label="Search page"><span aria-hidden="true">🔍</span></a
           >
         </li>
         <li>
           <a
             href="index-weather-page.html"
             title="Weather"
-          ><span aria-hidden="true">☀️</span></a
+           aria-label="Weather page"><span aria-hidden="true">☀️</span></a
           >
         </li>
         <li></li>

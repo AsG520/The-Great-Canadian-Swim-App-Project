@@ -133,6 +133,19 @@ input[type="text"] {
     flex-direction: column;
 }
 
+#pencile-icon {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+#pencile-icon:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
 /* HTML IDs */
 #name,
 #email,
@@ -411,6 +424,21 @@ input[type="text"] {
 #my-why-word {
     width: 324px;
     text-align: left;
+}
+
+#my-why-word,
+#days-swum-word,
+#total-distance-word,
+#total-hours-word,
+#goal-word,
+#age-word,
+#gender-word,
+#exp-word,
+#level-word,
+#streak-word {
+    font-size: inherit;
+    font-weight: inherit;
+    margin: 0;
 }
 
 #username-details {

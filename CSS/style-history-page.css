@@ -32,8 +32,19 @@ option:hover {
 
 label:hover,
 h1:hover,
+#distance-label:hover,
+#time-label:hover,
 figcaption:hover {
     text-decoration-line: underline;
+}
+
+#distance-label,
+#time-label {
+    width: 324px;
+    margin: 0;
+    font-size: inherit;
+    font-weight: inherit;
+    text-align: left;
 }
 
 input[type="radio"] {
@@ -129,6 +140,24 @@ input[type="text"] {
     background-color: rgba(15, 192, 252, 0.5);
     color: white;
     cursor: pointer;
+}
+
+.button-layout input[type="radio"] {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.button-layout input[type="radio"]:focus + .whereswamlabel {
+    outline: 2px solid white;
+    outline-offset: 2px;
 }
 
 .whereswamlabel:hover {

@@ -4,6 +4,14 @@ import { getFirestore, getDoc, doc, setDoc, deleteDoc, collection, getCountFromS
 
 import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js";
 
+const settings = document.getElementById("settings-box");
+
+function callSettingsPage() {
+    window.location.href = "index-settings-page.html";
+}
+
+settings.addEventListener("click", callSettingsPage);
+
 const firebaseConfig = {
   apiKey: "AIzaSyAg6x7b7ZsPylQ2CyRbiemLOr_txEv22Kk",
   authDomain: "the-great-canadian-swim--ipots.firebaseapp.com",
