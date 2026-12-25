@@ -41,28 +41,13 @@ input[type="text"]:hover {
 }
 
 /* HTML Classes */
-.canada-trips-card {
-  width: 445px;
-  height: 150px;
-  background-color: rgba(0, 0, 0, 0.5);
-  border-radius: 16px;
-  border: none;
-  padding: 15px 5px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  color: white;
-  text-align: center;
-}
-
 .canada-trips-snapshot {
-  padding-top: 20px;
-  padding-bottom: 20px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
 }
 
 .quote-box,
@@ -143,6 +128,23 @@ input[type="text"]:hover {
     align-self: center;
     border-radius: 16px;
     gap: 50px;
+    box-shadow: 0px 0px 20px 2px navy;
+}
+
+.canada-trips-card {
+    width: min(450px, 90vw);
+    height: 200px;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    margin: 0 auto;
+    align-self: center;
+    border-radius: 16px;
     box-shadow: 0px 0px 20px 2px navy;
 }
 
