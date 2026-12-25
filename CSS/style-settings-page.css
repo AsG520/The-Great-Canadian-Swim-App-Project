@@ -299,6 +299,21 @@ input[type="text"] {
     margin: auto;
 }
 
+#project-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    text-align: center;
+    color: rgb(28, 60, 101);
+    background: rgba(239, 240, 242, 0.5);
+    border-radius: 20px;
+    width: 230px;
+    height: 70px;
+    margin: auto;
+    gap: 9px;
+}
+
 #send {
     height: 56px;
     width: 324px;
@@ -348,6 +363,7 @@ input[type="text"] {
 #phone-word:hover,
 #email-word:hover,
 #privacy-policy-word:hover,
+#open-source-word:hover,
 #terms-of-use-word:hover,
 #disclaimer-word:hover,
 #footer-details:hover,
@@ -360,6 +376,7 @@ input[type="text"] {
 #instagram-picture:hover,
 #tiktok-picture:hover,
 #twitter-picture:hover,
+#github-picture:hover,
 #exp:hover,
 #level:hover,
 #streak:hover {
