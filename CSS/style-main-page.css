@@ -346,6 +346,11 @@ input[type="text"]:hover {
     box-shadow: 0px 0px 20px 2px white;
 }
 
+#total-distance-word:hover,
+#completed-percentage-word:hover {
+    text-decoration-line: underline;
+}
+
 #settings-box {
     height: 50px;
     width: 50px;
