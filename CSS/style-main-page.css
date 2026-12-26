@@ -510,7 +510,7 @@ input[type="text"]:hover {
 }
 
 input[type="text"] {
-  text-align: center;
+    text-align: center;
 }
 
 /* HTML @keyframes Animations */

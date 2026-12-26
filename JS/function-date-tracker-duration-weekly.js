@@ -8,7 +8,9 @@ settings.addEventListener("click", callSettingsPage);
 
 // Import firebase
 // Import Firebase app to link this website to Firebase
-import { initializeApp } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js";
+import {
+  initializeApp
+} from "https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js";
 
 // Import Firestore and functions used to access and update user data within
 import {
@@ -85,21 +87,21 @@ function drawDurationChart(dailyDurations) {
           "Friday",
           "Saturday",
         ],
-        datasets: [
-          {
-            label: "Duration (" + unitText + ")",
-            data: graphDurations,
-            backgroundColor: "rgba(100, 181, 246, 0.7)",
-            borderColor: "#f7f9fb",
-            borderWidth: 1,
-          },
-        ],
+        datasets: [{
+          label: "Duration (" + unitText + ")",
+          data: graphDurations,
+          backgroundColor: "rgba(100, 181, 246, 0.7)",
+          borderColor: "#f7f9fb",
+          borderWidth: 1,
+        }, ],
       },
       options: {
         responsive: true,
         maintainAspectRatio: false,
         plugins: {
-          legend: { display: false },
+          legend: {
+            display: false
+          },
           title: {
             display: true,
             text: "Weekly Duration (" + unitText + ")",
@@ -107,11 +109,21 @@ function drawDurationChart(dailyDurations) {
           },
         },
         scales: {
-          x: { ticks: { color: "white" } },
+          x: {
+            ticks: {
+              color: "white"
+            }
+          },
           y: {
             beginAtZero: true,
-            title: { display: true, text: unitText, color: "white" },
-            ticks: { color: "white" },
+            title: {
+              display: true,
+              text: unitText,
+              color: "white"
+            },
+            ticks: {
+              color: "white"
+            },
           },
         },
       },
@@ -129,7 +141,7 @@ function drawDurationChart(dailyDurations) {
 }
 // Update the graph when the unit changes
 const chartUnitSelection = document.getElementById("unit-details");
-chartUnitSelection.addEventListener("change", function () {
+chartUnitSelection.addEventListener("change", function() {
   drawDurationChart(dailyDurationsForChart);
 });
 
@@ -222,7 +234,7 @@ onAuthStateChanged(auth, async (user) => {
   }
 
   // When the user selects a week
-  weekSelection.addEventListener("change", function () {
+  weekSelection.addEventListener("change", function() {
     const selectedWeek = this.value;
 
     // Convert selected week into a date
@@ -239,7 +251,7 @@ onAuthStateChanged(auth, async (user) => {
 
   const backButton = document.getElementById("back-picture");
 
-  backButton.addEventListener("click", function () {
+  backButton.addEventListener("click", function() {
     // Go back one week
     displayedDate.setDate(displayedDate.getDate() - 7);
 
@@ -249,7 +261,7 @@ onAuthStateChanged(auth, async (user) => {
 
   const forwardButton = document.getElementById("forward-picture");
 
-  forwardButton.addEventListener("click", function () {
+  forwardButton.addEventListener("click", function() {
     // Go forward one week
     displayedDate.setDate(displayedDate.getDate() + 7);
 
@@ -263,7 +275,7 @@ onAuthStateChanged(auth, async (user) => {
 
   const unitSelection = document.getElementById("unit-details");
 
-  unitSelection.addEventListener("change", function () {
+  unitSelection.addEventListener("change", function() {
     const unit = this.value;
 
     let displayedDuration = duration;
@@ -283,7 +295,7 @@ onAuthStateChanged(auth, async (user) => {
 
   const averageUnitSelection = document.getElementById("average-unit-details");
 
-  averageUnitSelection.addEventListener("change", function () {
+  averageUnitSelection.addEventListener("change", function() {
     const averageUnit = this.value;
 
     let displayedAverageDuration = averageDuration;
@@ -401,7 +413,7 @@ onAuthStateChanged(auth, async (user) => {
 
 const dropdown = document.getElementById("date-tracker-details");
 
-dropdown.addEventListener("change", function () {
+dropdown.addEventListener("change", function() {
   const selectedValue = this.value;
 
   if (selectedValue === "Distance") {

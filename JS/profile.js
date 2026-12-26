@@ -3,13 +3,13 @@ const profile = document.getElementById("img-profile");
 const input = document.getElementById("select-file");
 
 input.addEventListener("change", () => {
-    const file = input.files && input.files[0];
+  const file = input.files && input.files[0];
 
-    if (file && file.type.startsWith("image/")) {
-        profile.src = URL.createObjectURL(file);
-    }
+  if (file && file.type.startsWith("image/")) {
+    profile.src = URL.createObjectURL(file);
+  }
 });
 
 pencile.addEventListener("click", () => {
-    input.click();
+  input.click();
 });

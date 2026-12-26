@@ -24,7 +24,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js";
 
 const firebaseConfig = {
-    // Identifies firebase project to link to
+  // Identifies firebase project to link to
   apiKey: "AIzaSyAg6x7b7ZsPylQ2CyRbiemLOr_txEv22Kk",
   authDomain: "the-great-canadian-swim--ipots.firebaseapp.com",
   projectId: "the-great-canadian-swim--ipots",
@@ -156,7 +156,7 @@ function drawStuff(dailyDistances) {
     weeklyChart.data.datasets[0].label = "Distance (" + unitText + ")";
 
     weeklyChart.options.plugins.title.text =
-      "Weekly Distance (" + unitText + ")";
+    "Weekly Distance (" + unitText + ")";
 
     weeklyChart.options.scales.y.title.text = unitText;
 
@@ -232,16 +232,16 @@ onAuthStateChanged(auth, async (user) => {
   // Update the visible week text
   function updateDateButton(startOfWeek, endOfWeek) {
     document.getElementById("dateText").textContent =
-      startOfWeek.toLocaleDateString("en-US", {
-        month: "short",
-        day: "numeric",
-      }) +
-      " – " +
-      endOfWeek.toLocaleDateString("en-US", {
-        month: "short",
-        day: "numeric",
-        year: "numeric",
-      });
+    startOfWeek.toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+    }) +
+    " – " +
+    endOfWeek.toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+    });
   }
 
   // When the user selects a week

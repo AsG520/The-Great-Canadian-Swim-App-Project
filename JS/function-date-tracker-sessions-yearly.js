@@ -215,7 +215,7 @@ onAuthStateChanged(auth, async (user) => {
     const averageSessions = totalSessions / 12;
 
     document.getElementById("average-sessions").value =
-      averageSessions.toFixed(2);
+    averageSessions.toFixed(2);
 
     // Draw the graph
     drawStuff(monthlySessions, year);

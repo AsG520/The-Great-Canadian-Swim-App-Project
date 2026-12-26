@@ -126,11 +126,11 @@ onAuthStateChanged(auth, async (user) => {
 
   function updateDateButton(date) {
     document.getElementById("dateText").textContent = date.toLocaleDateString(
-      "en-US",
-      {
-        month: "short",
-        year: "numeric",
-      },
+    "en-US",
+    {
+      month: "short",
+      year: "numeric",
+    },
     );
   }
 
@@ -220,9 +220,9 @@ onAuthStateChanged(auth, async (user) => {
       const [activityYear, activityMonth, activityDay] = data.date.split("-");
 
       const activityDate = new Date(
-        activityYear,
-        activityMonth - 1,
-        activityDay,
+      activityYear,
+      activityMonth - 1,
+      activityDay,
       );
 
       // Check if activity is inside this month
@@ -247,7 +247,7 @@ onAuthStateChanged(auth, async (user) => {
     const averageSessions = totalSessions / numberOfDays;
 
     document.getElementById("average-sessions").value =
-      averageSessions.toFixed(2);
+    averageSessions.toFixed(2);
 
     // Draw or update the graph
     drawSessionsChart(dailySessions);

@@ -24,7 +24,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js";
 
 const firebaseConfig = {
-    // Identifies firebase project to link to
+  // Identifies firebase project to link to
   apiKey: "AIzaSyAg6x7b7ZsPylQ2CyRbiemLOr_txEv22Kk",
   authDomain: "the-great-canadian-swim--ipots.firebaseapp.com",
   projectId: "the-great-canadian-swim--ipots",
@@ -146,7 +146,7 @@ function drawDistanceChart(dailyDistances, unit) {
   } else {
     // Update the graph when the month or unit changes
     distanceChart.data.labels = graphDistances.map(
-      (distance, index) => index + 1,
+    (distance, index) => index + 1,
     );
 
     distanceChart.data.datasets[0].data = graphDistances;
@@ -154,7 +154,7 @@ function drawDistanceChart(dailyDistances, unit) {
 
     // Update the graph's unit labels
     distanceChart.options.plugins.title.text =
-      "Monthly Distance (" + graphUnit + ")";
+    "Monthly Distance (" + graphUnit + ")";
 
     distanceChart.options.scales.y.title.text = "Distance (" + graphUnit + ")";
 
@@ -184,11 +184,11 @@ onAuthStateChanged(auth, async (user) => {
 
   function updateDateButton(date) {
     document.getElementById("dateText").textContent = date.toLocaleDateString(
-      "en-US",
-      {
-        month: "short",
-        year: "numeric",
-      },
+    "en-US",
+    {
+      month: "short",
+      year: "numeric",
+    },
     );
   }
 
@@ -226,9 +226,9 @@ onAuthStateChanged(auth, async (user) => {
   backButton.addEventListener("click", function () {
     // Go back one month
     displayedDate = new Date(
-      displayedDate.getFullYear(),
-      displayedDate.getMonth() - 1,
-      1,
+    displayedDate.getFullYear(),
+    displayedDate.getMonth() - 1,
+    1,
     );
 
     // Load that month's data
@@ -240,9 +240,9 @@ onAuthStateChanged(auth, async (user) => {
   forwardButton.addEventListener("click", function () {
     // Go forward one month
     displayedDate = new Date(
-      displayedDate.getFullYear(),
-      displayedDate.getMonth() + 1,
-      1,
+    displayedDate.getFullYear(),
+    displayedDate.getMonth() + 1,
+    1,
     );
 
     // Load that month's data
@@ -342,9 +342,9 @@ onAuthStateChanged(auth, async (user) => {
       const [activityYear, activityMonth, activityDay] = data.date.split("-");
 
       const activityDate = new Date(
-        Number(activityYear),
-        Number(activityMonth) - 1,
-        Number(activityDay),
+      Number(activityYear),
+      Number(activityMonth) - 1,
+      Number(activityDay),
       );
 
       // Ignore invalid dates

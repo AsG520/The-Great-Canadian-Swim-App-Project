@@ -24,7 +24,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js";
 
 const firebaseConfig = {
-// Identifies firebase project to link to
+  // Identifies firebase project to link to
   apiKey: "AIzaSyAg6x7b7ZsPylQ2CyRbiemLOr_txEv22Kk",
   authDomain: "the-great-canadian-swim--ipots.firebaseapp.com",
   projectId: "the-great-canadian-swim--ipots",

@@ -24,7 +24,7 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js";
 
 const firebaseConfig = {
-// Identifies firebase project to link to
+  // Identifies firebase project to link to
   apiKey: "AIzaSyAg6x7b7ZsPylQ2CyRbiemLOr_txEv22Kk",
   authDomain: "the-great-canadian-swim--ipots.firebaseapp.com",
   projectId: "the-great-canadian-swim--ipots",
@@ -148,7 +148,7 @@ function drawDurationChart(dailyDurations, unit) {
   } else {
     // Update the graph when the month or unit changes
     durationChart.data.labels = graphDurations.map(
-      (duration, index) => index + 1,
+    (duration, index) => index + 1,
     );
 
     durationChart.data.datasets[0].data = graphDurations;
@@ -157,7 +157,7 @@ function drawDurationChart(dailyDurations, unit) {
 
     // Update the graph title
     durationChart.options.plugins.title.text =
-      "Monthly Duration (" + graphUnit + ")";
+    "Monthly Duration (" + graphUnit + ")";
 
     // Update the vertical axis label
     durationChart.options.scales.y.title.text = "Duration (" + graphUnit + ")";
@@ -188,11 +188,11 @@ onAuthStateChanged(auth, async (user) => {
 
   function updateDateButton(date) {
     document.getElementById("dateText").textContent = date.toLocaleDateString(
-      "en-US",
-      {
-        month: "short",
-        year: "numeric",
-      },
+    "en-US",
+    {
+      month: "short",
+      year: "numeric",
+    },
     );
   }
 
@@ -321,9 +321,9 @@ onAuthStateChanged(auth, async (user) => {
       const [activityYear, activityMonth, activityDay] = data.date.split("-");
 
       const activityDate = new Date(
-        activityYear,
-        activityMonth - 1,
-        activityDay,
+      activityYear,
+      activityMonth - 1,
+      activityDay,
       );
 
       // Check if activity is inside this month

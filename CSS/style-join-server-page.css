@@ -205,7 +205,7 @@ label:hover {
     0% {
         transform: rotateY(0deg);
     }
-    
+
     50% {
         transform: rotateY(180deg);
     }
@@ -223,7 +223,7 @@ label:hover {
     50% {
         transform: scale(1.1);
     }
-    
+
     100% {
         transform: scale(1);
     }

@@ -5,8 +5,8 @@
     const normalizedTitle = Array.isArray(title) ? title.join(" ") : title;
 
     return typeof normalizedTitle === "string" && normalizedTitle.trim()
-      ? normalizedTitle.trim()
-      : chart.canvas.getAttribute("aria-label") || "Chart";
+    ? normalizedTitle.trim()
+    : chart.canvas.getAttribute("aria-label") || "Chart";
   }
 
   function getCellText(value) {
@@ -57,9 +57,9 @@
     const datasets = chart.data.datasets || [];
     const datasetValues = datasets.map(dataset => Array.from(dataset.data || []));
     const rowCount = Math.max(
-      labels.length,
-      ...datasetValues.map(values => values.length),
-      0
+    labels.length,
+    ...datasetValues.map(values => values.length),
+    0
     );
 
     summary.textContent = `View ${chartTitle} data table`;
@@ -83,9 +83,9 @@
       const label = labels[rowIndex];
       period.scope = "row";
       period.textContent =
-        label === null || label === undefined || label === ""
-          ? `Data point ${rowIndex + 1}`
-          : String(label);
+      label === null || label === undefined || label === ""
+      ? `Data point ${rowIndex + 1}`
+      : String(label);
       row.appendChild(period);
 
       datasetValues.forEach(values => {
@@ -100,8 +100,8 @@
     table.replaceChildren(caption, tableHead, tableBody);
     canvas.setAttribute("role", "img");
     canvas.setAttribute(
-      "aria-label",
-      `${chartTitle} chart. An accessible data table follows.`
+    "aria-label",
+    `${chartTitle} chart. An accessible data table follows.`
     );
   }
 

@@ -1,28 +1,28 @@
 let settings = document.getElementById("settings-box");
 
 function callSettingsPage() {
-    window.location.href = "index-settings-page.html";
+  window.location.href = "index-settings-page.html";
 }
 
 settings.addEventListener("click", callSettingsPage);
 
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js"; /* connect to firebase*/
 import {
-    getAuth,
-    onAuthStateChanged,
-    signOut,
+  getAuth,
+  onAuthStateChanged,
+  signOut,
 } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js"; /* Creates the authentication system. watches whether a user is logged in or logged out. Logs the user out. */
 import {
-    getFirestore,
-    onSnapshot,
-    getDoc,
-    doc,
-    updateDoc,
-    increment,
+  getFirestore,
+  onSnapshot,
+  getDoc,
+  doc,
+  updateDoc,
+  increment,
 } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-firestore.js"; /* Firestore is where you store user data.*/
 
 const firebaseConfig = {
-    /* firebase project to connect to*/
+  /* firebase project to connect to*/
   apiKey: "AIzaSyAg6x7b7ZsPylQ2CyRbiemLOr_txEv22Kk",
   authDomain: "the-great-canadian-swim--ipots.firebaseapp.com",
   projectId: "the-great-canadian-swim--ipots",
@@ -30,7 +30,7 @@ const firebaseConfig = {
   messagingSenderId: "159069607210",
   appId: "1:159069607210:web:55c0efdb1b5ecac9cc7a53",
   measurementId: "G-V6ZJ5CLM1W"
-    //WATCH THIS VIDEO TO LEARN WHAT TO PUT HERE   https://youtu.be/_Xczf06n6x0
+  //WATCH THIS VIDEO TO LEARN WHAT TO PUT HERE   https://youtu.be/_Xczf06n6x0
 };
 // Initialize Firebase
 const app = initializeApp(firebaseConfig); // connects firebase to website*/
@@ -74,101 +74,101 @@ const communityTodaySessionsText = document.getElementById("today-community-sess
 let totalCanadaDistance = document.getElementById("number-trips");
 let totalCanadaPercentage = document.getElementById("canada-percentage");
 onAuthStateChanged(auth, user => {
-    if (user) {
-        // checks if user exist, otherwise no document is found in local storage
-        const userRef = doc(db, "users", user.uid);
+  if (user) {
+    // checks if user exist, otherwise no document is found in local storage
+    const userRef = doc(db, "users", user.uid);
 
-        onSnapshot(
-            userRef,
-            docSnap => {
-                if (docSnap.exists()) {
-                    // Checks if document exists
-                    const userData = docSnap.data();
-                    //  document.getElementById("loggedUserFName").innerText =
-                    //       userData.username;
-                    myDistance = userData.myDistance;
-                    for (let i = 0; i < myDistanceText.length; i++) {
-                        myDistanceText[i].value = myDistance.toFixed(1);
-                    }
-                    myTime = userData.myHours;
-                    for (let i = 0; i < myTimeText.length; i++) {
-                        myTimeText[i].value = myTime.toFixed(1);
-                    }
-                    mySessions = userData.mySessions;
-                    for (let i = 0; i < mySessionsText.length; i++) {
-                        mySessionsText[i].value = mySessions;
-                    }
-                    // TODAY'S ACTIVITY
-                    const today = getTodayDate();
+    onSnapshot(
+    userRef,
+    docSnap => {
+      if (docSnap.exists()) {
+        // Checks if document exists
+        const userData = docSnap.data();
+        //  document.getElementById("loggedUserFName").innerText =
+        //       userData.username;
+        myDistance = userData.myDistance;
+        for (let i = 0; i < myDistanceText.length; i++) {
+          myDistanceText[i].value = myDistance.toFixed(1);
+        }
+        myTime = userData.myHours;
+        for (let i = 0; i < myTimeText.length; i++) {
+          myTimeText[i].value = myTime.toFixed(1);
+        }
+        mySessions = userData.mySessions;
+        for (let i = 0; i < mySessionsText.length; i++) {
+          mySessionsText[i].value = mySessions;
+        }
+        // TODAY'S ACTIVITY
+        const today = getTodayDate();
 
-                    const activityRef = doc(db, "users", user.uid, "activity", today);
+        const activityRef = doc(db, "users", user.uid, "activity", today);
 
-                    getDoc(activityRef).then(activitySnap => {
-                        if (activitySnap.exists()) {
-                            const activityData = activitySnap.data();
+        getDoc(activityRef).then(activitySnap => {
+          if (activitySnap.exists()) {
+            const activityData = activitySnap.data();
 
-                            todayDistance = (activityData.distance || 0) * 1000;
-                            todayTime = (activityData.duration || 0) * 60;
-                            todaySessions = activityData.sessions || 0;
-                        } else {
-                            todayDistance = 0;
-                            todayTime = 0;
-                            todaySessions = 0;
-                        }
+            todayDistance = (activityData.distance || 0) * 1000;
+            todayTime = (activityData.duration || 0) * 60;
+            todaySessions = activityData.sessions || 0;
+          } else {
+            todayDistance = 0;
+            todayTime = 0;
+            todaySessions = 0;
+          }
 
-                        todayDistanceText.value = todayDistance.toFixed(1);
-                        todayTimeText.value = todayTime.toFixed(1);
-                        todaySessionsText.value = todaySessions;
-                    });
+          todayDistanceText.value = todayDistance.toFixed(1);
+          todayTimeText.value = todayTime.toFixed(1);
+          todaySessionsText.value = todaySessions;
+        });
 
-                    // Day counter
-                    // completedDays = userData.completedDays || 0;
-                    //  dayNumberText.textContent = completedDays;
-                    const todayDate = getTodayDate();
+        // Day counter
+        // completedDays = userData.completedDays || 0;
+        //  dayNumberText.textContent = completedDays;
+        const todayDate = getTodayDate();
 
-                    if (userData.lastResponseDate === todayDate || userData.lastCompletedDay === todayDate) {
-                        disableTryingButtons("You've already answered today's question.");
-                    }
-                    updateAllProgress();
-                } else {
-                    console.log("no document found matching id");
-                }
-            },
-            error => {
-                console.log("Error getting document:", error);
-            },
-        );
+        if (userData.lastResponseDate === todayDate || userData.lastCompletedDay === todayDate) {
+          disableTryingButtons("You've already answered today's question.");
+        }
+        updateAllProgress();
+      } else {
+        console.log("no document found matching id");
+      }
+    },
+    error => {
+      console.log("Error getting document:", error);
+    },
+    );
 
-        const communityRef = doc(db, "community", "totals");
+    const communityRef = doc(db, "community", "totals");
 
-        getDoc(communityRef)
-            .then(communitySnap => {
-                if (communitySnap.exists()) {
-                    console.log("Community Data:", communitySnap.data());
-                    const communityData = communitySnap.data();
-                    communityDistance = communityData.totalDistance || 0;
-                    communityDistanceText.value = communityDistance.toFixed(1);
-                    communityTime = communityData.totalHours || 0;
-                    communityTimeText.value = communityTime.toFixed(1);
-                    communitySessions = communityData.totalSessions || 0;
-                    communitySessionsText.value = communitySessions;
+    getDoc(communityRef)
+    .then(communitySnap => {
+      if (communitySnap.exists()) {
+        console.log("Community Data:", communitySnap.data());
+        const communityData = communitySnap.data();
+        communityDistance = communityData.totalDistance || 0;
+        communityDistanceText.value = communityDistance.toFixed(1);
+        communityTime = communityData.totalHours || 0;
+        communityTimeText.value = communityTime.toFixed(1);
+        communitySessions = communityData.totalSessions || 0;
+        communitySessionsText.value = communitySessions;
 
-                    communityTodayDistance = communityData.utcTodayDistance || 0;
-                    communityTodayDistanceText.value = communityTodayDistance.toFixed(1);
-                    communityTodayTime = communityData.utcTodayHours || 0;
-                    communityTodayTimeText.value = communityTodayTime.toFixed(1);
-                    communityTodaySessions = communityData.utcTodaySessions || 0;
-                    communityTodaySessionsText.value = communityTodaySessions;
-                }
-            })
-            .catch(error => {
-                console.error("Error getting community data:", error);
-            });
-    } else {
-        // If no user is logged in, return to the login page.
-        console.log("User Id not Found in Local storage");
-        /* window.location.href = "index-login-page.html"; */
-    }
+        communityTodayDistance = communityData.utcTodayDistance || 0;
+        communityTodayDistanceText.value = communityTodayDistance.toFixed(1);
+        communityTodayTime = communityData.utcTodayHours || 0;
+        communityTodayTimeText.value = communityTodayTime.toFixed(1);
+        communityTodaySessions = communityData.utcTodaySessions || 0;
+        communityTodaySessionsText.value = communityTodaySessions;
+      }
+    })
+    .catch(error => {
+      console.error("Error getting community data:", error);
+    });
+  } else {
+    // If no user is logged in, return to the login page.
+    console.log("User Id not Found in Local storage");
+    /* window.location.href = "index-login-page.html"; */
+  }
 });
 // Declarations for Const Statements
 const C = 5514; // Distance of Canada (km)
@@ -216,112 +216,112 @@ let totalTrips = document.getElementById("number-trips");
 
 // Conditional for Calendar Feature
 if (day < 10) {
-    day = "0" + day;
+  day = "0" + day;
 }
 
 if (month < 10) {
-    month = "0" + month;
+  month = "0" + month;
 }
 
 const tryingButton = document.getElementById("yes-button");
 tryingButton.addEventListener("click", async () => {
-    const user = auth.currentUser;
+  const user = auth.currentUser;
 
-    if (!user) {
-        return;
+  if (!user) {
+    return;
+  }
+
+  const userRef = doc(db, "users", user.uid);
+
+  const userSnap = await getDoc(userRef);
+  const userData = userSnap.data();
+
+  const todayDate = getTodayDate();
+
+  if (userData.lastResponseDate === todayDate || userData.lastCompletedDay === todayDate) {
+    alert("You've already recorded today's effort.");
+    return;
+  }
+
+  // UPDATE STREAK
+  const lastStreakDate = userData.lastStreakDate || "";
+  const currentStreak = userData.streak || 0;
+
+  let newStreak = 1;
+
+  if (lastStreakDate) {
+    const lastDate = new Date(lastStreakDate + "T00:00:00");
+    const today = new Date(todayDate + "T00:00:00");
+
+    const difference = (today - lastDate) / (1000 * 60 * 60 * 24);
+
+    if (difference === 1) {
+      newStreak = currentStreak + 1;
     }
+  }
 
-    const userRef = doc(db, "users", user.uid);
+  // UPDATE EVERYTHING
+  await updateDoc(userRef, {
+    completedDays: increment(1),
+    lastCompletedDay: todayDate,
+    streak: newStreak,
+    lastStreakDate: todayDate,
+  });
 
-    const userSnap = await getDoc(userRef);
-    const userData = userSnap.data();
+  disableTryingButtons();
 
-    const todayDate = getTodayDate();
-
-    if (userData.lastResponseDate === todayDate || userData.lastCompletedDay === todayDate) {
-        alert("You've already recorded today's effort.");
-        return;
-    }
-
-    // UPDATE STREAK
-    const lastStreakDate = userData.lastStreakDate || "";
-    const currentStreak = userData.streak || 0;
-
-    let newStreak = 1;
-
-    if (lastStreakDate) {
-        const lastDate = new Date(lastStreakDate + "T00:00:00");
-        const today = new Date(todayDate + "T00:00:00");
-
-        const difference = (today - lastDate) / (1000 * 60 * 60 * 24);
-
-        if (difference === 1) {
-            newStreak = currentStreak + 1;
-        }
-    }
-
-    // UPDATE EVERYTHING
-    await updateDoc(userRef, {
-        completedDays: increment(1),
-        lastCompletedDay: todayDate,
-        streak: newStreak,
-        lastStreakDate: todayDate,
-    });
-
-    disableTryingButtons();
-
-    alert("Today's effort has been recorded!");
+  alert("Today's effort has been recorded!");
 });
 
 const noButton = document.getElementById("no-button");
 noButton.addEventListener("click", async () => {
-    const user = auth.currentUser;
-    const userRef = doc(db, "users", user.uid);
+  const user = auth.currentUser;
+  const userRef = doc(db, "users", user.uid);
 
-    const userSnap = await getDoc(userRef);
-    const userData = userSnap.data();
+  const userSnap = await getDoc(userRef);
+  const userData = userSnap.data();
 
-    const todayDate = getTodayDate();
-    if (userData.lastResponseDate === todayDate || userData.lastCompletedDay === todayDate) {
-        alert("You've already answered today's question.");
-        return;
-    }
-    await updateDoc(userRef, {
-        lastResponseDate: todayDate,
-    });
-    disableTryingButtons();
+  const todayDate = getTodayDate();
+  if (userData.lastResponseDate === todayDate || userData.lastCompletedDay === todayDate) {
+    alert("You've already answered today's question.");
+    return;
+  }
+  await updateDoc(userRef, {
+    lastResponseDate: todayDate,
+  });
+  disableTryingButtons();
 
-    alert("Thanks for letting us know.");
+  alert("Thanks for letting us know.");
 });
 
 function disableTryingButtons() {
-    tryingButton.disabled = true;
-    noButton.disabled = true;
+  tryingButton.disabled = true;
+  noButton.disabled = true;
 }
 function getTodayDate() {
-    const date = new Date();
+  const date = new Date();
 
-    const year = date.getFullYear();
-    const month = String(date.getMonth() + 1).padStart(2, "0");
-    const day = String(date.getDate()).padStart(2, "0");
+  const year = date.getFullYear();
+  const month = String(date.getMonth() + 1).padStart(2, "0");
+  const day = String(date.getDate()).padStart(2, "0");
 
-    return year + "-" + month + "-" + day;
+  return year + "-" + month + "-" + day;
 }
 
 function updateAllProgress() {
-    updateTrips();
-    updateCanadaDistance();
+  updateTrips();
+  updateCanadaDistance();
 
-    albertaConditional();
-    britishColumbiaConditional();
-    manitobaConditional();
-    newBrunswickConditional();
-    newfoundlandAndLabradorConditional();
-    novaScotiaConditional();
-    ontarioConditional();
-    princeEdwardIslandConditional();
-    quebecConditional();
-    saskatchewanConditional();
+  albertaConditional();
+  britishColumbiaConditional();
+  manitobaConditional();
+  newBrunswickConditional();
+  newfoundlandAndLabradorConditional();
+  novaScotiaConditional();
+  ontarioConditional();
+  princeEdwardIslandConditional();
+  quebecConditional();
+  saskatchewanConditional();
 }
 
 function updateTrips() {
@@ -329,63 +329,63 @@ function updateTrips() {
 }
 
 function albertaConditional() {
-    albertaTrips.forEach(input => {
-        input.value = Math.min((myDistance / A) * 100, 100).toFixed(2);
-    });
+  albertaTrips.forEach(input => {
+    input.value = Math.min((myDistance / A) * 100, 100).toFixed(2);
+  });
 }
 
 function britishColumbiaConditional() {
-    britishColumbiaTrips.forEach(input => {
-        input.value = Math.min((myDistance / BC) * 100, 100).toFixed(2);
-    });
+  britishColumbiaTrips.forEach(input => {
+    input.value = Math.min((myDistance / BC) * 100, 100).toFixed(2);
+  });
 }
 
 function manitobaConditional() {
-    manitobaTrips.forEach(input => {
-        input.value = Math.min((myDistance / M) * 100, 100).toFixed(2);
-    });
+  manitobaTrips.forEach(input => {
+    input.value = Math.min((myDistance / M) * 100, 100).toFixed(2);
+  });
 }
 
 function newBrunswickConditional() {
-    newBrunswickTrips.forEach(input => {
-        input.value = Math.min((myDistance / NB) * 100, 100).toFixed(2);
-    });
+  newBrunswickTrips.forEach(input => {
+    input.value = Math.min((myDistance / NB) * 100, 100).toFixed(2);
+  });
 }
 
 function newfoundlandAndLabradorConditional() {
-    newfoundlandAndLabradorTrips.forEach(input => {
-        input.value = Math.min((myDistance / NL) * 100, 100).toFixed(2);
-    });
+  newfoundlandAndLabradorTrips.forEach(input => {
+    input.value = Math.min((myDistance / NL) * 100, 100).toFixed(2);
+  });
 }
 
 function novaScotiaConditional() {
-    novaScotiaTrips.forEach(input => {
-        input.value = Math.min((myDistance / NS) * 100, 100).toFixed(2);
-    });
+  novaScotiaTrips.forEach(input => {
+    input.value = Math.min((myDistance / NS) * 100, 100).toFixed(2);
+  });
 }
 
 function ontarioConditional() {
-    ontarioTrips.forEach(input => {
-        input.value = Math.min((myDistance / O) * 100, 100).toFixed(2);
-    });
+  ontarioTrips.forEach(input => {
+    input.value = Math.min((myDistance / O) * 100, 100).toFixed(2);
+  });
 }
 
 function princeEdwardIslandConditional() {
-    princeEdwardIslandTrips.forEach(input => {
-        input.value = Math.min((myDistance / PEI) * 100, 100).toFixed(2);
-    });
+  princeEdwardIslandTrips.forEach(input => {
+    input.value = Math.min((myDistance / PEI) * 100, 100).toFixed(2);
+  });
 }
 
 function quebecConditional() {
-    quebecTrips.forEach(input => {
-        input.value = Math.min((myDistance / Q) * 100, 100).toFixed(2);
-    });
+  quebecTrips.forEach(input => {
+    input.value = Math.min((myDistance / Q) * 100, 100).toFixed(2);
+  });
 }
 
 function saskatchewanConditional() {
-    saskatchewanTrips.forEach(input => {
-        input.value = Math.min((myDistance / S) * 100, 100).toFixed(2);
-    });
+  saskatchewanTrips.forEach(input => {
+    input.value = Math.min((myDistance / S) * 100, 100).toFixed(2);
+  });
 }
 function updateCanadaDistance() {
   totalCanadaDistance.value = myDistance.toFixed(2) + " / " + C + " km";

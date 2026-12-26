@@ -170,12 +170,12 @@ onAuthStateChanged(auth, async (user) => {
     const firstThursday = new Date(januaryFourth);
 
     firstThursday.setDate(
-      januaryFourth.getDate() + 3 - ((januaryFourth.getDay() + 6) % 7),
+    januaryFourth.getDate() + 3 - ((januaryFourth.getDay() + 6) % 7),
     );
 
     // Calculate the ISO week number
     const weekNumber =
-      1 + Math.round((tempDate - firstThursday) / (7 * 24 * 60 * 60 * 1000));
+    1 + Math.round((tempDate - firstThursday) / (7 * 24 * 60 * 60 * 1000));
 
     // Add a 0 if the week number is less than 10
     let weekText = weekNumber;
@@ -201,7 +201,7 @@ onAuthStateChanged(auth, async (user) => {
     const firstMonday = new Date(januaryFourth);
 
     firstMonday.setDate(
-      januaryFourth.getDate() - ((januaryFourth.getDay() + 6) % 7),
+    januaryFourth.getDate() - ((januaryFourth.getDay() + 6) % 7),
     );
 
     // Find the Monday of the selected ISO week
@@ -221,16 +221,16 @@ onAuthStateChanged(auth, async (user) => {
   // Update the visible week text
   function updateDateButton(startOfWeek, endOfWeek) {
     document.getElementById("dateText").textContent =
-      startOfWeek.toLocaleDateString("en-US", {
-        month: "short",
-        day: "numeric",
-      }) +
-      " – " +
-      endOfWeek.toLocaleDateString("en-US", {
-        month: "short",
-        day: "numeric",
-        year: "numeric",
-      });
+    startOfWeek.toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+    }) +
+    " – " +
+    endOfWeek.toLocaleDateString("en-US", {
+      month: "short",
+      day: "numeric",
+      year: "numeric",
+    });
   }
 
   // When the user selects a week
@@ -308,9 +308,9 @@ onAuthStateChanged(auth, async (user) => {
       const [year, month, day] = data.date.split("-");
 
       const activityDate = new Date(
-        Number(year),
-        Number(month) - 1,
-        Number(day),
+      Number(year),
+      Number(month) - 1,
+      Number(day),
       );
       // Make sure activityDate only uses the date
       activityDate.setHours(0, 0, 0, 0);
@@ -343,7 +343,7 @@ onAuthStateChanged(auth, async (user) => {
     const averageSessions = totalSessions / 7;
 
     document.getElementById("average-sessions").value =
-      averageSessions.toFixed(2);
+    averageSessions.toFixed(2);
 
     // Draw the graph
     drawSessionsChart(dailySessions);
