@@ -173,7 +173,10 @@ input[type="text"]:hover {
     border: none;
     display: flex;
     overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x;
     align-items: center;
+    scrollbar-width: none;
 }
 
 .carousel::-webkit-scrollbar {
@@ -181,6 +184,10 @@ input[type="text"]:hover {
 }
 
 .carousel:hover .group {
+    animation-play-state: paused;
+}
+
+.carousel:active .group {
     animation-play-state: paused;
 }
 
@@ -221,8 +228,23 @@ input[type="text"]:hover {
     border: none;
     display: flex;
     overflow-x: auto;
+    overflow-y: hidden;
     align-items: center;
     justify-content: center;
+    scrollbar-color: black transparent;
+    scrollbar-width: thin;
+}
+
+.carousel-weekly-snapshot::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carousel-weekly-snapshot::-webkit-scrollbar-thumb {
+    background-color: black;
+}
+
+.carousel-weekly-snapshot::-webkit-scrollbar-track {
+    background-color: transparent;
 }
 
 .group-weekly-snapshot {
