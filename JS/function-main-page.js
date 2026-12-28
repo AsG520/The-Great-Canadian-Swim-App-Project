@@ -6,6 +6,58 @@ function callSettingsPage() {
 
 settings.addEventListener("click", callSettingsPage);
 
+const grandSnapshotCarousel = document.querySelector(".carousel-weekly-snapshot");
+if (grandSnapshotCarousel) {
+  let touchStartX = 0;
+  let touchStartY = 0;
+  let scrollStartLeft = 0;
+  let gestureAxis = null;
+
+  grandSnapshotCarousel.addEventListener(
+    "touchstart",
+    event => {
+      if (event.touches.length !== 1) {
+        gestureAxis = null;
+        return;
+      }
+
+      touchStartX = event.touches[0].clientX;
+      touchStartY = event.touches[0].clientY;
+      scrollStartLeft = grandSnapshotCarousel.scrollLeft;
+      gestureAxis = null;
+    },
+    { passive: true },
+  );
+
+  grandSnapshotCarousel.addEventListener(
+    "touchmove",
+    event => {
+      if (event.touches.length !== 1) {
+        return;
+      }
+
+      const deltaX = event.touches[0].clientX - touchStartX;
+      const deltaY = event.touches[0].clientY - touchStartY;
+      if (!gestureAxis && Math.max(Math.abs(deltaX), Math.abs(deltaY)) >= 8) {
+        gestureAxis = Math.abs(deltaX) > Math.abs(deltaY) ? "x" : "y";
+      }
+
+      if (gestureAxis === "x") {
+        event.preventDefault();
+        grandSnapshotCarousel.scrollLeft = scrollStartLeft - deltaX;
+      }
+    },
+    { passive: false },
+  );
+
+  grandSnapshotCarousel.addEventListener("touchend", () => {
+    gestureAxis = null;
+  });
+  grandSnapshotCarousel.addEventListener("touchcancel", () => {
+    gestureAxis = null;
+  });
+}
+
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js"; /* connect to firebase*/
 import {
   getAuth,
