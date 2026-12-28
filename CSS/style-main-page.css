@@ -229,6 +229,8 @@ input[type="text"]:hover {
     display: flex;
     overflow-x: auto;
     overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x;
     align-items: center;
     justify-content: center;
     scrollbar-color: black transparent;
@@ -247,8 +249,15 @@ input[type="text"]:hover {
     background-color: transparent;
 }
 
+@media (max-width: 700px) {
+    .carousel-weekly-snapshot {
+        justify-content: flex-start;
+    }
+}
+
 .group-weekly-snapshot {
     display: flex;
+    flex: 0 0 max-content;
     align-items: center;
     justify-content: center;
     gap: 16px;
@@ -257,6 +266,7 @@ input[type="text"]:hover {
 
 .card-weekly-snapshot {
     display: flex;
+    flex-shrink: 0;
     height: 160px;
     width: 200px;
     padding: 5px;
