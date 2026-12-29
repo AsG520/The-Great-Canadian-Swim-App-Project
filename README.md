@@ -4,9 +4,9 @@
 
 All commits and pushes was done from AsG520! This includes, JF032109 back-end programming of JS files. Therefore, the correct recognition is shown below with the most recently updated contributions from lines of code to project.
 
-- JavaScript: 9,009 lines - Credit, JF032109 (36.2% of 27,958 lines).
-- HTML: 7,267 lines - Credit, AsG520 (35.3% of 27,958 lines).
-- CSS: 11,682 lines - Credit, AsG520 (28.5% of 27,958 lines).
+- JavaScript: 9,009 lines - Credit, JF032109 (**\_\_**% of **\_\_** lines).
+- HTML: 7,267 lines - Credit, AsG520 (**\_\_**% of **\_\_** lines).
+- CSS: 11,682 lines - Credit, AsG520 (**\_\_**% of **\_\_** lines).
 
 ## Table of Contents
 
