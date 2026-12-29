@@ -410,6 +410,12 @@ input[type="text"]:hover {
     gap: 20px;
 }
 
+#total-distance:hover,
+#total-time:hover,
+#total-sessions:hover {
+    transform: scale(1.1);
+}
+
 #top-row-effort-today,
 #bottom-row-effort-today {
     display: flex;
