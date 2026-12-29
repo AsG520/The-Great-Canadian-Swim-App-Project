@@ -151,5 +151,6 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 
 ## Team
 
+- <a href="https://stephaniemanica.com/" target="_blank">Stephanie.M</a>: Founder of iPOTS
 - <a href="https://github.com/AsG520" target="_blank">Amanjot.S</a>: Front-End Developer
 - <a href="https://github.com/JF032109" target="_blank">Jonathan.F</a>: Back-End Developer
