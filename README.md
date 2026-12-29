@@ -4,9 +4,9 @@
 
 All commits and pushes was done from AsG520! This includes, JF032109 back-end programming of JS files. Therefore, the correct recognition is shown below with the most recently updated contributions from lines of code to project.
 
-- JavaScript: 9,009 lines - Credit, JF032109 (**\_\_**% of **\_\_** lines).
-- HTML: 7,267 lines - Credit, AsG520 (**\_\_**% of **\_\_** lines).
-- CSS: 11,682 lines - Credit, AsG520 (**\_\_**% of **\_\_** lines).
+- JavaScript: **\_\_** lines - Credit, JF032109 (**\_\_**% of **\_\_** lines).
+- HTML: **\_\_** lines - Credit, AsG520 (**\_\_**% of **\_\_** lines).
+- CSS: **\_\_** lines - Credit, AsG520 (**\_\_**% of **\_\_** lines).
 
 ## Table of Contents
 
@@ -154,3 +154,5 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - <a href="https://stephaniemanica.com/" target="_blank">Stephanie.M</a>: Founder of iPOTS
 - <a href="https://github.com/AsG520" target="_blank">Amanjot.S</a>: Front-End Developer
 - <a href="https://github.com/JF032109" target="_blank">Jonathan.F</a>: Back-End Developer
+- Joseph: Visually Impaired Person
+- Alan.V: Cooperative Education Teacher
