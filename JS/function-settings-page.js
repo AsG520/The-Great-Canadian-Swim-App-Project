@@ -20,11 +20,9 @@ import {
   signOut,
   deleteUser,
   reauthenticateWithPopup,
-  reauthenticateWithRedirect,
   reauthenticateWithCredential,
   GoogleAuthProvider,
   EmailAuthProvider,
-  getRedirectResult,
 } from "https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js";
 
 const firebaseConfig = {
@@ -42,91 +40,6 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 const auth = getAuth(app);
-const pendingAccountDeletionKey = "pendingAccountDeletionUid";
-
-async function deleteAccountData(user) {
-  const userRef = doc(db, "users", user.uid);
-  const profileRef = doc(db, "profiles", user.uid);
-  const activityRef = collection(db, "users", user.uid, "activity");
-
-  const activitySnapshot = await getDocs(activityRef);
-  for (const activityDoc of activitySnapshot.docs) {
-    await deleteDoc(activityDoc.ref);
-  }
-
-  const followersRef = collection(db, "profiles", user.uid, "followers");
-  const followersSnapshot = await getDocs(followersRef);
-  for (const followerDoc of followersSnapshot.docs) {
-    const followingDoc = doc(db, "profiles", followerDoc.id, "following", user.uid);
-    await deleteDoc(followingDoc);
-    await deleteDoc(followerDoc.ref);
-  }
-
-  const followingRef = collection(db, "profiles", user.uid, "following");
-  const followingSnapshot = await getDocs(followingRef);
-  for (const followingDoc of followingSnapshot.docs) {
-    const followerDoc = doc(db, "profiles", followingDoc.id, "followers", user.uid);
-    await deleteDoc(followerDoc);
-    await deleteDoc(followingDoc.ref);
-  }
-
-  const messagesQuery = query(
-    collection(db, "serverMessages"),
-    where("userId", "==", user.uid),
-  );
-  const messagesSnapshot = await getDocs(messagesQuery);
-  for (const messageDoc of messagesSnapshot.docs) {
-    await deleteDoc(messageDoc.ref);
-  }
-
-  await deleteDoc(userRef);
-  await deleteDoc(profileRef);
-  await deleteUser(user);
-}
-
-function showDeleteAccountError(error) {
-  console.error("Error deleting account:", error);
-
-  if (error.code === "auth/wrong-password") {
-    alert("Incorrect password. Your account was not deleted.");
-  } else if (error.code === "auth/popup-closed-by-user") {
-    alert("Google sign-in was cancelled. Your account was not deleted.");
-  } else if (error.code === "auth/requires-recent-login") {
-    alert("Please sign in again before deleting your account.");
-  } else {
-    alert(`Failed to delete account (${error.code || "unknown error"}).`);
-  }
-}
-
-if (sessionStorage.getItem(pendingAccountDeletionKey)) {
-  getRedirectResult(auth)
-    .then(async result => {
-      const pendingUid = sessionStorage.getItem(pendingAccountDeletionKey);
-      sessionStorage.removeItem(pendingAccountDeletionKey);
-
-      if (!pendingUid) {
-        return;
-      }
-
-      if (!result) {
-        alert("Google sign-in was not completed. Your account was not deleted.");
-        return;
-      }
-
-      if (result.user.uid !== pendingUid) {
-        alert("The signed-in account did not match. Your account was not deleted.");
-        return;
-      }
-
-      await deleteAccountData(result.user);
-      alert("Account deleted successfully.");
-      window.location.href = "index-login-page.html";
-    })
-    .catch(error => {
-      sessionStorage.removeItem(pendingAccountDeletionKey);
-      showDeleteAccountError(error);
-    });
-}
 
 let currentUser = null;
 let username = "";
@@ -496,7 +409,11 @@ async function handleControlPanelSelection() {
         return;
       }
 
+      // Find out how the user signed in through the provider field in Firestore
       const userRef = doc(db, "users", user.uid);
+      const profileRef = doc(db, "profiles", user.uid);
+      const activityRef = collection(db, "users", user.uid, "activity");
+
       const userSnap = await getDoc(userRef);
 
       if (!userSnap.exists()) {
@@ -510,16 +427,6 @@ async function handleControlPanelSelection() {
       // Re-authenticate the user
       if (provider === "google") {
         const googleProvider = new GoogleAuthProvider();
-
-        const isIOS =
-          /iPad|iPhone|iPod/.test(navigator.userAgent) ||
-          (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-
-        if (isIOS) {
-          sessionStorage.setItem(pendingAccountDeletionKey, user.uid);
-          await reauthenticateWithRedirect(user, googleProvider);
-          return;
-        }
 
         await reauthenticateWithPopup(user, googleProvider);
       } else if (provider === "password") {
@@ -538,14 +445,80 @@ async function handleControlPanelSelection() {
         return;
       }
 
-      await deleteAccountData(user);
+      // DELETE ALL ACTIVITY DOCUMENTS
+      const activitySnapshot = await getDocs(activityRef);
+
+      for (const activityDoc of activitySnapshot.docs) {
+        await deleteDoc(activityDoc.ref);
+      }
+
+      // GET THE USER'S FOLLOWERS
+      const followersRef = collection(db, "profiles", user.uid, "followers");
+      const followersSnapshot = await getDocs(followersRef);
+
+      // REMOVE THIS USER FROM EACH FOLLOWER'S FOLLOWING LIST
+      for (const followerDoc of followersSnapshot.docs) {
+        const followerUID = followerDoc.id;
+
+        const followingDoc = doc(db, "profiles", followerUID, "following", user.uid);
+
+        await deleteDoc(followingDoc);
+
+        // Delete the follower document from this user's profile
+        await deleteDoc(followerDoc.ref);
+      }
+
+      // GET THE USERS THIS PERSON FOLLOWS
+      const followingRef = collection(db, "profiles", user.uid, "following");
+      const followingSnapshot = await getDocs(followingRef);
+
+      // REMOVE THIS USER FROM EACH FOLLOWED USER'S FOLLOWERS LIST
+      for (const followingDoc of followingSnapshot.docs) {
+        const followingUID = followingDoc.id;
+
+        const followerDoc = doc(db, "profiles", followingUID, "followers", user.uid);
+
+        await deleteDoc(followerDoc);
+
+        // Delete the following document from this user's profile
+        await deleteDoc(followingDoc.ref);
+      }
+
+      // Find all chat messages sent by this user
+      const messagesRef = collection(db, "serverMessages");
+
+      const messagesQuery = query(messagesRef, where("userId", "==", user.uid));
+
+      const messagesSnapshot = await getDocs(messagesQuery);
+
+      // Delete each chat message
+      for (const messageDoc of messagesSnapshot.docs) {
+        await deleteDoc(messageDoc.ref);
+      }
+      // DELETE USER DOCUMENT
+      await deleteDoc(userRef);
+
+      // DELETE PROFILE DOCUMENT
+      await deleteDoc(profileRef);
+
+      // DELETE FIREBASE AUTHENTICATION ACCOUNT
+      await deleteUser(user);
 
       alert("Account deleted successfully.");
 
       window.location.href = "index-login-page.html";
     } catch (error) {
-      sessionStorage.removeItem(pendingAccountDeletionKey);
-      showDeleteAccountError(error);
+      console.error("Error deleting account:", error);
+
+      if (error.code === "auth/wrong-password") {
+        alert("Incorrect password. Your account was not deleted.");
+      } else if (error.code === "auth/popup-closed-by-user") {
+        alert("Google sign-in was cancelled. Your account was not deleted.");
+      } else if (error.code === "auth/requires-recent-login") {
+        alert("Please sign in again before deleting your account.");
+      } else {
+        alert("Failed to delete account.");
+      }
       selectedValue = "";
     }
   }
