@@ -1,13 +1,15 @@
 # The Great Canadian Swim App Project
 
 ## Disclaimer
+
 All commits and pushes was done from AsG520! This includes, JF032109 back-end programming of JS files. Therefore, the correct recognition is shown below with the most recently updated contributions from lines of code to project.
 
-- JavaScript: **\_\_** lines - Credit, JF032109 (**\_\_**% of **\_\_** lines).
-- HTML: **\_\_** lines - Credit, AsG520 (**\_\_**% of **\_\_** lines).
-- CSS: **\_\_** lines - Credit, AsG520 (**\_\_**% of **\_\_** lines).
+- JavaScript: 9,009 lines - Credit, JF032109 (32.22% of 27,963 lines).
+- HTML: 7,266 lines - Credit, AsG520 (25.98% of 27,963 lines).
+- CSS: 11,688 lines - Credit, AsG520 (41.80% of 27,963 lines).
 
 ## Table of Contents
+
 - Disclaimer
 - Summary of App
 - Features in Apps
@@ -18,9 +20,11 @@ All commits and pushes was done from AsG520! This includes, JF032109 back-end pr
 - Team
 
 ## Summary of App
+
 Track your swims, watch your progress move across the country, unlock inspiring stories, learn about Canada's communities, and discover the impact of resilience one swim at a time. Whether you swim 25 meters or 5 kilometers, every swim moves you forward. Because every meter matters. The Great Canadian Swim is a community of people choosing to show up for themselves and for one another. Connect with friends, join a team, celebrate milestones, encourage fellow swimmers, and share your journey with people across Canada who believe that every effort deserves recognition. Together, we prove that trying counts. Every swim helps raise awareness of chronic illnesses, invisible disabilities, and the power of perseverance. Support fundraising campaigns, thank sponsors, share inspiring stories, and help building a more understanding and inclusive Canada. Small actions create lasting change. Together, we can make every stroke count.
 
 ## Features in App
+
 - Secure User Authentication - Users can create an account, sign in and access their data using Firebase authentication.
 - Personal Profile - Users can enter in their own username, location, age, gender, height, and weight.
 - Personalized User Categories - User can express themselves as a person living with a disability, supporter, parent/caregiver, swim club/coach or corporate/organization.
@@ -41,6 +45,7 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - Settings - Combines three sections: profile, socials and contact us. Shows all public data of the user (e.g., username, followers, following, level, streak, total hours, duration, sessions, and reason for swimming. The control panel allows users to logout or delete their account. Furthermore, it provides all links to organization's social media accounts and holds data on founders phone number, email, and the location of the organization. Lastly, it allows users to send a direct message to the owners email regarding any concerns, bug fixes, and improvements to the application.
 
 ## How it Works
+
 - User must create an account and sign in, to be apart of the Great Canadian Swim community.
 - User credentials page must be completed for profile details (e.g., username, location, age, gender, height, and weight).
 - User must select an option under the tell us about you page (e.g., I live with a disability, I am a parent/caregiver, I am a supporter, swim club/coach, school/student, and corporate/organization).
@@ -51,6 +56,7 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - The footer at the bottom of home page, will showcase options for user to view the home, log swim, tracker, badge, server, search, and weather pages.
 
 ## Requirements
+
 - IDE (e.g., VS Code, Eclipse, or IntelliJ).
 - HTML (HyperText Markup Language).
 - CSS (Cascading Style Sheets).
@@ -58,6 +64,7 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - Live Reloading or Hot Reloading (e.g., Live Server, and etc).
 
 ## How to Run
+
 - Copy all the HTML code into HTML files named with their corresponding file name.
 - Copy all the CSS code into CSS files named with their corresponding file name.
 - Copy all the JS code into JS files named with their corresponding file name.
@@ -68,6 +75,7 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 ## References
 
 ### Software Applications
+
 - Firebase - https://firebase.google.com/
 - Flaticon - https://www.flaticon.com/free-icons/favicon
 - uiGradients - https://uigradients.com/#Bluelagoo
@@ -94,6 +102,7 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - Zoom - https://www.zoom.com/
 
 ### YouTube Videos
+
 - Build Infinite Carousel Animations in 4 Minutes - https://www.youtube.com/watch?v=KD1Yo8a_Qis
 - How to Create and Display a Loading Spinner on Page Load (without JQuery): HTML, CSS & JavaScript - https://youtu.be/q76TexbMXJg?si=JitXE3aN7-c0wNuS
 - Custom Radio Buttons CSS | Pure CSS Tutorial - https://youtu.be/sSF0bXFUFGM?si=eG4m0C1piUI-BQny
@@ -121,6 +130,7 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - How to Host a Website on GitHub Pages Free (Custom Domain Setup Included) - https://youtu.be/e5AwNU3Y2es?si=Tmy9Rp754ArbjZy3
 
 ### Online Websites
+
 - Authenticate Using Google with JavaScript - https://firebase.google.com/docs/auth/web/google-signin?utm_source
 - Get Realtime Updates with Cloud Firestore - https://firebase.google.com/docs/firestore/query-data/listen#web_8
 - Firestore Query Documents Starts with a String - https://stackoverflow.com/questions/46573804/firestore-query-documents-startswith-a-string?utm_source,%20use20control%20f%20and%20type:%20I%20found%20this,%20which%20works%20perfectly%20for%20startsWith
@@ -140,6 +150,7 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 - Stephanie Manica - https://stephaniemanica.com/
 
 ## Team
+
 - <a href="https://stephaniemanica.com/" target="_blank">Stephanie.M</a>: Founder of iPOTS
 - <a href="https://github.com/AsG520" target="_blank">Amanjot.S</a>: Front-End Developer
 - <a href="https://github.com/JF032109" target="_blank">Jonathan.F</a>: Back-End Developer
