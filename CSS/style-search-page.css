@@ -178,8 +178,7 @@ input[type="search"] {
 
 #video1,
 #video2,
-#video3,
-#video4 {
+#video3 {
     border-radius: 16px;
 }
 
@@ -189,19 +188,6 @@ input[type="search"] {
     align-items: center;
     flex-direction: row;
     gap: 15px;
-}
-
-#row-one-videos {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-    width: 327px;
-    gap: 10px;
-}
-
-#video4 {
-    margin-bottom: 15px;
 }
 
 #search-bar {
