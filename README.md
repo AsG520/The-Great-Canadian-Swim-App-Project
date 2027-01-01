@@ -1,13 +1,5 @@
 # The Great Canadian Swim App Project
 
-## Disclaimer
-
-All commits and pushes was done from AsG520! This includes, JF032109 back-end programming of JS files. Therefore, the correct recognition is shown below with the most recently updated contributions from lines of code to project.
-
-- JavaScript: 9,009 lines - Credit, JF032109 (32.22% of 27,963 lines).
-- HTML: 7,266 lines - Credit, AsG520 (25.98% of 27,963 lines).
-- CSS: 11,688 lines - Credit, AsG520 (41.80% of 27,963 lines).
-
 ## Table of Contents
 
 - Disclaimer
@@ -18,6 +10,14 @@ All commits and pushes was done from AsG520! This includes, JF032109 back-end pr
 - How to Run
 - References
 - Team
+
+## Disclaimer
+
+All commits and pushes was done from AsG520! This includes, JF032109 back-end programming of JS files. Therefore, the correct recognition is shown below with the most recently updated contributions from lines of code to project.
+
+- JavaScript: 9,009 lines - Credit, JF032109 (32.22% of 27,963 lines).
+- HTML: 7,266 lines - Credit, AsG520 (25.98% of 27,963 lines).
+- CSS: 11,688 lines - Credit, AsG520 (41.80% of 27,963 lines).
 
 ## Summary of App
 
@@ -65,10 +65,8 @@ Track your swims, watch your progress move across the country, unlock inspiring 
 
 ## How to Run
 
-- Copy all the HTML code into HTML files named with their corresponding file name.
-- Copy all the CSS code into CSS files named with their corresponding file name.
-- Copy all the JS code into JS files named with their corresponding file name.
-- Make sure the files and images are in the same directory, or else program will fail to operate.
+- Download the entire application as a ZIP file, click the green Code button next to Add file and select Download ZIP.
+- Extract everything; make sure the files, images, and documents are in the proper directory, or else the program will fail to operate.
 - Make a Firebase project and copy the project config onto all JS files.
 - Run the program using your Live Reloading or Hot Reloading downloaded extension.
 
